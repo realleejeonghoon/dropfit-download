@@ -1,0 +1,30 @@
+name: 결제 경로 끊김 점검
+
+# 한·영·일 사이트·앱 구입 주소 6갈래에서 구입 버튼 → Paddle 결제창까지 (실제 결제·고객 정보 입력 없음, 2026-11-30 존속 판정 P1)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/project-thread-5laabd']
+    paths: ['brand/pay_paths.mjs', '.github/workflows/pay-paths.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  paths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: cd "$RUNNER_TEMP" && npm init -y >/dev/null && npm i --no-audit --no-fund playwright-core@1.49.1 >/dev/null && cp "$GITHUB_WORKSPACE/brand/pay_paths.mjs" .
+      - run: cd "$RUNNER_TEMP" && node pay_paths.mjs
+      - if: always()
+        run: '{ echo "### 결제 경로 (결제 없음)"; echo; sed "s/^/    /" "$RUNNER_TEMP/shots/결과.txt" 2>/dev/null; } >> "$GITHUB_STEP_SUMMARY"'
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pay-paths
+          path: ${{ runner.temp }}/shots
