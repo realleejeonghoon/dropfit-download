@@ -81,11 +81,20 @@ def get(url, headers, timeout=30):
 def err_text(e):
     if hasattr(e, "code"):
         try:
-            msg = json.loads(e.read().decode()).get("error", {})
-            msg = " ".join(str(msg.get(k, "")) for k in ("message", "details")).strip() if isinstance(msg, dict) else msg
+            err = json.loads(e.read().decode()).get("error", {})
+            msg = str(err.get("message", "")) if isinstance(err, dict) else str(err)
+            # 429는 어느 한도(일·분·모델, 값 0 여부)인지 남긴다: quotaId=값, 다시 시도 시각
+            quota = []
+            for d in (err.get("details", []) if isinstance(err, dict) else []):
+                for v in d.get("violations", []) or []:
+                    if v.get("quotaId"):
+                        quota.append(f"{v.get('quotaId')}={v.get('quotaValue', '?')}")
+                if d.get("retryDelay"):
+                    quota.append(f"retry {d['retryDelay']}")
         except Exception:
-            msg = ""
-        return f"HTTP {e.code} {clean(msg, 120)}"
+            msg, quota = "", []
+        q = f" [{'; '.join(quota)}]" if quota else ""
+        return f"HTTP {e.code}{q} {clean(msg, 80)}"
     return clean(repr(e), 120)
 
 
@@ -112,7 +121,7 @@ def row(mid, platform, group, lang, status, **k):
     cells = [NOW.strftime("%Y-%m-%d %H:%M"), WEEK, rid, mid, platform, group, lang, "JP" if lang == "ja" else "KR", PROFILE, ROUTE, "1",
              status, k.get("aio", ""), k.get("mention", ""), k.get("cited", ""), k.get("rank", ""),
              k.get("depth", "자동판정"), ", ".join(k.get("own", [])[:3]), ", ".join(k.get("ext", [])[:5]),
-             ", ".join(k.get("brands", [])), clean(k.get("evidence", "")), clean(k.get("memo", ""), 160)]
+             ", ".join(k.get("brands", [])), clean(k.get("evidence", "")), clean(k.get("memo", ""), 400)]
     return "\t".join(c.replace("\t", " ").replace("\n", " ") for c in cells)
 
 
@@ -143,25 +152,26 @@ def chatgpt(q, lang):
 
 def gemini(q, lang):
     key = os.environ["GEMINI_API_KEY"]
-    models = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash", "gemini-flash-latest"] if m]
-    last = None
+    models = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"] if m]
+    last = []
     for model in models:
         try:
             d = post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                      {"contents": [{"parts": [{"text": q}]}], "tools": [{"google_search": {}}]},
                      {"x-goog-api-key": key})
         except Exception as e:
-            last = err_text(e)
-            if getattr(e, "code", 0) in (400, 404):
+            last.append(f"{model}: {err_text(e)}")
+            # 429는 모델마다 무료 한도가 따로라 다음 모델로 넘어간다(2026-11-29, 11/24~29 2.5-flash 429 계속)
+            if getattr(e, "code", 0) in (400, 404, 429):
                 continue
-            raise RuntimeError(last)
+            raise RuntimeError(" / ".join(last))
         cand = (d.get("candidates") or [{}])[0]
         text = " ".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
         chunks = cand.get("groundingMetadata", {}).get("groundingChunks", []) or []
         # 근거 주소는 구글 중계 주소라, 출처 이름(대개 도메인)을 함께 남긴다
         urls = [c.get("web", {}).get("title") or c.get("web", {}).get("uri", "") for c in chunks]
         return text, list(dict.fromkeys(u for u in urls if u)), model
-    raise RuntimeError(last or "모델 없음")
+    raise RuntimeError(" / ".join(last) or "모델 없음")
 
 
 def naver(kind, q):
