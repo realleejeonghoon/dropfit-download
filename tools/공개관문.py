@@ -27,6 +27,11 @@ print(f"공개 관문: 새 공개 {want} · 같은 버전의 언어판 화면 �
 
 def gh(path):
     r = run("gh", "api", path)
+    if r.returncode != 0 and "--allow-escape-sequences" in r.stderr:
+        # 새 gh는 색 글자(이스케이프)가 든 실행 기록을 그대로 내주지 않는다. 기록 본문만 읽으므로 허용한다
+        r = run("gh", "api", "--allow-escape-sequences", path)
+    if r.returncode != 0:
+        print(f"  ! gh api {path.split('?')[0]} 실패: {r.stderr.strip()[:200]}")   # 근거를 못 읽은 까닭을 기록에 남긴다
     return r.stdout if r.returncode == 0 else ""
 
 runs = json.loads(gh(f"repos/{repo}/actions/workflows/lang-shots.yml/runs?status=success&per_page=15") or "{}").get("workflow_runs", [])

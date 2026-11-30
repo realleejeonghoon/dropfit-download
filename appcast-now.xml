@@ -6,30 +6,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://realleejeonghoon.github.io/dropfit-download/appcast-now.xml</link>
     <language>ko</language>
     <item>
+      <title>Dropfit 2.0</title>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 09:00:33 +0000</pubDate>
+      <sparkle:criticalUpdate sparkle:version="43"></sparkle:criticalUpdate>
+      <description><![CDATA[<ul><li>새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다.</li><li>칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크.</li><li>Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다.</li><li>체험이 하루 남으면 한 번 알려 드립니다.</li></ul>]]></description>
+      <dropfit:notesEn><![CDATA[<ul><li>New Dropfit Pro feature, Watermark: add text and an image at once, and save them as presets.</li><li>New slots: Compress, Crop, PDF and Watermark.</li><li>The Dropfit Pro trial is now 7 days from the day you first opened Dropfit.</li><li>Dropfit lets you know once when one day is left.</li></ul>]]></dropfit:notesEn>
+      <dropfit:notesJa><![CDATA[<ul><li>新しいPro機能「透かし」：文字と画像を一度に入れて、プリセットとして保存できます。</li><li>スロットが新しくなりました：圧縮・切り抜き・PDF・透かし。</li><li>Dropfit Proのお試し期間は、最初に開いた日から7日間になりました。</li><li>残り1日になると、一度だけお知らせします。</li></ul>]]></dropfit:notesJa>
+      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-51.zip" type="application/octet-stream" sparkle:edSignature="KRcPBnPzu8h87l2QG/f3U7eDVwH1Skogw2m9BC+MmItYmPg9yymYRDId6OIDW1XCqeOhnq8mh1jmrZzsXyDsDA==" length="4565602"></enclosure>
+    </item>
+    <item>
       <title>Dropfit 1.0.3</title>
       <sparkle:version>50</sparkle:version>
       <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <pubDate>Wed, 25 Nov 2026 14:48:11 +0000</pubDate>
-      <sparkle:criticalUpdate sparkle:version="43"></sparkle:criticalUpdate>
       <description><![CDATA[<ul><li>자르기 창과 알림이 모든 언어에서 같은 크기로 보이도록 다듬었습니다.</li></ul>]]></description>
       <dropfit:notesEn><![CDATA[<ul><li>The crop window and alerts now keep the same size in every language.</li></ul>]]></dropfit:notesEn>
       <dropfit:notesJa><![CDATA[<ul><li>切り抜きウインドウと通知が、どの言語でも同じ大きさで表示されるよう整えました。</li></ul>]]></dropfit:notesJa>
       <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-1.0.3-50.zip" type="application/octet-stream" sparkle:edSignature="1h8GMpkWLHLg1frdTCSoqFyHPlFiqbShqs0xDCvVRPYDtThxaXSZE6tRVF4/XmuINpLSD+E4+iPL5oZe4Oj0DQ==" length="4162237"></enclosure>
     </item>
-    <item>
-      <title>Dropfit 1.0.2</title>
-      <sparkle:version>49</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Wed, 25 Nov 2026 08:17:13 +0000</pubDate>
-      <description><![CDATA[<ul><li>영어·일본어 화면에서 글자가 잘리거나 줄이 어색하게 꺾이던 곳을 바로잡았습니다.</li></ul>]]></description>
-      <dropfit:notesEn><![CDATA[<ul><li>Fixed text that was cut off or wrapped awkwardly in English and Japanese.</li></ul>]]></dropfit:notesEn>
-      <dropfit:notesJa><![CDATA[<ul><li>英語と日本語の画面で、文字が切れたり不自然に改行されたりする箇所を直しました。</li></ul>]]></dropfit:notesJa>
-      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-1.0.2-49.zip" type="application/octet-stream" sparkle:edSignature="Uu9WLHGSnvWl0dczqo0UpmMTrIf3xwD8/a4VUxkUCwCwTN0JxoIUmrTNZFfgkJgaIeNW3GDr5kAVC7yrHZHmBQ==" length="4161549"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wlMUiq3WQxgshqgg2s9L6J3F8OAkeUs5WdUSVMaQegC9An+9nenQjynELbQJLJ1VOLwbl16dHNxoi1KnbXIBDA==
-length: 2871
+edSignature: lzFrd+MlDgRjsbiw77haWz/7y0MuQEG+Z9NKpBIRKx3O4PzHxWAZQY77TkYWL5KkStpiUnAoXrbLPbD/jC0MDA==
+length: 3581
 -->
