@@ -1,0 +1,55 @@
+name: 2.0 대외 요소 교차검증
+
+# 2026-12-01 정훈 님 요청: 2.0(빌드 52) 기준으로 공개 사이트·안내 페이지·다운로드 파일·appcast·결제 경로·채널 글을 읽어 기록한다.
+# 읽기만 한다. 결제·로그인·입력 없음. 방문 집계는 막는다. 결과 글은 같은 가지 verify-out/에 올린다.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/project-thread-t7byci']
+    paths: ['tools/verify/**', '.github/workflows/verify-20.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verify-20
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: realleejeonghoon/dropfit-site
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: 도구
+        run: cd "$RUNNER_TEMP" && npm init -y >/dev/null && npm i --no-audit --no-fund playwright-core@1.49.1 >/dev/null && cp "$GITHUB_WORKSPACE"/tools/verify/*.mjs .
+      - name: 다운로드 파일·appcast
+        run: python3 tools/verify/download_check.py "$RUNNER_TEMP/download.txt"
+      - name: 사이트·채널 글 읽기
+        run: |
+          (cd site && find . -name '*.html' -not -path './backup/*' -not -path './tools/*' | sed 's|^\./||' | sort) > "$RUNNER_TEMP/site_paths.txt"
+          cd "$RUNNER_TEMP" && SITE_PATHS="$RUNNER_TEMP/site_paths.txt" CHANNELS="$(cat $GITHUB_WORKSPACE/tools/verify/channels.txt)" OUT="$RUNNER_TEMP/crawl" node crawl.mjs
+      - name: 결제 경로(결제 없음)
+        continue-on-error: true
+        run: cd "$RUNNER_TEMP" && OUT="$RUNNER_TEMP/pay" node pay_paths.mjs
+      - name: 결과 올리기
+        if: always()
+        run: |
+          d=verify-out/$(TZ=Asia/Seoul date +%m%d-%H%M)
+          mkdir -p "$d"
+          cp "$RUNNER_TEMP/download.txt" "$d/" 2>/dev/null || true
+          cp "$RUNNER_TEMP/site_paths.txt" "$d/" 2>/dev/null || true
+          cp -r "$RUNNER_TEMP/crawl/text" "$RUNNER_TEMP/crawl/index.tsv" "$d/" 2>/dev/null || true
+          cp "$RUNNER_TEMP/pay/결과.txt" "$d/pay.txt" 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verify-out
+          git commit -qm "교차검증 결과 $d" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:claude/project-thread-t7byci && break; git pull -q --rebase origin claude/project-thread-t7byci; done
