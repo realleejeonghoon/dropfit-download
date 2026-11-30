@@ -134,10 +134,8 @@ for (const [path, label] of [['/?buy=team5', '팀 5명'], ['/?buy=team10', '팀 
         const x = await window.Paddle.PricePreview({ items: [{ priceId: pri, quantity: 1 }], address: { countryCode: 'KR' }, discountId: dsc });
         return x.data.details.lineItems[0].formattedTotals.total;
       }, TD[k]);
-      await p.evaluate(([pri, dsc]) => window.Paddle.Checkout.open({ items: [{ priceId: pri, quantity: 1 }], discountId: dsc, customer: { address: { countryCode: 'KR' } }, settings: { displayMode: 'overlay', variant: 'one-page', locale: 'ko' } }), TD[k]);
-      const { text } = await readFrame(p, 40);
-      log(`■ 팀 기념가 ${k}: 가격 조회 ${pv} · 결제창 ${amt(text) || '없음'} · "${text.replace(/\s+/g, ' ').slice(0, 140)}"`);
-      await p.screenshot({ path: `${OUT}/team-sale-${k}.png` });
+      // 결제창 자체는 한국 주소를 넣으려면 메일이 필요해 열지 않는다(실계정 고객 생성 방지). 한국 IP 방문자는 원화 결제창 → 사이트가 이 할인을 붙임
+      log(`■ 팀 기념가 ${k}: 한국 금액(할인 적용 가격 조회) ${pv}`);
     } catch (e) { log(`■ 팀 기념가 ${k}: ✗ ${String(e.message).split('\n')[0].slice(0, 140)}`); }
     await ctx.close();
   }
