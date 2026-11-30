@@ -95,7 +95,8 @@ def err_text(e):
             msg, quota = "", []
         q = f" [{'; '.join(quota)}]" if quota else ""
         return f"HTTP {e.code}{q} {clean(msg, 80)}"
-    return clean(repr(e), 120)
+    # 모델마다 실패 이유가 이어 붙으므로 넉넉히 남긴다(2026-11-30, 120자에서 잘려 이유 유실)
+    return clean(repr(e), 400)
 
 
 def judge(text, urls):
@@ -152,7 +153,7 @@ def chatgpt(q, lang):
 
 def gemini(q, lang):
     key = os.environ["GEMINI_API_KEY"]
-    models = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"] if m]
+    models = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-2.5-flash-lite"] if m]
     last = []
     for model in models:
         try:
@@ -160,6 +161,7 @@ def gemini(q, lang):
                      {"contents": [{"parts": [{"text": q}]}], "tools": [{"google_search": {}}]},
                      {"x-goog-api-key": key})
         except Exception as e:
+            # 2026-11-30 05:42 gemini-2.5-flash HTTP 404 "no longer available to new users" → 목록에서 뺌, 현재 모델 별칭을 맨 앞에
             last.append(f"{model}: {err_text(e)}")
             # 429는 모델마다 무료 한도가 따로라 다음 모델로 넘어간다(2026-11-29, 11/24~29 2.5-flash 429 계속)
             if getattr(e, "code", 0) in (400, 404, 429):
