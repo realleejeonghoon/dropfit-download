@@ -6,17 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://realleejeonghoon.github.io/dropfit-download/appcast.xml</link>
     <language>ko</language>
     <item>
-      <title>Dropfit 1.0.4</title>
+      <title>Dropfit 2.0</title>
       <sparkle:version>51</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 30 Nov 2026 07:05:14 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 09:00:33 +0000</pubDate>
       <sparkle:phasedRolloutInterval>28800</sparkle:phasedRolloutInterval>
       <sparkle:criticalUpdate sparkle:version="43"></sparkle:criticalUpdate>
-      <description><![CDATA[<ul><li>Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다.</li><li>체험이 하루 남으면 한 번 알려 드립니다.</li></ul>]]></description>
-      <dropfit:notesEn><![CDATA[<ul><li>The Dropfit Pro trial is now 7 days from the day you first opened Dropfit.</li><li>Dropfit lets you know once when one day is left.</li></ul>]]></dropfit:notesEn>
-      <dropfit:notesJa><![CDATA[<ul><li>Dropfit Proのお試し期間は、最初に開いた日から7日間になりました。</li><li>残り1日になると、一度だけお知らせします。</li></ul>]]></dropfit:notesJa>
-      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-1.0.4-51.zip" type="application/octet-stream" sparkle:edSignature="d1rMQq/I+Xtshud4l45zfwKQ6wgLFFCo9RpyZgvC8vQvAFOZLh4XwGRA5svmAbmQBv9gquFmno0pXbw0scduCw==" length="4162820"></enclosure>
+      <description><![CDATA[<ul><li>새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다.</li><li>칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크.</li><li>Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다.</li><li>체험이 하루 남으면 한 번 알려 드립니다.</li></ul>]]></description>
+      <dropfit:notesEn><![CDATA[<ul><li>New Dropfit Pro feature, Watermark: add text and an image at once, and save them as presets.</li><li>New slots: Compress, Crop, PDF and Watermark.</li><li>The Dropfit Pro trial is now 7 days from the day you first opened Dropfit.</li><li>Dropfit lets you know once when one day is left.</li></ul>]]></dropfit:notesEn>
+      <dropfit:notesJa><![CDATA[<ul><li>新しいPro機能「透かし」：文字と画像を一度に入れて、プリセットとして保存できます。</li><li>スロットが新しくなりました：圧縮・切り抜き・PDF・透かし。</li><li>Dropfit Proのお試し期間は、最初に開いた日から7日間になりました。</li><li>残り1日になると、一度だけお知らせします。</li></ul>]]></dropfit:notesJa>
+      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-51.zip" type="application/octet-stream" sparkle:edSignature="KRcPBnPzu8h87l2QG/f3U7eDVwH1Skogw2m9BC+MmItYmPg9yymYRDId6OIDW1XCqeOhnq8mh1jmrZzsXyDsDA==" length="4565602"></enclosure>
     </item>
     <item>
       <title>Dropfit 1.0.3</title>
@@ -32,6 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5/6T5JSRB+9rPVL2qNMvb2ZdHUFTLgkdK+6hSNaoAyZ9WbJJ5e62ENd0ui8T6M8e4ujjQf/dca67piAXlIiqAg==
-length: 3138
+edSignature: YrsLx3L2zD21ySsnkY1X1nnxlPeUlotWGAmLf5FfFLsrRQEs/BalxkYhInOPvr+fhpv+lodHU3Nj4QfYUnFMDA==
+length: 3727
 -->
