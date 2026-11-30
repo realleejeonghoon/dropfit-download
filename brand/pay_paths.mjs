@@ -118,6 +118,31 @@ for (const [path, label] of [['/?buy=team5', '팀 5명'], ['/?buy=team10', '팀 
   await ctx.close();
 }
 
+
+// 팀 기념가 할인(11/30): 사이트와 같은 팀 가격 + 팀 할인 ID로, 한국 주소를 미리 넣은 결제창이 기념가로 뜨는지
+{
+  const TD = { team5: ['pri_01m7sr2y1fm9vtshqd6xcfzmr3', 'dsc_01m8nnvfp8gxq6434k053m335g'], team10: ['pri_01m7sr3rj5b3t6rcx81319pw7w', 'dsc_01m8np0e00gw9kccv5t322329x'] };
+  for (const k of Object.keys(TD)) {
+    const ctx = await browser.newContext({ locale: 'ko-KR', viewport: { width: 1440, height: 900 } });
+    await ctx.route(/script\.google\.com/, r => r.abort());
+    const p = await ctx.newPage();
+    try {
+      await p.goto(SITE + '/', { waitUntil: 'load', timeout: 60000 });
+      await p.locator('[data-price="pro"]').first().scrollIntoViewIfNeeded();
+      await p.waitForFunction(() => window.Paddle && window.Paddle.PricePreview, null, { timeout: 30000 });
+      const pv = await p.evaluate(async ([pri, dsc]) => {
+        const x = await window.Paddle.PricePreview({ items: [{ priceId: pri, quantity: 1 }], address: { countryCode: 'KR' }, discountId: dsc });
+        return x.data.details.lineItems[0].formattedTotals.total;
+      }, TD[k]);
+      await p.evaluate(([pri, dsc]) => window.Paddle.Checkout.open({ items: [{ priceId: pri, quantity: 1 }], discountId: dsc, customer: { address: { countryCode: 'KR' } }, settings: { displayMode: 'overlay', variant: 'one-page', locale: 'ko' } }), TD[k]);
+      const { text } = await readFrame(p, 40);
+      log(`■ 팀 기념가 ${k}: 가격 조회 ${pv} · 결제창 ${amt(text) || '없음'} · "${text.replace(/\s+/g, ' ').slice(0, 140)}"`);
+      await p.screenshot({ path: `${OUT}/team-sale-${k}.png` });
+    } catch (e) { log(`■ 팀 기념가 ${k}: ✗ ${String(e.message).split('\n')[0].slice(0, 140)}`); }
+    await ctx.close();
+  }
+}
+
 // 나라별 금액(사이트와 같은 가격·할인 ID, 주소만 바꿈)
 {
   const ctx = await browser.newContext({ locale: 'ko-KR' });
