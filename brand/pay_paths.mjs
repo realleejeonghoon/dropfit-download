@@ -22,8 +22,8 @@ const VIEWS = [{ k: 'mac', w: 1440, h: 900 }, { k: 'mac13', w: 1280, h: 720 }];
 // 사이트 새 판이 퍼질 때까지 기다림(WAIT_FOR 문자열이 /en/pro에 보일 때까지, 최대 5분)
 if (process.env.WAIT_FOR) {
   for (let i = 0; i < 30; i++) {
-    const t = await fetch(SITE + '/en/pro/?v=' + Date.now()).then(r => r.text()).catch(() => '');
-    if (t.includes(process.env.WAIT_FOR)) { log('■ 새 판 확인: /en/pro에 ' + process.env.WAIT_FOR); break; }
+    const t = await fetch(SITE + (process.env.WAIT_PATH || '/en/pro/') + '?v=' + Date.now()).then(r => r.text()).catch(() => '');
+    if (t.includes(process.env.WAIT_FOR)) { log('■ 새 판 확인: ' + (process.env.WAIT_PATH || '/en/pro/') + '에 ' + process.env.WAIT_FOR); break; }
     await new Promise(r => setTimeout(r, 10000));
   }
 }
@@ -168,6 +168,8 @@ for (const [path, label] of [['/?buy=team5', '팀 5명'], ['/?buy=team10', '팀 
     }
     return out;
   });
+  const rows2 = await p.evaluate(() => [...document.querySelectorAll('#team .team-row')].filter(e => e.offsetParent).map(e => [...e.children].filter(c => getComputedStyle(c).display !== 'none').map(c => c.innerText.replace(/\s+/g, ' ')).join(' ')));
+  log(`■ 사이트 팀 칸(보이는 글): ${rows2.join(' | ')}`);
   log(`■ 팀 가격 한국(PricePreview): 5명 ${r.team5} · 10명 ${r.team10}`);
   log(`■ 나라별 금액(PricePreview): KR ${r.KR} · US ${r.US} · JP ${r.JP}`);
   await ctx.close();
