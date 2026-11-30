@@ -1,0 +1,132 @@
+URL https://note.com/royal_ram8278/n/nf1755a6578f0
+FINAL https://note.com/royal_ram8278/n/nf1755a6578f0
+STATUS 200
+
+メインコンテンツへスキップ
+投稿
+ログイン
+会員登録
+
+イ・ジョンフン｜Dropfit
+
+締め切り前、iPhoneのHEIC写真がアップロードできず、変換サイトで1つずつ変換しました。「一度で済ませてくれるツールはないのか？」と思い、Mac用の画像・PDF変換アプリ「Dropfit」を自分で作りました。ドラッグすれば、おわります。開発者のイ・ジョンフンです。
+フォロー
+MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました
+2
+イ・ジョンフン｜Dropfit
+2026年11月24日 21:39
+
+
+
+
+このアプリを作った理由
+締め切りまで、あと少し。
+
+iPhoneで撮った画像をMacに移してアップロードしなければならないのに、ファイルが上がりません。
+
+写真はHEIC形式。アップロード先が対応していない形式だと言われました。
+
+そこで変換サイトを探して、ファイルを1つずつアップロードして、
+変換して、またダウンロード。
+
+そのとき、ふと思いました。
+
+「一度で済ませてくれるツールはないのか？」
+
+それで、Dropfitを自分で作りました。
+
+ドラッグすれば、おわります。
+
+実際の画面：iPhoneの写真をまとめて円にドラッグするだけ
+
+私と同じように、不便さと手間が大嫌いなMacユーザーの役に立つアプリだと思います。
+
+よろしくお願いします。
+
+使ってみて不便な点やフィードバックをコメントで残していただければ、すぐに改善します。
+
+開発者のイ・ジョンフンです。
+ありがとうございました。
+
+こんな方に
+・iPhoneの写真を会社のシステムや書類に添付する方
+・ESやポートフォリオに画像をまとめて出す就活生・学生の方
+・大量の画像をJPGやWebPにそろえたいデザイナーの方
+
+できること
+画面の円に、画像・PDF・フォルダをドラッグして形式を選ぶだけです。新しいファイルは同じフォルダに保存され、元のファイルはそのままです。ファイルはMacから出ません。
+
+・無料：JPG・PNG・HEIC・WebP・TIFF・GIF・BMP・PDFの変換、フォルダごとの変換、PDFの結合・分割
+・Dropfit Pro（買い切り・サブスクなし）：形式と容量をプリセットに保存、同じ比率でまとめて切り抜き、プリセットごとの保存先
+・最初の14日間はProも無料。カード登録なし
+・macOS 14以降、Apple公証済み
+・アプリの表示言語は、今のところ英語と韓国語です
+
+ダウンロードはこちら ↓
+
+
+Dropfit for Mac · 画像・PDF変換アプリ
+ドラッグして、おわり。画像とPDFを、必要な形式とサイズに。Macの中で。
+dropfit.kr
+	
+
+
+
+
+いいなと思ったら応援しよう！
+チップで応援する
+#個人開発
+#仕事効率化
+#Mac
+#アプリ紹介
+#HEIC
+2
+
+イ・ジョンフン｜Dropfit
+
+フォロー
+締め切り前、iPhoneのHEIC写真がアップロードできず、変換サイトで1つずつ変換しました。「一度で済ませてくれるツールはないのか？」と思い、Mac用の画像・PDF変換アプリ「Dropfit」を自分で作りました。ドラッグすれば、おわります。開発者のイ・ジョンフンです。
+トップ
+コンピュータ・IT
+アプリケーション
+コメント
+
+コメントを投稿するには、ログインまたは会員登録をお願いします。
+
+あなたへのおすすめ
+2
+noteプレミアム
+note pro
+ヘルプ
+プライバシー
+クリエイターへのお問い合わせ
+フィードバック
+ご利用規約
+通常ポイント利用特約
+加盟店規約
+資金決済法に基づく表示
+特商法表記
+投資情報の免責事項
+
+=== 메타 ===
+TITLE: MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました｜イ・ジョンフン｜Dropfit
+description: このアプリを作った理由 締め切りまで、あと少し。  iPhoneで撮った画像をMacに移してアップロードしなければならないのに、ファイルが上がりません。  写真はHEIC形式。アップロード先が対応していない形式だと言われました。  そこで変換サイトを探して、ファイルを1つずつアップロードして、 変換して、またダウンロード。  そのとき、ふと思いました。  「一度で済ませてくれるツールはないのか？」  それで、Dropfitを自分で作りました。  ドラッグすれば、おわります。 実際の画面：iPhoneの写真をまとめて円にドラッグするだけ 私と同じように、不便さと手間が大嫌いなMacユーザ
+twitter:url: https://note.com/royal_ram8278/n/nf1755a6578f0
+twitter:app:id:iphone: 906581110
+twitter:app:name:iphone: note（ノート）
+twitter:app:url:iphone: note://note/nf1755a6578f0
+twitter:app:id:googleplay: mu.note
+twitter:app:name:googleplay: note（ノート）
+twitter:app:url:googleplay: note.mu://note/nf1755a6578f0
+og:title: MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました｜イ・ジョンフン｜Dropfit
+og:description: このアプリを作った理由 締め切りまで、あと少し。  iPhoneで撮った画像をMacに移してアップロードしなければならないのに、ファイルが上がりません。  写真はHEIC形式。アップロード先が対応していない形式だと言われました。  そこで変換サイトを探して、ファイルを1つずつアップロードして、 変換して、またダウンロード。  そのとき、ふと思いました。  「一度で済ませてくれるツールはないのか？」  それで、Dropfitを自分で作りました。  ドラッグすれば、おわります。 実際の画面：iPhoneの写真をまとめて円にドラッグするだけ 私と同じように、不便さと手間が大嫌いなMacユーザ
+og:url: https://note.com/royal_ram8278/n/nf1755a6578f0
+og:site_name: note（ノート）
+og:image: https://assets.st-note.com/production/uploads/images/340215222/rectangle_large_type_2_4e669fd3273aae6aebc05b95f39ac976.png?fit=bounds&quality=85&width=1280
+og:type: article
+twitter:card: summary_large_image
+twitter:site: @note_PR
+twitter:title: MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました｜イ・ジョンフン｜Dropfit
+twitter:description: このアプリを作った理由 締め切りまで、あと少し。  iPhoneで撮った画像をMacに移してアップロードしなければならないのに、ファイルが上がりません。  写真はHEIC形式。アップロード先が対応していない形式だと言われました。  そこで変換サイトを探して、ファイルを1つずつアップロードして、 変換して、またダウンロード。  そのとき、ふと思いました。  「一度で済ませてくれるツールはないのか？」  それで、Dropfitを自分で作りました。  ドラッグすれば、おわります。 実際の画面：iPhoneの写真をまとめて円にドラッグするだけ 私と同じように、不便さと手間が大嫌いなMacユーザ
+twitter:image: https://assets.st-note.com/production/uploads/images/340215222/rectangle_large_type_2_4e669fd3273aae6aebc05b95f39ac976.png?fit=bounds&quality=85&width=1280
+SCRIPT: {"@context":"http://schema.org","@graph":[{"@type":"BlogPosting","mainEntityOfPage":"https://note.com/royal_ram8278/n/nf1755a6578f0","headline":"MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました","keywords":"Mac,仕事効率化,個人開発,アプリ紹介,HEIC","datePublished":"2026-11-24T21:39:36.000+09:00","dateModified":"2026-11-24T22:18:44.000+09:00","author":{"@type":"Person","name":"イ・ジョンフン｜Dropfit","url":"https://note.com/royal_ram8278"},"publisher":{"@type":"Organization","name":"note（ノート）","logo":{"@type":"ImageObject","url":"https://assets.st-note.com/poc-image/manual/production/logo_202212.png","width":"216","height":"55"}},"image":{"@type":"ImageObject","url":"https://assets.st-note.com/production/uploads/images/340215222/rectangle_large_type_2_4e669fd3273aae6aebc05b95f39ac976.png","width":1200,"height":628},"description":"このアプリを作った理由 締め切りまで、あと少し。  iPhoneで撮った画像をMacに移してアップロードしなければならないのに、ファイルが上がりません。  写真はHEIC形式。アップロード先が対応していない形式だと言われました。  そこで変換サイトを探して、ファイルを1つずつアップロードして、 変換して、またダウンロード。  そのとき、ふと思いました。  「一度で済ませてくれるツールはないのか？」  それで、Dropfitを自分で作りました。  ドラッグすれば、おわります。 実際の画面：iPhoneの写真をまとめて円にドラッグするだけ 私と同じように、不便さと手間が大嫌いなMacユーザ"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://note.com","name":"トップ"}},{"@type":"ListItem","position":2,"item":{"@id":"https://note.com/topic/computer_it","name":"コンピュータ・IT"}},{"@type":"ListItem","position":3,"item":{"@id":"https://note.com/topic/computer_it/applications","name":"アプリケーション"}},{"@type":"ListItem","position":4,"item":{"@id":"https://note.com/royal_ram8278/n/nf1755a6578f0","name":"MacでHEICをJPGに、フォルダごと一度に変換するアプリを作りました"}}]},{"@context":"https://schema.org/","@type":"ImageObject","contentUrl":"https://assets.st-note.com/production/uploads/images/340227173/picture_pc_a7d7018e8178dd2feb9b4d821cee10a3.gif","creator":{"@type":"Person","name":"イ・ジョンフン｜Dropfit"}}]}

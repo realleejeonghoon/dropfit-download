@@ -1,0 +1,170 @@
+URL https://dropfit.kr/en/guide/pdf-merge/
+FINAL https://dropfit.kr/en/guide/pdf-merge/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to merge PDFs without uploading them
+
+November 2026 · Mac (macOS 14 or later) and Windows
+
+Online PDF merge sites are convenient, but to merge your files they have to upload them to their servers. On a Mac you don’t need to install anything: select the files in Finder, then Control-click → Quick Actions → Create PDF, and a single combined PDF appears right there. On Windows, use a PDF app that works without an internet connection, and your files never leave your PC.
+
+When a form says “upload one PDF,” most people search “merge PDF” and open the first site. But the files are often things you’d rather keep private: ID scans, tax forms, bank statements, signed contracts, medical records.
+
+What happens on a PDF merge site
+Your PDFs travel over the internet to the site’s server.
+The server combines them into a new PDF.
+You download the result. The originals and the result may stay on the server for a while.
+
+How long files are kept, and how they’re deleted, varies by site. If you must use one, check the privacy policy for the file retention period first. Free sites often limit how many files or how large a file you can merge, and large files take time to upload and download.
+
+Mac: merge right away, nothing to install
+In Finder, select all the PDFs and photos you want to combine.
+Control-click (or right-click) → Quick Actions → Create PDF.
+A combined PDF appears in the same folder. Your originals stay untouched.
+
+There’s no screen to set the order, so if order matters, add numbers like 01, 02 to the front of the file names. To reorder individual pages in Preview, see How to combine PDFs on Mac.
+
+Mac: if you merge often, Dropfit
+
+Dropfit for Mac is an app I built. Drop files onto “PDF” on the small circle on your desktop, set the order and file name in one window, and they become one PDF. The result is saved next to the first file, and nothing leaves your Mac.
+
+Merging PDFs is free, with no account and no limits.
+
+Drop two photos onto PDF on the circle, and one file, “Beach and 1 more.pdf,” appears.
+Windows: pick an app that works offline
+
+On Windows, a PDF app installed on your PC can merge files without uploading them. Some installed apps still do the merging on a server, so the first time, turn off Wi-Fi and try a merge. If it works offline, the app does the work on your PC.
+
+Compared
+Method	Install	Uploads files	Set the order	Limits
+PDF merge website	None	Yes, to a server	Yes	Often files and size
+Mac Finder Create PDF	None (built in)	No	By file name	None
+Dropfit (Mac)	App	No	Drag to reorder · by name	None (free)
+Windows desktop app	App	Depends on the app	Usually	Depends on the app
+Before you merge
+Check the upload size limit first. Scans and photos make combined PDFs large quickly. See reducing PDF size on Mac.
+Remove the password from protected PDFs before merging.
+If the form asks for a specific file name, rename the combined file.
+FAQ
+Are online PDF merge sites safe?
+
+They receive your files on their servers, combine them and send the result back. How long files are kept varies by site, so read the privacy policy first, and combine sensitive documents like ID scans, tax forms and contracts on your own computer.
+
+Can I merge PDFs for free on a Mac?
+
+Yes. Finder’s Create PDF Quick Action and Preview are built into macOS, and merging PDFs in Dropfit for Mac is free too. None of them upload your files.
+
+How can I tell if a PDF app uploads my files?
+
+Turn off Wi-Fi and try merging. If it still works, the app does the work on your computer.
+
+Related guides
+How to combine PDFs on Mac
+Turn photos into one PDF on Mac
+
+Dropfit for Mac · Merge PDFs free, files never leave your Mac
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Dropfit 1.0 PDF merge behavior. Checked 2026-11-24.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to merge PDFs without uploading them
+description: PDF merge websites upload your files to their servers. How to combine PDFs offline on Mac and Windows, and what to check before you upload tax forms, ID scans or contracts.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/pdf-merge/
+og:title: How to merge PDFs without uploading them
+og:description: Before you upload to a PDF merge site: combine PDFs offline on Mac and Windows.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/pdf-merge/#article",
+      "headline": "How to merge PDFs without uploading them",
+      "description": "PDF merge websites upload your files to their servers. How to combine PDFs offline on Mac and Windows, and what to check before you upload tax forms, ID scans or contracts.",
+      "inLanguage": "en",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/pdf-merge/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/pdf-merge/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are online PDF merge sites safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They receive your files on their servers, combine them and send the result back. How long files are kept varies by site, so read the privacy policy first, and combine sensitive documents like ID scans, tax forms and contracts on your own computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I merge PDFs for free on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder’s Create PDF Quick Action and Preview are built into macOS, and merging PDFs in Dropfit for Mac is free too. None of them upload your files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if a PDF app uploads my files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off Wi-Fi and try merging. If it still works, the app does the work on your computer."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit Guides",
+          "item": "https://dropfit.kr/en/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to merge PDFs without uploading them",
+          "item": "https://dropfit.kr/en/guide/pdf-merge/"
+        }
+      ]
+    }
+  ]
+}

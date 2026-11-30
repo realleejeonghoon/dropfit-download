@@ -1,0 +1,17 @@
+URL https://realleejeonghoon.github.io/dropfit-download/
+FINAL https://realleejeonghoon.github.io/dropfit-download/
+STATUS 200
+
+정식판이 출시되었습니다
+dropfit.kr로 가기
+
+=== 메타 ===
+TITLE: Dropfit · 정식판이 출시되었습니다
+description: 드롭핏(Dropfit) 정식판이 출시되었습니다. 다운로드와 Pro 구입은 dropfit.kr에서 할 수 있습니다.
+og:type: website
+og:site_name: Dropfit
+og:title: Dropfit · 정식판이 출시되었습니다
+og:url: https://dropfit.kr/
+og:image: https://realleejeonghoon.github.io/dropfit-download/assets/og.png?v=10
+twitter:card: summary_large_image
+twitter:image: https://realleejeonghoon.github.io/dropfit-download/assets/og.png?v=10

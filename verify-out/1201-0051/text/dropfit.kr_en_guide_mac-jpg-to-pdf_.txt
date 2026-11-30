@@ -1,0 +1,167 @@
+URL https://dropfit.kr/en/guide/mac-jpg-to-pdf/
+FINAL https://dropfit.kr/en/guide/mac-jpg-to-pdf/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to convert photos to PDF on Mac (many photos, one PDF)
+
+November 2026 · macOS 14 or later
+
+To turn several photos into one PDF on a Mac, select them in Finder, Control-click, and choose Quick Actions → Create PDF. iPhone HEIC photos work as they are. To check each photo and set the order, use Preview. To set the order and file name in one window, use an app. None of these upload your files.
+
+You photographed a certificate or receipts with your phone, and the form says "Upload as a PDF." Now several photos need to become one PDF, and a converter website is not where you want your personal documents.
+
+First: get the photos onto your Mac
+
+AirDrop is fine, even if the photos arrive as HEIC. All three methods below turn HEIC photos straight into a PDF.
+
+1. Finder Quick Actions: Create PDF (a few photos, fast)
+Select the photos in Finder.
+Control-click and choose Quick Actions → Create PDF.
+One PDF appears in the same folder.
+
+There is no screen for changing the order. If order matters, put 01, 02 at the start of the file names.
+
+2. Preview (check each photo)
+Select all the photos and open them in Preview.
+Drag the thumbnails in the sidebar to change the order.
+Select all thumbnails (⌘A), choose File → Print, then PDF → Save as PDF at the bottom left.
+
+With many photos, this takes a lot of steps.
+
+3. Order and name in one window: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Select the photos and drag them onto PDF on the circle on your desktop.
+In the Merge PDF window, drag to reorder or click Sort by Name.
+Type a name and click Merge. One PDF is saved next to the first file.
+
+You can mix photos and PDFs, for example adding a few photos after an existing PDF. Merging PDFs is free, with no account and no limits.
+
+Compared
+Method	Price	Set the order	Mix photos and PDFs	File name	Upload
+Finder Create PDF	Free (built in)	By file name	Yes	Automatic	None
+Preview	Free (built in)	Drag thumbnails	Fiddly	When saving	None
+Dropfit	Free	Drag in a window, Sort by Name	Yes	In the Merge window	None
+Online converters	Mostly free (limits)	Mostly yes	Varies	Varies	Uploaded to a server
+
+For a few photos in any order, use Finder. To check each one, use Preview. If you send documents often, an app is quicker. If the PDF ends up too large to upload, see how to reduce PDF file size.
+
+FAQ
+Can I turn iPhone HEIC photos straight into a PDF?
+
+Yes. Finder's Create PDF, Preview and Dropfit all make a PDF from HEIC photos without converting them to JPG first.
+
+Can I choose the order of the photos?
+
+Finder's Create PDF has no screen for the order, so number the file names. In Preview, drag the thumbnails. In Dropfit, drag in the Merge PDF window or click Sort by Name.
+
+Can I convert photos to PDF on a Mac for free?
+
+Yes. Finder and Preview are built into macOS and free, and merging PDFs in Dropfit for Mac is free too.
+
+Related guides
+How to combine PDFs on Mac
+How to reduce PDF file size on Mac
+How to convert images on Mac
+
+Dropfit for Mac · Merging PDFs is free
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to convert photos to PDF on Mac (many photos, one PDF)
+description: Turn several photos of documents into one PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Setting the order and file name, compared. HEIC works too.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-jpg-to-pdf/
+og:title: How to convert photos to PDF on Mac (many photos, one PDF)
+og:description: Turn photos into one PDF on Mac with Finder, Preview or an app. HEIC works. No uploads.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-jpg-to-pdf/#article",
+      "headline": "How to convert photos to PDF on Mac (many photos, one PDF)",
+      "description": "Turn several photos of documents into one PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Setting the order and file name, compared. HEIC works too.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-jpg-to-pdf/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-jpg-to-pdf/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I turn iPhone HEIC photos straight into a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder's Create PDF, Preview and Dropfit all make a PDF from HEIC photos without converting them to JPG first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I choose the order of the photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finder's Create PDF has no screen for the order, so number the file names. In Preview, drag the thumbnails. In Dropfit, drag in the Merge PDF window or click Sort by Name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert photos to PDF on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder and Preview are built into macOS and free, and merging PDFs in Dropfit for Mac is free too."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to convert photos to PDF on Mac (many photos, one PDF)",
+          "item": "https://dropfit.kr/en/guide/mac-jpg-to-pdf/"
+        }
+      ]
+    }
+  ]
+}

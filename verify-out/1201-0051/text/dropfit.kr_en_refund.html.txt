@@ -1,0 +1,39 @@
+URL https://dropfit.kr/en/refund.html
+FINAL https://dropfit.kr/en/refund.html
+STATUS 200
+
+Dropfit
+Refund Policy
+
+Effective November 19, 2026
+
+No questions asked for 14 days
+
+If you ask within 14 days of buying Dropfit Pro, we will give you a full refund. No reason needed.
+
+How to ask
+
+Find your order at paddle.net using the email address you bought with, and request a refund there. You can also reply to your purchase email, or send your order number to leejeonghoon.official@gmail.com.
+
+Where the money goes
+
+Refunds are processed by Paddle.com, our reseller, and go back to your original payment method. Depending on your card provider, this can take a few days. Once refunded, your right to use the license key ends.
+
+After 14 days
+
+If Dropfit Pro does not work as described, or cannot be used on your Mac, email us. We will look into it and refund you. Nothing in this policy limits your statutory rights as a consumer.
+
+What is not refundable
+
+The free features and the 7-day trial cost nothing, so there is nothing to refund.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Refund Policy · Dropfit
+description: Full refund within 14 days of buying Dropfit Pro, no questions asked.

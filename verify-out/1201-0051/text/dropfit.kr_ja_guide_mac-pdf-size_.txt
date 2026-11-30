@@ -1,0 +1,184 @@
+URL https://dropfit.kr/ja/guide/mac-pdf-size/
+FINAL https://dropfit.kr/ja/guide/mac-pdf-size/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+MacでPDFを圧縮する方法（10MB・5MB以下に）
+
+2026年11月 · macOS 14以降
+
+MacでPDFを無料で小さくするには、プレビューで開いてファイル → 書き出すを選び、Quartzフィルタをファイルサイズを減らすにします。ただし目標の容量は選べず、写真がぼやけることもあります。10MBや5MBのような上限に合わせるなら、上限を入れて保存できるアプリが速いです。文字を選択できるPDFは大きく縮み、スキャンしたPDFはあまり縮みません。
+
+修正したカンプをPDFにまとめてクライアントの入稿フォームに出そうとしたら、「10MBまで」で弾かれる。オンラインの圧縮サイトを使えば済みますが、公開前のデザインや取引先の資料を知らないサーバーに上げるのは避けたいところです。Macの中だけで小さくできます。
+
+まず確認：どんなPDFか
+文字のPDF：文字を選択できるもの。Illustrator・Keynote・Wordなどから書き出したPDFです。容量の多くは中の写真なので、大きく縮みます。
+スキャンPDF：文字を選択できないもの。どのページも画像なので、小さくできる量に限りがあります。
+1. プレビューのQuartzフィルタ（無料・1ファイルずつ）
+PDFをプレビューで開きます。
+ファイル → 書き出すを選び、Quartzフィルタをファイルサイズを減らすにします。
+別の名前で保存します。
+
+目標の容量は選べず、写真やスキャンした文字が読みにくくなるほどぼやけることがあります。かえって大きくなるファイルもあるので、保存したら必ず容量と文字を確かめます。
+
+2. 決めた容量以下に：Dropfit for Mac
+
+Dropfit for Macは私が作ったアプリです。
+
+デスクトップの円をControlキーを押しながらクリックし、設定でPDFの最大容量（例：10MB）を入れたプリセットを作ります。
+PDFを円にドラッグし、そのプリセットの上で離します。
+上限以下に小さくしたPDFが元のファイルの隣に保存されます。元のファイルはそのままです。
+私が試した結果。文字のPDFは文字を選択・検索できるまま、スキャンPDFはページ数もそのままです。
+
+同じスキャンPDFを5MBに設定すると、そこまでは小さくなりません。Dropfitはいちばん小さい7.1MBの版を残し、「5MB以下に縮小できません(最小 7.1MB)」と知らせます。ファイルはMacから出ません。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+スキャンPDFを5MB以下にしたいとき
+
+200dpi前後でスキャンし直すのが確実です。300dpi以上でスキャンしたものは、どの方法で小さくしても文字がぼやけやすくなります。
+
+比較
+方法	料金	目標の容量	文字の選択	複数のファイル	アップロード
+プレビュー Quartzフィルタ	無料（標準機能）	選べない	多くは残る	1つずつ	なし
+Dropfit	Dropfit Pro 買い切り	選べる	残る	まとめて・フォルダごと	なし
+圧縮サイト	多くは無料（制限あり）	サイトによる	サイトによる	サイトによる	サーバーにアップロード
+
+形式の変換とPDFの結合は無料です。容量の指定はDropfit Proに含まれます。最初の14日間はProのすべての機能をカード登録なしで試せて、試用が終わっても無料の機能はそのまま使えます。購入から14日以内なら理由を問わず全額返金します。
+
+よくある質問
+MacでPDFを無料で圧縮できますか？
+
+できます。プレビューでファイル → 書き出すを選び、Quartzフィルタをファイルサイズを減らすにします。ただし目標の容量は選べません。
+
+PDFを圧縮すると文字は粗くなりますか？
+
+Dropfitは文字を選択できるPDFの文字をそのまま残し、中の写真だけを圧縮し直すので、文字は選択・検索できるままです。
+
+決めた容量まで小さくならないときは？
+
+Dropfitは作れたいちばん小さい版を残し、「5MB以下に縮小できません(最小 7.1MB)」のように容量を知らせます。元のファイルはそのままです。
+
+プレビューで書き出したら容量が増えました。なぜですか？
+
+すでに圧縮されているPDFや文字が中心のPDFは、Quartzフィルタで大きくなることがあります。そのときは元のファイルを使うか、上限を決めて保存できるアプリを使います。上限より小さいPDFは、Dropfitは圧縮し直さずにそのまま複製します。
+
+関連ガイド
+MacでPDFを結合する方法
+Macで写真の容量を小さくする方法
+Macで画像のサイズを一括変更する方法
+
+Dropfit for Mac · Dropfit Proの14日間無料試用（カード登録なし）
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple プレビューユーザガイド（Quartzフィルタ）。Dropfitの結果はバージョン1.0のエンジンで2026年11月19日に測定。2026年11月30日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: MacでPDFを圧縮する方法（10MB・5MB以下に）
+description: MacでPDFの容量を小さくする方法。プレビューのQuartzフィルタ（無料）と、10MB・5MBのように上限を決めて保存できるDropfit for Mac。PDFをサーバーにアップロードしません。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-pdf-size/
+og:title: MacでPDFを圧縮する方法（10MB・5MB以下に）
+og:description: MacでPDFを圧縮。プレビューと上限指定のアプリを比較、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-size/#article",
+      "headline": "MacでPDFを圧縮する方法（10MB・5MB以下に）",
+      "description": "MacでPDFの容量を小さくする方法。プレビューのQuartzフィルタ（無料）と、10MB・5MBのように上限を決めて保存できるDropfit for Mac。PDFをサーバーにアップロードしません。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-pdf-size/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-size/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MacでPDFを無料で圧縮できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。プレビューでファイル → 書き出すを選び、Quartzフィルタをファイルサイズを減らすにします。ただし目標の容量は選べません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PDFを圧縮すると文字は粗くなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfitは文字を選択できるPDFの文字をそのまま残し、中の写真だけを圧縮し直すので、文字は選択・検索できるままです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "決めた容量まで小さくならないときは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfitは作れたいちばん小さい版を残し、「5MB以下に縮小できません(最小 7.1MB)」のように容量を知らせます。元のファイルはそのままです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "プレビューで書き出したら容量が増えました。なぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "すでに圧縮されているPDFや文字が中心のPDFは、Quartzフィルタで大きくなることがあります。そのときは元のファイルを使うか、上限を決めて保存できるアプリを使います。上限より小さいPDFは、Dropfitは圧縮し直さずにそのまま複製します。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでPDFを圧縮する方法（10MB・5MB以下に）",
+          "item": "https://dropfit.kr/ja/guide/mac-pdf-size/"
+        }
+      ]
+    }
+  ]
+}

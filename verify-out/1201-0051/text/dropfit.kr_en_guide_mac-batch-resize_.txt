@@ -1,0 +1,165 @@
+URL https://dropfit.kr/en/guide/mac-batch-resize/
+FINAL https://dropfit.kr/en/guide/mac-batch-resize/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to resize many photos at once on Mac (e.g. to 1080 px wide)
+
+November 2026 · macOS 14 or later
+
+There are two free ways to resize many photos at once on a Mac. Select them in Finder, Control-click, and choose Quick Actions → Convert Image with an image size (Small, Medium, Large), or open them all in Preview and use Tools → Adjust Size to enter a width in pixels. If you often need an exact width such as 1080 px, an app where you enter it once and save every photo is quicker.
+
+iPhone and camera photos are often over 4000 px wide, so they upload slowly or hit size limits on blogs, stores and email. You can shrink them on your Mac without uploading them anywhere.
+
+1. Finder Quick Actions (free, simplest)
+Select the photos in Finder.
+Control-click and choose Quick Actions → Convert Image.
+Pick a format and an image size (Small, Medium, Large or Actual Size), then convert.
+
+New files appear in the same folder and the originals stay. You can't enter an exact number such as 1080 px, though.
+
+2. Preview Adjust Size (free, exact pixels)
+Select the photos and open them in Preview.
+Click in the sidebar and press ⌘A to select them all.
+Choose Tools → Adjust Size, switch the unit to pixels and enter the width. Keep "Scale proportionally" on.
+Close the window; the changes are saved.
+
+Preview saves over the originals, so duplicate them first if you need them.
+
+3. Save at a set width: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Drag the photos onto the circle on your desktop and drop them on the "Crop" slot around it.
+In the Crop window, choose Custom and enter 1080 in the width box only. The height follows the ratio.
+Pick a format (such as JPG) and a maximum file size if you need them, then click Save.
+Every photo is saved 1080 px wide next to the original. The originals stay untouched.
+
+To resize without cutting anything off, leave the frame as it is and save.
+
+Compared
+Method	Price	Setting the size	Originals	Upload
+Finder Quick Actions	Free (built in)	Small, Medium, Large only	Kept	None
+Preview Adjust Size	Free (built in)	Exact pixels	Overwritten	None
+Dropfit	Dropfit Pro (one-time)	Exact pixels, plus a file size limit	Kept	None
+Online resizers	Mostly free	Varies	-	Uploaded to a server
+
+Format conversion and merging PDFs are free; Crop and presets are part of Dropfit Pro. Try every Pro feature free for 7 days with no card, and the free features keep working after the trial. Full refund within 14 days of purchase, no questions asked.
+
+FAQ
+Can I resize many photos at once on a Mac for free?
+
+Yes. Select them in Finder and use Quick Actions → Convert Image, or select them all in Preview and use Tools → Adjust Size to enter a width in pixels.
+
+Does resizing also make the files smaller?
+
+Usually by a lot. If the site also has a file size limit, set a maximum size in Dropfit and the photos are saved under it.
+
+What if some photos are portrait and some landscape?
+
+With only the width filled in, each photo keeps its own ratio and is set to that width. If the long side must match, put the portrait photos in a separate batch and fill in the height instead.
+
+Related guides
+How to crop many photos to the same ratio on Mac
+Photo too large to upload? Get it under 1 MB
+How to convert images on Mac: HEIC and PNG to JPG in bulk
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to resize many photos at once on Mac (e.g. to 1080 px wide)
+description: Make many photos smaller on a Mac without uploading them: Finder Quick Actions, Preview's Adjust Size, and Dropfit for Mac with an exact width.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-batch-resize/
+og:title: How to resize many photos at once on Mac (e.g. to 1080 px wide)
+og:description: Batch resize photos on Mac, no uploads. Finder, Preview and an app compared.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-batch-resize/#article",
+      "headline": "How to resize many photos at once on Mac (e.g. to 1080 px wide)",
+      "description": "Make many photos smaller on a Mac without uploading them: Finder Quick Actions, Preview's Adjust Size, and Dropfit for Mac with an exact width.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-batch-resize/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-batch-resize/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I resize many photos at once on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Select them in Finder and use Quick Actions → Convert Image, or select them all in Preview and use Tools → Adjust Size to enter a width in pixels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does resizing also make the files smaller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually by a lot. If the site also has a file size limit, set a maximum size in Dropfit and the photos are saved under it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if some photos are portrait and some landscape?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With only the width filled in, each photo keeps its own ratio and is set to that width. If the long side must match, put the portrait photos in a separate batch and fill in the height instead."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to resize many photos at once on Mac (e.g. to 1080 px wide)",
+          "item": "https://dropfit.kr/en/guide/mac-batch-resize/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+URL https://note.com/royal_ram8278/n/n1148f17f645e
+FINAL https://note.com/royal_ram8278/n/n1148f17f645e
+STATUS 200
+
+メインコンテンツへスキップ
+投稿
+ログイン
+会員登録
+
+イ・ジョンフン｜Dropfit
+
+締め切り前、iPhoneのHEIC写真がアップロードできず、変換サイトで1つずつ変換しました。「一度で済ませてくれるツールはないのか？」と思い、Mac用の画像・PDF変換アプリ「Dropfit」を自分で作りました。ドラッグすれば、おわります。開発者のイ・ジョンフンです。
+フォロー
+納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる
+2
+イ・ジョンフン｜Dropfit
+2026年11月29日 21:20
+
+納品の前に、いつも同じ作業があります。
+
+撮影した写真30枚を、SNS用に幅1080pxでそろえる。
+ショップの商品ページは5MBまで。求人サイトのプロフィールは1MBまで。
+
+出す先ごとに上限が違うので、そのたびにプレビューを開いて、サイズを入れて、1枚ずつ書き出します。
+変換サイトに上げる方法もありますが、クライアントの写真を外のサイトに上げるのは、少し気になります。
+
+「一度決めた数字を、毎回入れ直さなくていい方法はないのか」
+
+そう思って、Dropfitを作りました。
+
+
+
+
+画面の円に、画像やフォルダをドラッグして「形式」を選ぶだけです。新しいファイルは元のファイルの隣に保存され、元のファイルはそのままです。処理はすべてMacの中で行います。
+
+幅1080pxや5MBのような、よく使う組み合わせはプリセットとして残せます。次からは、その枠に置くだけです。
+
+・無料：JPG・PNG・HEIC・WebPなどの形式変換、フォルダごとの変換、PDFの結合・分割
+・Dropfit Pro（買い切り・サブスクなし）：プリセット、同じ比率でまとめて切り抜き、プリセットごとの保存先
+・最初の14日間はProも無料。カード登録なし
+・対応はmacOS 14以降（Apple公証済み）
+
+Finderやプレビューだけで幅をそろえる手順は、こちらにまとめています。
+
+方法 ↓
+https://dropfit.kr/ja/guide/mac-batch-resize/?from=jp-note2
+
+使ってみて不便な点があれば、コメントで教えてください。すぐに直します。
+
+開発者のイ・ジョンフンです。
+ありがとうございました。
+
+いいなと思ったら応援しよう！
+チップで応援する
+#業務効率化
+#個人開発
+#Macアプリ
+#画像圧縮
+#画像変換
+#画像リサイズ
+#一括変換
+#ローカル処理
+#Dropfit
+2
+
+イ・ジョンフン｜Dropfit
+
+フォロー
+締め切り前、iPhoneのHEIC写真がアップロードできず、変換サイトで1つずつ変換しました。「一度で済ませてくれるツールはないのか？」と思い、Mac用の画像・PDF変換アプリ「Dropfit」を自分で作りました。ドラッグすれば、おわります。開発者のイ・ジョンフンです。
+トップ
+コンピュータ・IT
+アプリケーション
+コメント
+
+コメントを投稿するには、ログインまたは会員登録をお願いします。
+
+あなたへのおすすめ
+2
+noteプレミアム
+note pro
+ヘルプ
+プライバシー
+クリエイターへのお問い合わせ
+フィードバック
+ご利用規約
+通常ポイント利用特約
+加盟店規約
+資金決済法に基づく表示
+特商法表記
+投資情報の免責事項
+
+=== 메타 ===
+TITLE: 納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる｜イ・ジョンフン｜Dropfit
+description: 納品の前に、いつも同じ作業があります。  撮影した写真30枚を、SNS用に幅1080pxでそろえる。 ショップの商品ページは5MBまで。求人サイトのプロフィールは1MBまで。  出す先ごとに上限が違うので、そのたびにプレビューを開いて、サイズを入れて、1枚ずつ書き出します。 変換サイトに上げる方法もありますが、クライアントの写真を外のサイトに上げるのは、少し気になります。  「一度決めた数字を、毎回入れ直さなくていい方法はないのか」  そう思って、Dropfitを作りました。     画面の円に、画像やフォルダをドラッグして「形式」を選ぶだけです。新しいファイルは元のファイルの隣に保存
+twitter:url: https://note.com/royal_ram8278/n/n1148f17f645e
+twitter:app:id:iphone: 906581110
+twitter:app:name:iphone: note（ノート）
+twitter:app:url:iphone: note://note/n1148f17f645e
+twitter:app:id:googleplay: mu.note
+twitter:app:name:googleplay: note（ノート）
+twitter:app:url:googleplay: note.mu://note/n1148f17f645e
+og:title: 納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる｜イ・ジョンフン｜Dropfit
+og:description: 納品の前に、いつも同じ作業があります。  撮影した写真30枚を、SNS用に幅1080pxでそろえる。 ショップの商品ページは5MBまで。求人サイトのプロフィールは1MBまで。  出す先ごとに上限が違うので、そのたびにプレビューを開いて、サイズを入れて、1枚ずつ書き出します。 変換サイトに上げる方法もありますが、クライアントの写真を外のサイトに上げるのは、少し気になります。  「一度決めた数字を、毎回入れ直さなくていい方法はないのか」  そう思って、Dropfitを作りました。     画面の円に、画像やフォルダをドラッグして「形式」を選ぶだけです。新しいファイルは元のファイルの隣に保存
+og:url: https://note.com/royal_ram8278/n/n1148f17f645e
+og:site_name: note（ノート）
+og:image: https://assets.st-note.com/production/uploads/images/342396290/rectangle_large_type_2_3538e1d829e6cacc45578e560ed42fa5.png?fit=bounds&quality=85&width=1280
+og:type: article
+twitter:card: summary_large_image
+twitter:site: @note_PR
+twitter:title: 納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる｜イ・ジョンフン｜Dropfit
+twitter:description: 納品の前に、いつも同じ作業があります。  撮影した写真30枚を、SNS用に幅1080pxでそろえる。 ショップの商品ページは5MBまで。求人サイトのプロフィールは1MBまで。  出す先ごとに上限が違うので、そのたびにプレビューを開いて、サイズを入れて、1枚ずつ書き出します。 変換サイトに上げる方法もありますが、クライアントの写真を外のサイトに上げるのは、少し気になります。  「一度決めた数字を、毎回入れ直さなくていい方法はないのか」  そう思って、Dropfitを作りました。     画面の円に、画像やフォルダをドラッグして「形式」を選ぶだけです。新しいファイルは元のファイルの隣に保存
+twitter:image: https://assets.st-note.com/production/uploads/images/342396290/rectangle_large_type_2_3538e1d829e6cacc45578e560ed42fa5.png?fit=bounds&quality=85&width=1280
+SCRIPT: {"@context":"http://schema.org","@graph":[{"@type":"BlogPosting","mainEntityOfPage":"https://note.com/royal_ram8278/n/n1148f17f645e","headline":"納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる","keywords":"業務効率化,Macアプリ,個人開発,画像変換,一括変換,画像圧縮,画像リサイズ,ローカル処理,Dropfit","datePublished":"2026-11-29T21:20:27.000+09:00","dateModified":"2026-11-29T21:20:27.000+09:00","author":{"@type":"Person","name":"イ・ジョンフン｜Dropfit","url":"https://note.com/royal_ram8278"},"publisher":{"@type":"Organization","name":"note（ノート）","logo":{"@type":"ImageObject","url":"https://assets.st-note.com/poc-image/manual/production/logo_202212.png","width":"216","height":"55"}},"image":{"@type":"ImageObject","url":"https://assets.st-note.com/production/uploads/images/342396290/rectangle_large_type_2_3538e1d829e6cacc45578e560ed42fa5.png","width":1200,"height":628},"description":"納品の前に、いつも同じ作業があります。  撮影した写真30枚を、SNS用に幅1080pxでそろえる。 ショップの商品ページは5MBまで。求人サイトのプロフィールは1MBまで。  出す先ごとに上限が違うので、そのたびにプレビューを開いて、サイズを入れて、1枚ずつ書き出します。 変換サイトに上げる方法もありますが、クライアントの写真を外のサイトに上げるのは、少し気になります。  「一度決めた数字を、毎回入れ直さなくていい方法はないのか」  そう思って、Dropfitを作りました。     画面の円に、画像やフォルダをドラッグして「形式」を選ぶだけです。新しいファイルは元のファイルの隣に保存"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://note.com","name":"トップ"}},{"@type":"ListItem","position":2,"item":{"@id":"https://note.com/topic/computer_it","name":"コンピュータ・IT"}},{"@type":"ListItem","position":3,"item":{"@id":"https://note.com/topic/computer_it/applications","name":"アプリケーション"}},{"@type":"ListItem","position":4,"item":{"@id":"https://note.com/royal_ram8278/n/n1148f17f645e","name":"納品先ごとに画像サイズを選び直す作業を、Macで一度で終わらせる"}}]},{"@context":"https://schema.org/","@type":"ImageObject","contentUrl":"https://assets.st-note.com/production/uploads/images/342432338/picture_pc_e346f41edacd59319cea132925cb0d24.gif","creator":{"@type":"Person","name":"イ・ジョンフン｜Dropfit"}}]}

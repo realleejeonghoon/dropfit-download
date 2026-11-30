@@ -1,0 +1,161 @@
+URL https://dropfit.kr/en/guide/mac-batch-crop/
+FINAL https://dropfit.kr/en/guide/mac-batch-crop/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to crop many photos to the same ratio on Mac (1:1, 4:5)
+
+November 2026 · macOS 14 or later
+
+Preview, the Mac's built-in viewer, crops one photo at a time from a selection you draw. To crop many photos to the same ratio, an app that puts the same frame on every photo is quicker. In Dropfit for Mac you drop the photos, pick 1:1, 4:5, 3:4 or 16:9, move the frame only where needed, and save them all at once.
+
+Ten photos for an Instagram post at 4:5, or product shots that all need to be square: cropping them one by one in Preview, the ratios drift a little each time. Online croppers work, but your originals go to someone else's server.
+
+1. Preview, one at a time (free)
+Open the photo in Preview.
+Choose Tools → Rectangular Selection and draw the area. Hold Shift while dragging for a square.
+Choose Tools → Crop, then save.
+
+Ratios other than square, such as 4:5 or 3:4, you match by eye from the selection size, for every photo. Preview saves over the original, so duplicate it first if you need it.
+
+2. Pick the ratio once: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Drag the photos onto the circle on your desktop and drop them on the "Crop" slot around it. You can also Control-click the circle and choose "Choose Images to Crop…"
+In the Crop window, pick a ratio: Free, 1:1, 4:5, 3:4, 16:9 or Custom.
+Every photo gets a frame at that ratio. Flip through and move the frame only on the photos that need it.
+Click Save. Files like "photo (cropped).jpg" are saved next to the originals, which stay untouched.
+
+The same window sets the format (JPG, PNG and more) and a maximum file size, so cropping and shrinking happen in one step. For exact pixels, such as 1080×1350, enter the width and height in Custom.
+
+Common ratios
+1:1: square Instagram posts, product photos
+4:5: portrait Instagram posts
+3:4: ID and portrait photos
+16:9: YouTube thumbnails, slides
+Compared
+Method	Price	Choosing a ratio	Many photos	Upload
+Preview	Free (built in)	Square with Shift, others by eye	One at a time	None
+Dropfit	Dropfit Pro (one-time)	1:1, 4:5, 3:4, 16:9, Custom	Many at once	None
+Online croppers	Mostly free	Varies	Varies	Uploaded to a server
+
+Format conversion and merging PDFs are free; Crop and presets are part of Dropfit Pro. Try every Pro feature free for 7 days with no card, and the free features keep working after the trial. Full refund within 14 days of purchase, no questions asked.
+
+FAQ
+Can I crop many photos to the same ratio at once on a Mac?
+
+Preview crops one photo at a time. Dropfit puts the same frame on every photo after you pick the ratio once, and saves them all together.
+
+What if each photo needs a different crop position?
+
+Flip through the photos in Dropfit's Crop window and move the frame. The ratio stays the same.
+
+Are my originals replaced?
+
+No. Dropfit saves new files such as "photo (cropped).jpg" next to the originals. Preview saves over the original, so duplicate it first.
+
+Related guides
+How to resize many photos at once on Mac
+How to resize an ID photo to under 500 KB or 1 MB on Mac
+How to convert images on Mac: HEIC and PNG to JPG in bulk
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to crop many photos to the same ratio on Mac (1:1, 4:5)
+description: Crop a batch of photos to 1:1, 4:5, 3:4 or 16:9 on a Mac without uploading them. Preview one by one vs. Dropfit for Mac, which sets the same frame on every photo.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-batch-crop/
+og:title: How to crop many photos to the same ratio on Mac (1:1, 4:5)
+og:description: Crop many photos to 1:1 or 4:5 at once on Mac, no uploads. Preview vs. an app.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-batch-crop/#article",
+      "headline": "How to crop many photos to the same ratio on Mac (1:1, 4:5)",
+      "description": "Crop a batch of photos to 1:1, 4:5, 3:4 or 16:9 on a Mac without uploading them. Preview one by one vs. Dropfit for Mac, which sets the same frame on every photo.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-batch-crop/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-batch-crop/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I crop many photos to the same ratio at once on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Preview crops one photo at a time. Dropfit puts the same frame on every photo after you pick the ratio once, and saves them all together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if each photo needs a different crop position?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flip through the photos in Dropfit's Crop window and move the frame. The ratio stays the same."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my originals replaced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Dropfit saves new files such as \"photo (cropped).jpg\" next to the originals. Preview saves over the original, so duplicate it first."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to crop many photos to the same ratio on Mac (1:1, 4:5)",
+          "item": "https://dropfit.kr/en/guide/mac-batch-crop/"
+        }
+      ]
+    }
+  ]
+}

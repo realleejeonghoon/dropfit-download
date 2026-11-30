@@ -1,0 +1,178 @@
+URL https://dropfit.kr/ja/guide/mac-pdf-merge/
+FINAL https://dropfit.kr/ja/guide/mac-pdf-merge/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+MacでPDFを結合する方法
+
+2026年11月 · macOS 14以降
+
+MacでPDFを手早く結合するには、Finderでファイルを選び、Controlキーを押しながらクリックしてクイックアクション → PDFを作成を選びます。ページ単位で並べ替えたいときはプレビューを使います。よく結合する方で、順番とファイル名を一度に決めたいなら、小さなアプリが速いです。どの方法もファイルはアップロードされません。
+
+「PDF1つにまとめて送ってください」はよくある依頼です。契約書や身分証のスキャンを、結合のためだけにWebサイトへアップロードするのは気が引けます。Macなら何も入れずにできます。
+
+1. Finderで結合（いちばん速い）
+Finderで、まとめたいPDFや画像をすべて選びます。
+Controlキーを押しながらクリックし、クイックアクション → PDFを作成を選びます。
+結合したPDFが同じフォルダにできます。
+
+順番を変える画面はありません。順番が大事なときは、先にファイル名の頭に01、02…と付けておきます。
+
+2. プレビューでページを並べる
+最初のPDFをプレビューで開きます。
+表示 → サムネールを選び、左にページ一覧を出します。
+次のPDFをFinderからその一覧の入れたい位置へドラッグします。
+一覧のページをドラッグして順番を変えます。
+ファイル → PDFとして書き出すを選び、新しい名前で保存します。
+
+そのまま保存すると、最初に開いた元のPDFが変わります。元を残したいときは「PDFとして書き出す」を使います。
+
+3. 順番と名前を一度に：Dropfit for Mac
+
+Dropfit for Macは私が作っている、デスクトップに円として置かれる小さなアプリです。円のPDFの上にファイルをドラッグすると、1つのPDFになります。
+
+PDFや写真を選び、円のPDFの上にドラッグします。
+順番の画面で、ファイルをドラッグして並べ替えるか、名前順に並べます。上にファイル数と合計ページ数が出ます。
+ファイル名を入力してReturnキーを押します。
+結合したPDFが最初のファイルの隣に保存されます。
+PDFの文字や線はくっきりしたまま。ページはそのままコピーされます。
+写真は1枚が1ページになり、元の向きのままです。
+名前を空にすると最初のファイル名になります。フォルダごとドラッグするとフォルダ名になります。
+
+PDFの結合は無料で、登録も回数制限もありません。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+比較
+方法	料金	写真とPDFを混ぜる	順番	アップロード
+Finder PDFを作成	無料（標準機能）	できる	順番の画面なし	なし
+プレビュー	無料（標準機能）	PDF同士がいちばん楽	ページをドラッグ	なし
+Dropfit for Mac	無料	できる	ファイルをドラッグ・名前順	なし
+PDF結合サイト	多くは無料（制限あり）	サイトによる	できる	サーバーにアップロード
+送る前に
+容量の上限があるときは、結合したファイルを選んで⌘Iで大きさを確かめます。スキャンや写真が入るとPDFはすぐ大きくなります。
+パスワード付きのPDFは、ロックを外してから結合します。
+契約書や身分証の書類は、Macの中で結合すれば他人のサーバーに残りません。
+よくある質問
+MacでPDFを無料で結合できますか？
+
+できます。Finderのクイックアクション「PDFを作成」とプレビューはmacOSの標準機能で、Dropfit for MacのPDF結合も無料です。
+
+写真とPDFを1つのファイルにまとめられますか？
+
+FinderのPDFを作成とDropfit for Macは、写真とPDFを1つのPDFにまとめられます。写真は1枚が1ページになります。
+
+結合すると元のPDFは変わりますか？
+
+FinderとDropfitは新しいファイルを作り、元のファイルはそのままです。プレビューでそのまま保存すると最初に開いたPDFが変わるので、「PDFとして書き出す」で新しいファイルを作ります。
+
+関連ガイド
+MacでHEICをJPGに変換する方法
+Macで写真の容量を小さくする方法
+
+Dropfit for Mac · PDFの結合は無料
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple プレビューユーザガイド（PDFの結合）、Apple Mac ユーザガイド（Finderのクイックアクション）。2026年11月24日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: MacでPDFを結合する方法（写真とPDFを1つに・アップロードなし）
+description: アップロードせずにMacだけでPDFや写真を1つのPDFにまとめる3つの方法（Finderのクイックアクション、プレビュー、Dropfit for Mac）。ページの順番とファイル名の決め方も比較。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-pdf-merge/
+og:title: MacでPDFを結合する方法（写真とPDFを1つに・アップロードなし）
+og:description: MacでPDFを結合。Finder・プレビュー・アプリを比較、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-merge/#article",
+      "headline": "MacでPDFを結合する方法（写真とPDFを1つに・アップロードなし）",
+      "description": "アップロードせずにMacだけでPDFや写真を1つのPDFにまとめる3つの方法（Finderのクイックアクション、プレビュー、Dropfit for Mac）。ページの順番とファイル名の決め方も比較。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-pdf-merge/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-merge/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MacでPDFを無料で結合できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Finderのクイックアクション「PDFを作成」とプレビューはmacOSの標準機能で、Dropfit for MacのPDF結合も無料です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "写真とPDFを1つのファイルにまとめられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FinderのPDFを作成とDropfit for Macは、写真とPDFを1つのPDFにまとめられます。写真は1枚が1ページになります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "結合すると元のPDFは変わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FinderとDropfitは新しいファイルを作り、元のファイルはそのままです。プレビューでそのまま保存すると最初に開いたPDFが変わるので、「PDFとして書き出す」で新しいファイルを作ります。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでPDFを結合する方法（写真とPDFを1つに・アップロードなし）",
+          "item": "https://dropfit.kr/ja/guide/mac-pdf-merge/"
+        }
+      ]
+    }
+  ]
+}

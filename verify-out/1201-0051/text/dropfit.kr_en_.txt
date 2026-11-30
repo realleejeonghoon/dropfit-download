@@ -1,0 +1,392 @@
+URL https://dropfit.kr/en/
+FINAL https://dropfit.kr/en/
+STATUS 200
+
+Dropfit
+How it works
+Pricing
+FAQ
+Send to Mac
+
+Dropfit, the image and PDF converter for Mac
+
+Dropfit is a Mac app.
+Send this link to your Mac and download it there.
+
+Send to Mac
+
+Or get the link by email
+
+Email address
+Email me the link
+
+We send one email with the link and don’t keep your address.
+
+Trip.heic
+Trip.heic
+Trip.png
+PNG
+PNG
+Crop
+Drag the photo onto Dropfit in the middle
+Drag files onto Dropfit.
+
+What people use it for
+
+For online sellers
+
+Marketplaces have different file size limits. You shrink photos again and again.
+
+Save each limit as a preset in Dropfit. Drag photos onto it, and they fit.
+
+For content creators
+
+Thumbnails at 16:9, feed posts at 4:5. You crop them one by one.
+
+Drag a batch onto Dropfit, pick a ratio, and they’re all cropped at once.
+
+For job applicants
+
+Your photo is “too large.” Your documents are separate files.
+
+Dropfit shrinks the photo to fit and merges the files into one PDF.
+
+For college and grad students
+
+The assignment must be one PDF. Your notes are photos and separate files.
+
+Drag them all onto Dropfit, and photos and PDFs become one PDF.
+
+For freelance designers
+
+To merge client PDFs, you upload them to a website.
+
+Dropfit merges them on your Mac. Nothing is uploaded.
+
+For photo editors
+
+Some sites don’t accept iPhone photos (HEIC).
+
+Drag a whole folder onto Dropfit and choose JPG. Every photo is converted.
+
+D
+r
+o
+p
+f
+i
+t
+
+Dropfit, the image and PDF converter for Mac
+
+Drag, drop, done.
+
+Images and PDFs in the format and size you need.
+One file or a whole folder.
+
+Free to use · 7-day Dropfit Pro trial · macOS 14 or later
+
+Finder
+File
+Edit
+View
+Go
+Window
+Help
+Mon Nov 30 3:41 PM
+Trip.heic
+Trip.png
+Beach.heic
+Beach.png
+Desert.heic
+Desert.png
+Forest.heic
+Forest.png
+Sunset.heic
+Sunset.png
+Alley.heic
+Alley.png
+Cafe.heic
+Cafe.png
+Trip Photos
+Trip Photos (JPG)
+Day 1.heic
+Day 2.heic
+Day 3.heic
+Day 4.heic
+Day 5.heic
+Day 6.heic
+PDF
+Day 1 and 5 more.pdf
+Beach.heic
+Beach (crop).heic
+PNG
+PNG
+Crop
+Trip.heic
+Beach.heic
+Desert.heic
+Forest.heic
+Sunset.heic
+Alley.heic
+Cafe.heic
+Trip Photos
+Day 1.heic
+Day 2.heic
+Day 3.heic
+Day 4.heic
+Day 5.heic
+Day 6.heic
+Beach.heic
+Drag, choose, done.
+JPG
+PNG
+HEIC
+WebP
+TIFF
+GIF
+BMP
+PDF
+01
+Drag to Dropfit
+
+Drag images, PDFs or folders to the Dropfit circle. It stays on your screen.
+
+02
+Choose a format
+
+The formats fan out. Drag onto the one you want.
+
+03
+Let go. Done.
+
+A new file is saved in the same folder. Your original stays unchanged.
+
+Skip the converter sites. Keep Dropfit on your screen.
+
+“File too large.” How many converter sites has that message sent you to?
+
+Converter sites
+
+free image converter
+compress photo
+merge PDF
++
+Upload, wait, download, site after site
+Many limit free use, then ask you to sign up or pay
+Your photos and contracts go to someone else’s server
+
+Next file, start over.
+
+Dropfit
+
+Trip.heic
+Trip.heic
+Trip.png
+Beach.heic
+Desert.heic
+Forest.heic
+Beach.heic
+Desert.heic
+Forest.heic
+Beach.png
+Desert.png
+Forest.png
+Trip
+Trip
+Trip (PNG)
+Beach.heic
+Desert.heic
+Forest.heic
+Beach.heic
+Desert.heic
+Forest.heic
+PDF
+Beach and 2 more.pdf
+Beach.heic
+Beach.heic
+Beach (crop).heic
+Product.heic
+4.2 MB
+Product.heic
+4.2 MB
+Product.jpg
+Up to 2 MB · Uploads folder
+PNG
+PNG
+Crop
+One file
+PNG
+PNG
+Crop
+Many files
+PNG
+PNG
+Crop
+A whole folder
+PNG
+PNG
+Crop
+Merge into one PDF
+PNG
+PNG
+Crop
+Crop
+PNG
+PNG
+Crop
+Use a preset
+PNG
+PNG
+Crop
+One file
+
+Drag, drop, done. Your original stays unchanged.
+
+Free
+
+$0
+
+No account needed · No conversion limits · Stays free after the trial
+
+Convert images and PDFs JPG·PNG·HEIC·WebP·TIFF·GIF·BMP·PDF
+Many files or a whole folder at once
+Merge and split PDFs
+Automatic updates
+Send to Mac
+Dropfit Pro
+
+$6.99 $9.99
+
+Launch price · Until Dec 31, 2026 (KST) · One-time purchase · No subscription
+Ends in 30 days 23:17:40
+
+Save format and file size as presets
+Up to 6 presets, set up for your work
+Crop many images to one aspect ratio
+1:1 · 4:5 · 16:9 and more
+Watermark many images at once
+Text and image · save as presets
+Compress to a size limit
+Photos and PDFs
+A save location for each preset
+Everything in Free
+Buy Dropfit Pro
+ · $6.99
+
+Try Dropfit Pro free for 7 days, no credit card required · 14-day money-back guarantee
+
+Buy for your team
+
+One license per person. The same Dropfit Pro, one-time purchase, no subscription.
+
+5+ users
+Contact us
+Team pricing in your currency
+Email us
+
+Email us your company name and number of users. We’ll send a quote and purchase instructions.
+
+Notarized by Apple
+Files are processed on your Mac
+Payments and receipts handled by Paddle, our reseller
+Refund Policy
+FAQ
+What is Dropfit?
+
+Dropfit is an image and PDF converter for Mac, made by Usul. When a site says “File too large,” you don’t need to hunt for a converter site. Drag photos and PDFs onto the circle on your screen and choose the format and size you need. No account, no uploads. Your files stay on your Mac. Dropfit for Mac was released on November 19, 2026, and is not related to the fitness app or clothing brand with the same name.
+
+How do I install it?
+What happens after 7 days?
+How do I pay?
+How do I activate Dropfit Pro?
+Can I use it on more than one Mac?
+Lost your license key?
+
+Came here with one of these?
+HEIC photos won’t open · Merge PDFs into one · Shrink a PDF · Shrink photos · Photos into one PDF · “File too large” on upload · All guides
+
+Dropfit
+Drag, drop, done.
+
+Dropfit Pro is free for your first 7 days · 14-day money-back guarantee
+
+Send to Mac
+Dropfit · Usul · Jeonghoon Lee · Business registration no. 372-57-00909 · Hosted by GitHub, Inc.
+Unit 1509, Building 103, 8 Hangang-daero 43-gil, Yongsan-gu, Seoul, Republic of Korea · +82 10-9617-9325 · leejeonghoon.official@gmail.com
+Guides
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Dropfit for Mac · Image and PDF converter
+description: Dropfit is a tool for creators who work on a Mac: an image and PDF converter for macOS. Drag files onto it and they become JPG, PNG, HEIC, WebP, TIFF, GIF, BMP or PDF, in the size you need, saved next to the original.
+og:type: website
+og:site_name: Dropfit
+og:title: Dropfit for Mac · Image and PDF converter
+og:description: Drag, drop, done. Images and PDFs in the format and size you need, right on your Mac.
+og:url: https://dropfit.kr/en/
+og:image: https://dropfit.kr/assets/og-en.png?v=1
+og:image:width: 1200
+og:image:height: 630
+og:image:alt: Dropfit app icon with the words ‘Drag, drop, done. Dropfit for Mac · Image and PDF converter’
+og:locale: en_US
+twitter:card: summary_large_image
+twitter:image: https://dropfit.kr/assets/og-en.png?v=1
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://dropfit.kr/en/#webpage",
+  "url": "https://dropfit.kr/en/",
+  "name": "Dropfit for Mac",
+  "description": "Dropfit for Mac, an image and PDF converter for macOS.",
+  "inLanguage": "en",
+  "isPartOf": { "@id": "https://dropfit.kr/#website" },
+  "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://dropfit.kr/#app",
+    "name": "Dropfit for Mac",
+    "description": "Dropfit is a tool for creators who work on a Mac: an image and PDF converter for macOS. Drag images and PDFs onto a circle on your screen to convert them to JPG, PNG, HEIC, WebP, TIFF, GIF, BMP or PDF, in the size you need. Files stay on your Mac.",
+    "alternateName": ["Dropfit", "드롭핏", "드롭핏 맥 앱"],
+    "disambiguatingDescription": "A Mac app that converts and merges images and PDFs. Not the DRAW FIT clothing brand or the dropfit.app fitness app. Version 1.0 released on November 19, 2026; downloaded directly from dropfit.kr, not the Mac App Store.",
+    "applicationCategory": "MultimediaApplication",
+    "applicationSubCategory": "Image and PDF converter",
+    "operatingSystem": "macOS 14 or later",
+    "softwareVersion": "1.0",
+    "datePublished": "2026-11-19",
+    "downloadUrl": "https://dropfit.kr/en/",
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Dropfit Pro", "price": "9.99", "priceCurrency": "USD" }
+    ],
+    "author": {
+      "@type": "Person",
+      "@id": "https://dropfit.kr/#founder",
+      "name": "Jeonghoon Lee",
+      "jobTitle": "Founder",
+      "worksFor": { "@type": "Organization", "name": "Usul" },
+      "sameAs": [
+        "https://blog.naver.com/miles_cch",
+        "https://www.instagram.com/leejeonghoon.gut/",
+        "https://www.threads.net/@leejeonghoon.gut"
+      ]
+    }
+  }
+}
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is Dropfit?", "acceptedAnswer": {"@type": "Answer", "text": "Dropfit is an image and PDF converter for Mac, made by Usul. When a site says “File too large,” you don’t need to hunt for a converter site. Drag photos and PDFs onto the circle on your screen and choose the format and size you need. No account, no uploads. Your files stay on your Mac. Dropfit for Mac was released on November 19, 2026, and is not related to the fitness app or clothing brand with the same name."}},
+    {"@type": "Question", "name": "How do I install it?", "acceptedAnswer": {"@type": "Answer", "text": "Open the zip and double-click Dropfit. If macOS asks, click Open. Then click Move to put Dropfit in your Applications folder. Dropfit is notarized by Apple, so you’ll see these prompts only the first time."}},
+    {"@type": "Question", "name": "What happens after 7 days?", "acceptedAnswer": {"@type": "Answer", "text": "Converting files and folders, and merging and splitting PDFs, stay free. Presets, cropping, watermarks, compression and save locations need Dropfit Pro. Your presets are kept."}},
+    {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Pay by card or another method shown at checkout. Cards issued in any country are accepted. Paddle, our reseller, handles payment, sales tax and receipts."}},
+    {"@type": "Question", "name": "How do I activate Dropfit Pro?", "acceptedAnswer": {"@type": "Answer", "text": "We email your license key after payment. Open that email on your Mac and click Open Dropfit to activate Dropfit Pro. You can pay on your phone, too."}},
+    {"@type": "Question", "name": "Can I use it on more than one Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on every Mac you personally use. For a company or team, each person needs their own license."}},
+    {"@type": "Question", "name": "Lost your license key?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the email you used to buy Dropfit, and we’ll send it again."}}
+  ]
+}

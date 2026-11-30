@@ -1,0 +1,98 @@
+URL https://disquiet.io/products/dropfit
+FINAL https://disquiet.io/products/dropfit
+STATUS 200
+
+홈
+프로덕트
+그룹
+아티클
+사람들
+더 보기
+드롭핏 (Dropfit)
+
+끌어다 놓으면 이미지 변환·PDF 합치기가 끝나는 맥 앱
+
+0
+팔로우
+방문하기
+
+1 팔로워
+
+1 / 5
+소개
+드롭핏은 맥 화면에 떠 있는 동그라미에 파일을 끌어다 놓으면 변환이 끝나는 앱입니다.
+
+아이폰 HEIC 사진을 JPG·PNG로 바꾸고, 사진 여러 장을 PDF 한 파일로 합치고, PDF를 나누고, 폴더 하나를 통째로 바꿉니다.
+
+바뀐 파일은 원본이 있던 폴더에 바로 생깁니다.
+
+사진은 처음부터 맥 밖으로 올라가지 않습니다.
+
+Dropfit Pro에서는 올리는 곳마다 다른 포맷·용량·저장 위치를 칸마다 정해 둘 수 있습니다.
+
+다음부터는 그 칸에 끌어다 놓기만 하면 됩니다. 사진 자르기도 됩니다.
+
+변환·폴더째 바꾸기·PDF 합치기·나누기는 무료입니다.
+
+Dropfit Pro는 14,900원이고, 12/31까지는 9,900원입니다. 
+한 번 구입하면 계속 쓰시고 구독은 없습니다.
+
+카드 등록 없이 14일 동안 모든 기능을 써 보실 수 있습니다.
+인텔 맥(macOS 14 이상)에서도 됩니다.
+팀
+
+이정훈
+
+관리자
+포스트
+
+아직 포스트가 없습니다.
+
+댓글
+
+로그인 후 댓글을 남길 수 있습니다.
+
+아직 댓글이 없습니다.
+
+디스콰이엇에 오신 걸 환영해요
+
+로그인하면 글을 쓰고 댓글·좋아요를 남길 수 있어요.
+
+로그인
+가입하기
+인기 프로덕트
+
+Patch Ticker
+
+쓰는 제품 기준으로 CVE·보안 취약점을 10분마다 요약해 주는 보안 현황판
+
+HiddenData
+
+가상 드라이브 설치 없이 브라우저에서 바로 쓰는 구글 드라이브 제로-지식(Zero-Knowledge) 암호화 확장 프로그램
+
+총총
+
+현관에서 잠금화면으로 확인하는 내 출근 버스와 지하철
+
+LOWP (로프)
+
+쇼핑·중고·부동산·통신비까지, 전국 최저가를 찾아 주는 무료 AI
+
+리얼마진 (RealMargin)
+
+배달 수수료·식자재·부가세·세금까지 빼고, 메뉴 하나에 진짜 남는 돈을 계산해 주는 외식업 손익 도구
+
+=== 메타 ===
+TITLE: 드롭핏 (Dropfit) | Disquiet*
+description: 끌어다 놓으면 이미지 변환·PDF 합치기가 끝나는 맥 앱
+og:description: 끌어다 놓으면 이미지 변환·PDF 합치기가 끝나는 맥 앱
+og:type: website
+og:image: https://disquiet.io/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTAyOTkyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--c617910572e51768243bcf31132651d480e08716/%E1%84%8A%E1%85%A5%E1%86%B7%E1%84%82%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%AF-%E1%84%85%E1%85%A9%E1%84%80%E1%85%A9222.png
+og:image:width: 1200
+og:image:height: 630
+og:url: https://disquiet.io/products/dropfit
+og:title: 드롭핏 (Dropfit)
+twitter:card: summary_large_image
+twitter:description: 끌어다 놓으면 이미지 변환·PDF 합치기가 끝나는 맥 앱
+twitter:image: https://disquiet.io/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTAyOTkyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--c617910572e51768243bcf31132651d480e08716/%E1%84%8A%E1%85%A5%E1%86%B7%E1%84%82%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%AF-%E1%84%85%E1%85%A9%E1%84%80%E1%85%A9222.png
+twitter:title: 드롭핏 (Dropfit)
