@@ -136,8 +136,16 @@ for (const [path, label] of [['/?buy=team5', '팀 5명'], ['/?buy=team10', '팀 
         out[c] = x.data.details.lineItems[0].formattedTotals.total + ' (정가 ' + y.data.details.lineItems[0].formattedTotals.total + ')';
       } catch (e) { out[c] = '오류 ' + String(e && (e.message || JSON.stringify(e))).slice(0, 80); }
     }
+    for (const k of Object.keys(C.plans || {})) {
+      if (!C.plans[k]) continue;
+      try {
+        const x = await window.Paddle.PricePreview({ items: [{ priceId: C.plans[k], quantity: 1 }], address: { countryCode: 'KR' } });
+        out[k] = x.data.details.lineItems[0].formattedTotals.total + ' (세금 ' + x.data.details.lineItems[0].formattedTotals.tax + ')';
+      } catch (e) { out[k] = '오류'; }
+    }
     return out;
   });
+  log(`■ 팀 가격 한국(PricePreview): 5명 ${r.team5} · 10명 ${r.team10}`);
   log(`■ 나라별 금액(PricePreview): KR ${r.KR} · US ${r.US} · JP ${r.JP}`);
   await ctx.close();
 }
