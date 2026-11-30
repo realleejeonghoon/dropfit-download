@@ -19,6 +19,15 @@ const LANGS = [
 ];
 const VIEWS = [{ k: 'mac', w: 1440, h: 900 }, { k: 'mac13', w: 1280, h: 720 }];
 
+// 사이트 새 판이 퍼질 때까지 기다림(WAIT_FOR 문자열이 /en/pro에 보일 때까지, 최대 5분)
+if (process.env.WAIT_FOR) {
+  for (let i = 0; i < 30; i++) {
+    const t = await fetch(SITE + '/en/pro/?v=' + Date.now()).then(r => r.text()).catch(() => '');
+    if (t.includes(process.env.WAIT_FOR)) { log('■ 새 판 확인: /en/pro에 ' + process.env.WAIT_FOR); break; }
+    await new Promise(r => setTimeout(r, 10000));
+  }
+}
+
 const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL || 'chrome' });
 
 async function readFrame(page, maxSec) {
@@ -92,6 +101,20 @@ for (const L of LANGS) for (const path of [L.base, L.app]) for (const V of (path
   }
   errs.slice(0, 5).forEach(e => log(`  콘솔 오류: ${e}`));
   netFail.slice(0, 5).forEach(e => log(`  요청 실패: ${e}`));
+  await ctx.close();
+}
+
+// 팀 결제 링크(/?buy=team5|team10): 링크만으로 그 가격 결제창이 뜨는지(입력 없음)
+for (const [path, label] of [['/?buy=team5', '팀 5명'], ['/?buy=team10', '팀 10명'], ['/en/?buy=team5', '영 팀 5명'], ['/ja/?buy=team10', '일 팀 10명']]) {
+  const ctx = await browser.newContext({ locale: 'ko-KR', viewport: { width: 1440, height: 900 } });
+  await ctx.route(/script\.google\.com/, r => r.abort());
+  const page = await ctx.newPage();
+  try {
+    await page.goto(SITE + path, { waitUntil: 'load', timeout: 60000 });
+    const { text } = await readFrame(page, 40);
+    log(`■ ${label} ${path}: 결제창 금액 ${amt(text) || '없음'} · "${text.replace(/\s+/g, ' ').slice(0, 120)}"`);
+    await page.screenshot({ path: `${OUT}/team-${path.replace(/[^a-z0-9]/g, '')}.png` });
+  } catch (e) { log(`■ ${label} ${path}: ✗ ${String(e.message).split('\n')[0].slice(0, 120)}`); }
   await ctx.close();
 }
 

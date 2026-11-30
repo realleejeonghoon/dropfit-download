@@ -21,6 +21,8 @@ jobs:
           node-version: '20'
       - run: cd "$RUNNER_TEMP" && npm init -y >/dev/null && npm i --no-audit --no-fund playwright-core@1.49.1 >/dev/null && cp "$GITHUB_WORKSPACE/brand/pay_paths.mjs" .
       - run: cd "$RUNNER_TEMP" && node pay_paths.mjs
+        env:
+          WAIT_FOR: "q + '#pricing'"
       - if: always()
         run: '{ echo "### 결제 경로 (결제 없음)"; echo; sed "s/^/    /" "$RUNNER_TEMP/shots/결과.txt" 2>/dev/null; } >> "$GITHUB_STEP_SUMMARY"'
       - if: always()
