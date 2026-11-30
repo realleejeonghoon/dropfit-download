@@ -69,7 +69,9 @@ for (const L of LANGS) for (const path of [L.base, L.app]) for (const V of (path
     const ptext = (await page.locator('[data-price="pro"]').first().textContent().catch(() => '') || '').trim();
     log(`  가격 칸 '${ptext}' (${ready < 0 ? '20초 안에 안 채워짐' : ready + 'ms'}) · 버튼 '${btext}'`);
     const t1 = Date.now();
-    await btn.click();
+    // ?from=app 주소는 도착하면 결제창이 저절로 열린다(11/30 #92). 이미 열려 있으면 클릭하지 않고 읽는다
+    const auto = await page.waitForSelector('iframe[name="paddle_frame"], iframe.paddle-frame', { timeout: path === L.app ? 8000 : 1 }).then(() => true, () => false);
+    if (auto) log('  결제창이 도착하자마자 저절로 열림(클릭 없음)'); else await btn.click();
     const { f, text } = await readFrame(page, 40);
     const ms = Date.now() - t1;
     log(`  클릭→결제창 금액 ${ms}ms · 금액 ${amt(text) || '없음'}`);
