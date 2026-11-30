@@ -201,7 +201,11 @@ def naver_cafe(q):
 def main(out):
     have = lambda *ks: all(os.environ.get(k) for k in ks)
     lines, skipped = [], []
-    for name, fn, keys in (("CHATGPT", chatgpt, ("OPENAI_API_KEY",)), ("GEMINI", gemini, ("GEMINI_API_KEY",))):
+    # Gemini는 멈춤(2026-11-30 정훈 님 결정): 무료 한도 초과(429)·2.5-flash 계열 404, 결제는 켜지 않음. 다시 쓰려면 MEASURE_GEMINI=1
+    engines = [("CHATGPT", chatgpt, ("OPENAI_API_KEY",))]
+    if os.environ.get("MEASURE_GEMINI") == "1":
+        engines.append(("GEMINI", gemini, ("GEMINI_API_KEY",)))
+    for name, fn, keys in engines:
         if not have(*keys):
             skipped.append(name)
             continue
