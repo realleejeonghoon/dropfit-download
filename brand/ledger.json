@@ -3,7 +3,7 @@
  "zip_bytes": 4167089,
  "_설명": "정훈이 확정한 상태의 지문. 바꾸려면 확정 후 python3 brand/check.py --confirm",
  "files": {
-  "index.html": "57ebadb0b5017ab1d6f8fb469e42aee013c5705a59dd245478755db9d8ab1193",
+  "index.html": "5d236e422e29cbd497a7314d2d9b3ab488dd966a5be45881d6fe0c8be071a25e",
   "privacy.html": "cf1269e57c8feb621cb0124b09f7ef8b6b5261828bde630dbe46070ca7e8618b",
   "404.html": "99833ccc3f1d3fffcafa370eef0b5928b023342e997c3a3f9a514ea47d5add78",
   "logo.js": "c4f4203ffb1b0e4c288da5bdca5fec6a817ffea1590dc07726ec33b1dee23a42",
