@@ -1,0 +1,168 @@
+URL https://dropfit.kr/ja/guide/mac-webp-to-jpg/
+FINAL https://dropfit.kr/ja/guide/mac-webp-to-jpg/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+MacでWebPをJPGに変換する方法（フォルダごと）
+
+2026年11月 · macOS 14以降
+
+WebPはWebサイトでよく使われる画像形式で、JPGやPNGしか受け付けないアップロード先やアプリでは使えないことがあります。Macでは、ファイルをプレビューで開いてファイル → 書き出すでフォーマットをJPEGにすると変換できます。フォルダの中の画像をまとめて変換したいときは、Dropfit for Macにフォルダごとドラッグすると「フォルダ名 (JPG)」というフォルダにまとめて保存されます。
+
+Webから保存した画像を資料に貼ろうとしたら入らない。アップロード画面に「JPG・PNGのみ」と出る。ファイル名が.webpで終わっていたら、JPGへの変換が必要です。
+
+1. プレビューで書き出す（1枚ずつ）
+WebPファイルをプレビューで開き、ファイル → 書き出すを選びます。
+フォーマットをJPEGにして、品質を選びます。
+新しい名前で保存します。
+
+写真ごとに画質を確かめられますが、枚数が多いと同じ手順を繰り返すことになります。
+
+2. Finderのクイックアクション「イメージを変換」（まとめて）
+FinderでWebPファイルを選びます。
+Controlキーを押しながらクリックし、クイックアクション → イメージを変換を選びます。
+フォーマットをJPEGにして変換をクリックします。新しいファイルが同じフォルダにできます。
+
+フォルダを選んでも中のファイルは変換されません。フォルダを開いて、ファイルそのものを選んでください。
+
+3. フォルダごとドラッグ1回で：Dropfit for Mac
+
+Dropfit for Macは、デスクトップに置いた小さな円にファイルをドラッグすると、変換先の形式が円の周りに並ぶアプリです。
+
+フォルダをJPGの上で離すだけ。隣に「旅行 (JPG)」ができます。
+WebPが入ったフォルダを円にドラッグします。
+JPGの上で離します。
+元のフォルダの隣に「フォルダ名 (JPG)」ができ、中の画像がJPGで保存されます。元のファイルはそのままです。
+
+WebPだけでなく、HEICやPNGが混ざったフォルダもまとめてJPGになります。形式の変換は無料で、アカウント登録も枚数制限もありません。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+比較
+方法	料金	複数枚	フォルダごと	アップロード
+プレビュー	無料（標準機能）	1枚ずつ	できない	なし
+Finder イメージを変換	無料（標準機能）	できる	できない	なし
+Dropfit	無料	できる	できる	なし
+変換サイト	多くは無料（制限あり）	サイトによる	多くはできない	サーバーにアップロード
+よくある質問
+WebPとは何ですか？
+
+Googleが開発した画像形式です。同じ見た目でもJPGより容量が小さくなりやすいため、多くのWebサイトが画像をWebPで配信しています。そのため、Webから保存した画像がWebPになっていることがあります。
+
+MacでWebPを無料でJPGに変換できますか？
+
+できます。プレビューの書き出しとFinderのクイックアクション「イメージを変換」はmacOSの標準機能で無料です。Dropfit for Macの形式変換も無料です。
+
+フォルダの中のWebPをまとめてJPGにできますか？
+
+Finderのクイックアクションはフォルダを選んでも中のファイルを変換しません。Dropfit for Macにフォルダごとドラッグすると、元のフォルダの隣に「フォルダ名 (JPG)」というフォルダができ、中の画像がJPGで保存されます。
+
+関連ガイド
+MacでHEICをJPGに変換する方法（iPhoneの写真）
+Macで写真の容量を小さくする方法
+
+Dropfit for Mac · 形式の変換は無料
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple プレビューユーザガイド（書き出し）、Apple Mac ユーザガイド（Finderのクイックアクション）、Google WebP（developers.google.com/speed/webp）。Dropfitの動作はバージョン1.0.1時点。2026年11月25日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+
+=== 메타 ===
+TITLE: MacでWebPをJPGに変換する方法（フォルダごと・まとめて）
+description: 保存した画像がWebPで開けない・アップロードできないときに。アップロード不要でMacだけでWebPをJPGに変換する3つの方法（プレビュー、Finderのクイックアクション、Dropfit for Mac）。フォルダごとの一括変換にも対応。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-webp-to-jpg/
+og:title: MacでWebPをJPGに変換する方法（フォルダごと・まとめて）
+og:description: WebPをMacでJPGに。フォルダごと・まとめて、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-webp-to-jpg/#article",
+      "headline": "MacでWebPをJPGに変換する方法（フォルダごと・まとめて）",
+      "description": "保存した画像がWebPで開けない・アップロードできないときに。アップロード不要でMacだけでWebPをJPGに変換する3つの方法（プレビュー、Finderのクイックアクション、Dropfit for Mac）。フォルダごとの一括変換にも対応。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-webp-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-webp-to-jpg/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "WebPとは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Googleが開発した画像形式です。同じ見た目でもJPGより容量が小さくなりやすいため、多くのWebサイトが画像をWebPで配信しています。そのため、Webから保存した画像がWebPになっていることがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacでWebPを無料でJPGに変換できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。プレビューの書き出しとFinderのクイックアクション「イメージを変換」はmacOSの標準機能で無料です。Dropfit for Macの形式変換も無料です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "フォルダの中のWebPをまとめてJPGにできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finderのクイックアクションはフォルダを選んでも中のファイルを変換しません。Dropfit for Macにフォルダごとドラッグすると、元のフォルダの隣に「フォルダ名 (JPG)」というフォルダができ、中の画像がJPGで保存されます。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでWebPをJPGに変換する方法（フォルダごと・まとめて）",
+          "item": "https://dropfit.kr/ja/guide/mac-webp-to-jpg/"
+        }
+      ]
+    }
+  ]
+}

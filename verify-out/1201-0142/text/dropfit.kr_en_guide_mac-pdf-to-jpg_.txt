@@ -1,0 +1,158 @@
+URL https://dropfit.kr/en/guide/mac-pdf-to-jpg/
+FINAL https://dropfit.kr/en/guide/mac-pdf-to-jpg/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to convert PDF to JPG on Mac (every page at once)
+
+November 2026 · macOS 14 or later
+
+To turn a page or two of a PDF into JPG on a Mac, select the page in Preview, choose File → Export, and save as JPEG. Export saves one page at a time, so converting every page means repeating it for each page. To convert all pages at once, an app is quicker. Neither method uploads your files.
+
+A portfolio needs to go up as one image per page, or you need to send a single page of a contract as a picture. Online converters cap the page count or make you upload the file.
+
+1. Preview (a page or two)
+Open the PDF in Preview and choose View → Thumbnails.
+Select the page you want.
+Choose File → Export, set Format to JPEG, and save.
+
+Export saves only the page you are on. For 10 pages, you repeat it 10 times.
+
+2. Every page at once: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Drag the PDF onto the circle on your desktop.
+Drop it on JPG among the formats that fan out. Before you let go, it shows how many images you'll get, for example "5 pages → 5 JPG images."
+A folder named "File name (JPG)" appears next to the PDF, with the pages saved in order as numbered images.
+A one-page PDF is saved as "File name.jpg", without a folder.
+Pick PNG to get PNG images.
+You can drop several PDFs or a whole folder.
+
+Conversion is free, with no account and no limits.
+
+Compared
+Method	Price	Many pages	Output	Several PDFs	Upload
+Preview	Free (built in)	One page at a time	You name each file	One at a time	None
+Dropfit	Free	All at once	Collected in a "(JPG)" folder	Many, or a whole folder	None
+Online converters	Mostly free (page limits)	Mostly yes	Downloaded as a zip	Varies	Uploaded to a server
+
+For a page or two, Preview is enough. For every page, or several PDFs, an app is faster.
+
+FAQ
+Can I convert a PDF to JPG on a Mac for free?
+
+Yes. Export in Preview is built into macOS and free, and conversion in Dropfit for Mac is free too.
+
+Can I convert every page of a PDF to JPG at once?
+
+Preview's Export saves one page at a time. Drop the PDF on JPG in Dropfit and every page is saved, in order, to a "File name (JPG)" folder.
+
+Can I get PNG instead of JPG?
+
+Yes. In Preview, choose PNG as the format. In Dropfit, drop the PDF on PNG.
+
+Related guides
+How to convert images on Mac
+How to convert photos to PDF on Mac
+How to combine PDFs on Mac
+
+Dropfit for Mac · Conversion is free
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to convert PDF to JPG on Mac (every page at once)
+description: Two ways to turn PDF pages into JPG or PNG images on a Mac without uploading: Preview, one page at a time, and Dropfit for Mac, every page at once. Compared.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-pdf-to-jpg/
+og:title: How to convert PDF to JPG on Mac (every page at once)
+og:description: Convert PDF to JPG on Mac with Preview or an app. One image per page. No uploads.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-to-jpg/#article",
+      "headline": "How to convert PDF to JPG on Mac (every page at once)",
+      "description": "Two ways to turn PDF pages into JPG or PNG images on a Mac without uploading: Preview, one page at a time, and Dropfit for Mac, every page at once. Compared.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-pdf-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-to-jpg/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I convert a PDF to JPG on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Export in Preview is built into macOS and free, and conversion in Dropfit for Mac is free too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert every page of a PDF to JPG at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Preview's Export saves one page at a time. Drop the PDF on JPG in Dropfit and every page is saved, in order, to a \"File name (JPG)\" folder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get PNG instead of JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Preview, choose PNG as the format. In Dropfit, drop the PDF on PNG."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to convert PDF to JPG on Mac (every page at once)",
+          "item": "https://dropfit.kr/en/guide/mac-pdf-to-jpg/"
+        }
+      ]
+    }
+  ]
+}

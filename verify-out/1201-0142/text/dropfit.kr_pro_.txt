@@ -1,0 +1,460 @@
+URL https://dropfit.kr/pro/
+FINAL https://dropfit.kr/?from=app#pricing
+STATUS 200
+
+Dropfit
+사용법
+가격
+자주 묻는 질문
+Mac으로 보내기
+
+Mac용 이미지·PDF 변환 앱, 드롭핏
+
+Dropfit은 Mac 전용 앱입니다.
+링크를 Mac으로 보내면 바로 받을 수 있습니다.
+
+Mac으로 보내기
+
+또는 메일로 받기
+
+메일 주소
+링크 받기
+
+링크 한 통만 보내고, 주소는 저장하지 않습니다.
+
+여행.heic
+여행.heic
+여행.png
+PNG
+PNG
+자르기
+사진을 가운데 Dropfit에 끌어다 놓아 보세요
+Dropfit에 끌어다 놓으세요.
+
+이런 일에 씁니다
+
+온라인 판매자라면
+
+마켓마다 용량 제한이 달라, 사진을 매번 다시 줄입니다.
+
+Dropfit에 마켓별 용량을 정해 두면, 끌어다 놓을 때마다 그 용량에 맞춰집니다.
+
+콘텐츠 제작자라면
+
+썸네일은 16:9, 피드는 4:5. 한 장씩 따로 자릅니다.
+
+Dropfit에 여러 장을 끌어다 놓고 비율만 고르면, 한 번에 잘립니다.
+
+취업·입시 준비생이라면
+
+지원서 사진은 ‘용량 초과’, 서류는 낱장 여러 개.
+
+Dropfit이 사진은 제한 용량에 맞추고, 서류는 PDF 한 권으로 합칩니다.
+
+대학생·대학원생이라면
+
+과제는 PDF 한 파일로 내라는데, 필기 사진과 자료가 따로따로입니다.
+
+Dropfit에 한꺼번에 끌어다 놓으면, 사진과 PDF가 한 권으로 합쳐집니다.
+
+프리랜서 디자이너라면
+
+PDF 하나 합치려고, 클라이언트 파일을 웹 사이트에 올립니다.
+
+Dropfit은 내 Mac 안에서 합칩니다. 파일은 어디에도 올라가지 않습니다.
+
+이미지 작업자라면
+
+아이폰 사진(HEIC)을 받지 않는 곳이 많습니다.
+
+Dropfit에 폴더째 끌어다 놓으면, 사진 전부가 JPG로 바뀝니다.
+
+D
+r
+o
+p
+f
+i
+t
+
+Mac용 이미지·PDF 변환 앱, 드롭핏
+
+끌어다 놓으면, 끝.
+
+이미지와 PDF를 원하는 포맷과 용량으로. 한 장도, 폴더째로도.
+
+무료로 시작 · 처음 7일 Pro 포함 · macOS 14 이상
+
+Finder
+파일
+편집
+보기
+이동
+윈도우
+도움말
+11월 30일 (월) 오후 4:37
+여행.heic
+여행.png
+바다.heic
+바다.png
+사막.heic
+사막.png
+숲.heic
+숲.png
+노을.heic
+노을.png
+골목.heic
+골목.png
+카페.heic
+카페.png
+여행 사진
+여행 사진 (JPG)
+1일차.heic
+2일차.heic
+3일차.heic
+4일차.heic
+5일차.heic
+6일차.heic
+PDF
+1일차 외 5장.pdf
+바다.heic
+바다 (자름).heic
+PNG
+PNG
+자르기
+여행.heic
+바다.heic
+사막.heic
+숲.heic
+노을.heic
+골목.heic
+카페.heic
+여행 사진
+1일차.heic
+2일차.heic
+3일차.heic
+4일차.heic
+5일차.heic
+6일차.heic
+바다.heic
+끌어 와서, 고르고, 끝.
+JPG
+PNG
+HEIC
+WebP
+TIFF
+GIF
+BMP
+PDF
+01
+Dropfit으로 끌어 오기
+
+이미지·PDF나 폴더를 화면에 떠 있는 Dropfit으로 끌어 옵니다.
+
+02
+포맷 고르기
+
+펼쳐진 포맷 중 하나 위로 끌어 갑니다.
+
+03
+끌어다 놓으면 끝
+
+원본 옆에 새 파일이 생기고, 원본은 그대로입니다.
+
+사이트 여러 개 대신, 화면 위 Dropfit 단 하나.
+
+‘파일 용량이 너무 큽니다.’ 이 한 줄 앞에서 사이트를 몇 개나 여셨나요?
+
+지금
+
+이미지 변환 - 무료
+사진 용량 줄이기
+PDF 합치기
++
+사이트마다 올리고, 기다리고, 다시 받습니다
+몇 번 쓰면 가입이나 결제를 하라고 합니다
+사진과 계약서가 남의 서버에 올라갑니다
+
+다음 파일이 오면, 처음부터 다시.
+
+Dropfit
+
+여행.heic
+여행.heic
+여행.png
+바다.heic
+사막.heic
+숲.heic
+바다.heic
+사막.heic
+숲.heic
+바다.png
+사막.png
+숲.png
+여행
+여행
+여행 (PNG)
+바다.heic
+사막.heic
+숲.heic
+바다.heic
+사막.heic
+숲.heic
+PDF
+바다 외 2장.pdf
+바다.heic
+바다.heic
+바다 (자름).heic
+상품.heic
+4.2MB
+상품.heic
+4.2MB
+상품.jpg
+2MB 이하 · 올릴 사진 폴더
+PNG
+PNG
+자르기
+한 장
+PNG
+PNG
+자르기
+여러 장 한꺼번에
+PNG
+PNG
+자르기
+폴더째
+PNG
+PNG
+자르기
+PDF 한 권으로
+PNG
+PNG
+자르기
+자르기
+PNG
+PNG
+자르기
+프리셋 칸에 끌어다 놓기
+PNG
+PNG
+자르기
+한 장
+
+끌어다 놓으면, 끝. 원본은 그대로 남습니다.
+
+무료
+
+0원
+
+가입 없이 · 횟수 제한 없이 · 계속
+
+포맷 바꾸기 JPG·PNG·HEIC·WebP·TIFF·GIF·BMP·PDF
+여러 장·폴더째 한 번에
+PDF 합치기·나누기
+자동 업데이트
+
+지금 쓰고 계신 판입니다
+
+Pro
+
+$6.99 $9.99
+
+출시 기념가 · 12월 31일까지 · 한 번 구입 · 구독 없음
+마감까지 30일 22:21:35
+
+자주 쓰는 포맷·용량을 프리셋으로 저장
+내 작업에 맞게 프리셋을 6개까지
+여러 장을 같은 비율로 한 번에 자르기
+1:1 · 4:5 · 16:9 등
+여러 장에 워터마크를 한 번에 넣기
+글자·이미지 · 프리셋으로 저장
+정한 용량 이하로 줄이기
+사진·PDF 모두
+하위 폴더까지 한 번에 바꾸기
+폴더 구조·이름 그대로
+저장 위치까지 프리셋마다
+무료의 모든 기능
+Pro 구입
+ · 9,900원
+
+카드 등록 없이 7일 먼저 써 보기 · 구입 뒤 14일 안에 전액 환불
+
+팀·회사에서 구입
+
+함께 사용하는 인원만큼, 한 번에. Pro 기능 그대로, 구독 없음.
+
+5명
+44,500원 74,500원
+기념가 40% 할인 · 1명당 8,900원
+10명
+79,000원 149,000원
+기념가 47% 할인 · 1명당 7,900원
+20명 이상
+별도 문의
+기관 전체도 가능
+메일로 문의
+
+인원과 회사 이름만 적어 주세요. 견적과 구입 방법을 보내 드립니다.
+
+Apple 공증을 받은 앱
+파일은 Mac 밖으로 나가지 않습니다
+결제와 영수증은 판매 대행사 Paddle이 처리합니다
+환불 규정
+자주 묻는 질문
+드롭핏은 어떤 앱인가요?
+
+‘용량이 너무 큽니다’가 뜰 때마다 변환 사이트를 찾던 일을 여기서 끝냅니다. 화면 위 동그라미에 사진과 PDF를 끌어다 놓으면, 원하는 포맷과 용량으로 그 자리에서 바뀝니다. 가입도 업로드도 없이, 파일은 Mac 안에만 머뭅니다. 우슬이 만든 드롭핏(Dropfit) 맥 앱입니다. 2026년 11월 19일에 정식 출시했고, 같은 이름의 운동 앱·의류 브랜드와는 관계없습니다.
+
+설치는 어떻게 하나요?
+7일이 지나면 어떻게 되나요?
+결제는 어떻게 하나요?
+Pro는 어떻게 활성화하나요?
+Mac 여러 대에서 사용할 수 있나요?
+키를 잃어버렸나요?
+
+이런 문제로 찾아오셨다면
+아이폰 사진(HEIC)이 안 열릴 때 · PDF 여러 개를 하나로 · PDF 용량 줄이기 · 사진 용량 줄이기 · 증명사진 용량 맞추기 · 사진을 PDF로 · 업로드 ‘용량 초과’ · 가이드 전체
+
+Dropfit
+끌어다 놓으면, 끝.
+
+처음 7일은 Pro까지 무료 · 14일 안에 전액 환불
+
+Mac으로 보내기
+Dropfit · 상호 우슬 · 대표 이정훈 · 사업자등록번호 372-57-00909 · 호스팅 제공 GitHub, Inc.
+서울특별시 용산구 한강대로43길 8, 103동 1509호 · 010-9617-9325 · leejeonghoon.official@gmail.com
+가이드
+이용약관
+환불 규정
+개인정보 처리방침
+English
+日本語
+
+=== 메타 ===
+TITLE: 드롭핏(Dropfit) · Mac용 이미지·PDF 변환 앱
+description: 드롭핏(Dropfit)은 맥을 사용하는 창작자들을 위한 도구입니다. Mac용 이미지·PDF 변환 앱으로, 끌어다 놓으면 JPG · PNG · HEIC · WebP · TIFF · GIF · BMP · PDF로 바로 바뀝니다.
+og:type: website
+og:site_name: Dropfit
+og:title: Dropfit · Mac용 이미지·PDF 변환 앱
+og:description: 끌어다 놓으면, 끝. 이미지·PDF를 원하는 포맷과 용량으로, Mac 안에서.
+og:url: https://dropfit.kr/
+og:image: https://dropfit.kr/assets/og.png?v=11
+og:image:width: 1200
+og:image:height: 630
+og:image:alt: Dropfit 앱 아이콘과 문구 ‘끌어다 놓으면, 끝. Dropfit · Mac용 이미지·PDF 변환 앱’
+og:locale: ko_KR
+twitter:card: summary_large_image
+twitter:image: https://dropfit.kr/assets/og.png?v=11
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dropfit.kr/#website",
+      "url": "https://dropfit.kr/",
+      "name": "Dropfit",
+      "alternateName": ["드롭핏", "드롭핏 맥 앱", "Dropfit for Mac"],
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://dropfit.kr/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dropfit.kr/#org",
+      "name": "Dropfit",
+      "alternateName": "드롭핏",
+      "legalName": "우슬",
+      "description": "Mac용 이미지·PDF 변환 앱 드롭핏(Dropfit)을 만드는 곳",
+      "url": "https://dropfit.kr/",
+      "logo": "https://dropfit.kr/assets/icon-256.png",
+      "sameAs": ["https://github.com/realleejeonghoon/dropfit-download", "https://realleejeonghoon.github.io/dropfit-download/"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dropfit.kr/#founder",
+      "name": "이정훈",
+      "jobTitle": "대표",
+      "worksFor": { "@id": "https://dropfit.kr/#org" },
+      "sameAs": ["https://blog.naver.com/miles_cch", "https://www.instagram.com/leejeonghoon.gut/", "https://www.threads.net/@leejeonghoon.gut"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dropfit.kr/#app",
+      "name": "Dropfit",
+      "alternateName": ["드롭핏", "드롭핏 맥 앱", "Dropfit for Mac"],
+      "url": "https://dropfit.kr/",
+      "description": "맥을 사용하는 창작자들을 위한 도구. 끌어다 놓으면 JPG · PNG · HEIC · WebP · TIFF · GIF · BMP · PDF로 바뀌는 Mac용 이미지·PDF 변환 앱, 드롭핏",
+      "disambiguatingDescription": "의류 브랜드 드로우핏(DRAW FIT)이나 운동 앱(dropfit.app)이 아닌, Mac에서 사진·PDF를 변환하는 앱. 2026년 11월 19일 1.0 출시, Mac App Store가 아니라 dropfit.kr에서 직접 내려받음",
+      "author": { "@id": "https://dropfit.kr/#founder" },
+      "publisher": { "@id": "https://dropfit.kr/#org" },
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "macOS 14 이상",
+      "softwareVersion": "1.0",
+      "datePublished": "2026-11-19",
+      "downloadUrl": "https://dropfit.kr/",
+      "offers": [
+        { "@type": "Offer", "name": "무료", "price": "0", "priceCurrency": "KRW" },
+        { "@type": "Offer", "name": "Pro", "price": "14900", "priceCurrency": "KRW" }
+      ],
+      "inLanguage": "ko-KR"
+    }
+  ]
+}
+SCRIPT: {
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "드롭핏은 어떤 앱인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "‘용량이 너무 큽니다’가 뜰 때마다 변환 사이트를 찾던 일을 여기서 끝냅니다. 화면 위 동그라미에 사진과 PDF를 끌어다 놓으면, 원하는 포맷과 용량으로 그 자리에서 바뀝니다. 가입도 업로드도 없이, 파일은 Mac 안에만 머뭅니다. 우슬이 만든 드롭핏(Dropfit) 맥 앱입니다. 2026년 11월 19일에 정식 출시했고, 같은 이름의 운동 앱·의류 브랜드와는 관계없습니다." }
+    },
+  {
+   "@type": "Question",
+   "name": "설치는 어떻게 하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "받으신 zip을 열고 Dropfit을 더블클릭해 주세요. “인터넷에서 다운로드된 앱입니다” 창에서 열기를, “응용 프로그램 폴더로 옮기겠습니까?”에서 옮기기를 누르시면 끝납니다. Apple 공증을 받은 앱이라 확인 창은 처음 한 번만 뜹니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "7일이 지나면 어떻게 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "포맷 바꾸기, 폴더째 변환, PDF 합치기·나누기는 계속 무료로 사용하실 수 있습니다. 프리셋·자르기·워터마크·용량 줄이기·하위 폴더 변환·저장 위치 정하기는 Pro에서 사용하실 수 있고, 만들어 두신 프리셋은 그대로 남아 있습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "결제는 어떻게 하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "카드 등으로 결제하실 수 있고, 해외에서 발급한 카드도 사용하실 수 있습니다. 결제와 영수증은 판매 대행사 Paddle이 맡아 처리합니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Pro는 어떻게 활성화하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "결제를 마치시면 Pro 키를 메일로 보내 드립니다. Mac에서 그 메일의 [Dropfit 열기]를 누르시면 Pro가 바로 활성화됩니다. 휴대폰으로 결제하셔도 괜찮습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Mac 여러 대에서 사용할 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 본인이 쓰시는 Mac이라면 모두 사용하실 수 있습니다. 회사나 단체에서 구입하실 때는 쓰시는 분 1명당 키 1개가 필요합니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "키를 잃어버렸나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "구입하실 때 쓰신 이메일을 넣어 주시면 키를 다시 보내 드립니다."
+   }
+  }
+ ]
+}

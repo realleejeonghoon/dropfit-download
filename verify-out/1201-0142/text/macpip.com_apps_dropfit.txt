@@ -1,0 +1,188 @@
+URL https://macpip.com/apps/dropfit
+FINAL https://macpip.com/apps/dropfit
+STATUS 200
+
+Skip to content
+Ooh, pretty. Tap one to see it big.
+MacPip
+Today
+Calendar
+Browse
+Deals
+91
+CYBER MONDAY
+Makers
+Pips
+Pricing
+⌘K
+Look: Day. Switch to night
+Submit
+FEATURED
+App Page spots, 2 of 4 open
+Livedio
+Play your own IPTV, M3U and Xtream playlists, media servers and cloud drives
+FEATURED
+Macdio
+Live radio and podcasts in one app, with transcripts
+FEATURED
++
+Open seat
+Your app here, on every Mac app page
++
+Open seat
+Your app here, on every Mac app page
+DROPFIT
+Browse
+DropfitNEW
+
+Drag files onto a format; the converted copies appear next to the originals.
+
+Free
+macOS 14 Sonoma+
+Apple silicon and Intel
+Photos
+Nominee, MacPip Awards 2026
+VOTE
+Badge for your site
+Visit website
+0
+Share
+Be the first to comment
+dropfit.kr/en/?from=d-macpip&ref=macpip
+Live site, scroll and click
+Open ↗︎
+About this app
+
+Dropfit is a photo app for Mac:Drag files onto a format; the converted copies appear next to the originals.It runs on Apple silicon.It has not been checked yet.
+
+Dropfit is a tool for creators who work on a Mac.
+
+It sits on your desktop as a small circle. Drag images, PDFs or a whole folder onto a format (JPG, PNG, PDF and more) and the converted files are written next to the originals, all at once. Nothing is uploaded; files are converted on your Mac.
+
+Free: format conversion, whole folders, PDF merge.
+
+Pro (7-day trial, one-time purchase): saved slots per destination with format, size cap and save location, plus cropping to a ratio.
+
+Facts
+Price
+Free, Pro $9.99 once ($6.99 to Dec 31)
+Requires
+macOS 14 Sonoma or later
+Built with
+Other
+Runs on
+Apple silicon and Intel
+Notarized by Apple
+Yes, its maker says
+Categories
+Photos, Productivity, Utilities
+Listed
+Monday, November 30
+Website
+dropfit.kr/en ↗︎
+What we checked
+Check pending: not checked yet
+
+A tick is not a safety guarantee. Read how to tell if a Mac app is safe.
+
+Reviews
+Be the first to comment
+
+Tried Dropfit? Tell other Mac people what it is like.
+
+Sign in to comment
+
+Free MacPip account: we email you a 6-digit code, or use Google or GitHub. Your words wait here while you sign in.
+
+Alternatives and lists
+8 lists
+Ask your AI about Dropfit
+ChatGPT, Claude, Perplexity, Grok, Gemini
+More photos apps
+Fovelio
+Fovelio
+App Store
+A fast image, video and media viewer that browses folders…
+by
+X
+Xiaojun Chen
+Free with in-app purchases
+GearDex
+GearDex
+Camera gear inventory, shoots and client work in one app
+by
+Dylan Andersen
+Free for 25 items, Pro $4/mo
+Phoaly
+Phoaly
+Local-first Mac photo organizer with on-device search
+by
+P
+Phoaly
+Trial, then $19 or $29
+PixelLoupe
+PixelLoupe
+A raw photo editor and catalog for the Mac.
+by
+Pixegen
+Free
+MacPip Tuesday
+
+Last week's launches and the top voted apps, in one short email every Tuesday. Read past issues
+
+Leave empty
+Subscribe
+Discover
+Today
+Browse
+Deals
+Winners
+Leaderboards
+Best of
+Makers
+Submit an app
+Your apps
+Pricing
+Get the badge
+Our rules
+MacPip
+About
+FAQ
+Guides
+Use MacPip in your AI
+Contact
+@macpiphq on X
+iPip, for iPhone and iPad apps
+All pages
+Ask AI
+Featured on 12 sites
+Made by Justinas Rolando, who reads every email
+MacPip, the Mac app directory. The launch site for the rest of us.
+MacPip is not affiliated with Apple. Mac and macOS are trademarks of Apple Inc.
+SEE YOU TOMORROW
+Help
+Radiophonia
+15h 40m left
+BOOSTED ON X
+Get yours
+×
+
+=== 메타 ===
+TITLE: Dropfit for Mac: photos app
+description: Drag files onto a format; the converted copies appear next to the originals. Free, Pro $9.99 once ($6.99 to Dec 31).
+og:title: Dropfit for Mac: photos app
+og:description: Drag files onto a format; the converted copies appear next to the originals. Free, Pro $9.99 once ($6.99 to Dec 31).
+og:url: https://macpip.com/apps/dropfit
+og:type: website
+og:site_name: MacPip
+og:image: https://macpip.com/card/listing/dropfit.png?v=1txju1i
+og:image:type: image/png
+og:image:alt: Dropfit for Mac: photos app
+twitter:card: summary_large_image
+twitter:title: Dropfit for Mac: photos app
+twitter:description: Drag files onto a format; the converted copies appear next to the originals. Free, Pro $9.99 once ($6.99 to Dec 31).
+twitter:image: https://macpip.com/card/listing/dropfit.png?v=1txju1i
+twitter:image:alt: Dropfit for Mac: photos app
+og:image:width: 1200
+og:image:height: 630
+SCRIPT: [{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://macpip.com/apps/dropfit#app","mainEntityOfPage":"https://macpip.com/apps/dropfit","name":"Dropfit","description":"Drag files onto a format; the converted copies appear next to the originals.","operatingSystem":"macOS","applicationCategory":"Photos","url":"https://dropfit.kr/en/?from=d-macpip","image":[{"@type":"ImageObject","contentUrl":"https://macpip.com/up/b7ee034646067111290c5c10.png","url":"https://macpip.com/up/b7ee034646067111290c5c10.png","caption":"Dropfit app icon"},{"@type":"ImageObject","contentUrl":"https://macpip.com/card/listing/dropfit.png?v=1txju1i","url":"https://macpip.com/card/listing/dropfit.png?v=1txju1i","caption":"Dropfit on MacPip","width":1200,"height":630}],"screenshot":[{"@type":"ImageObject","contentUrl":"https://dropfit.kr/assets/og-en.png?v=1","url":"https://dropfit.kr/assets/og-en.png?v=1","caption":"Dropfit screenshot 1 of 3"},{"@type":"ImageObject","contentUrl":"https://macpip.com/up/68b70b5d1be2f43827d4e39a.jpg","url":"https://macpip.com/up/68b70b5d1be2f43827d4e39a.jpg","caption":"Dropfit screenshot 2 of 3"},{"@type":"ImageObject","contentUrl":"https://macpip.com/up/b5fad0f02c24b268db97933a.jpg","url":"https://macpip.com/up/b5fad0f02c24b268db97933a.jpg","caption":"Dropfit screenshot 3 of 3"}],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://dropfit.kr/en/?from=d-macpip"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://macpip.com"},{"@type":"ListItem","position":2,"name":"Browse","item":"https://macpip.com/browse"},{"@type":"ListItem","position":3,"name":"Dropfit New","item":"https://macpip.com/apps/dropfit"}]}]

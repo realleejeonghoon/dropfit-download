@@ -1,0 +1,41 @@
+URL https://realleejeonghoon.github.io/dropfit-download/appcast.xml
+FINAL https://realleejeonghoon.github.io/dropfit-download/appcast.xml
+STATUS 200
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dropfit="https://dropfit.kr/ns/appcast" version="2.0">
+  <channel>
+    <title>Dropfit</title>
+    <link>https://realleejeonghoon.github.io/dropfit-download/appcast.xml</link>
+    <language>ko</language>
+    <item>
+      <title>Dropfit 2.0</title>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 14:43:13 +0000</pubDate>
+      <sparkle:phasedRolloutInterval>28800</sparkle:phasedRolloutInterval>
+      <sparkle:criticalUpdate sparkle:version="43"></sparkle:criticalUpdate>
+      <description><![CDATA[<ul><li>새 Pro 기능: 폴더를 놓으면 하위 폴더 안의 이미지까지 같은 폴더 구조로 함께 바꿉니다.</li><li>새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다.</li><li>칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크.</li><li>Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다.</li><li>체험이 하루 남으면 한 번 알려 드립니다.</li></ul>]]></description>
+      <dropfit:notesEn><![CDATA[<ul><li>New in Dropfit Pro: drop a folder and images in its subfolders convert too, keeping the same folder structure.</li><li>New Dropfit Pro feature, Watermark: add text and an image at once, and save them as presets.</li><li>New slots: Compress, Crop, PDF and Watermark.</li><li>The Dropfit Pro trial is now 7 days from the day you first opened Dropfit.</li><li>Dropfit lets you know once when one day is left.</li></ul>]]></dropfit:notesEn>
+      <dropfit:notesJa><![CDATA[<ul><li>新しいPro機能：フォルダをドロップすると、サブフォルダ内の画像も同じフォルダ構成のまま変換します。</li><li>新しいPro機能「透かし」：文字と画像を一度に入れて、プリセットとして保存できます。</li><li>スロットが新しくなりました：圧縮・切り抜き・PDF・透かし。</li><li>Dropfit Proのお試し期間は、最初に開いた日から7日間になりました。</li><li>残り1日になると、一度だけお知らせします。</li></ul>]]></dropfit:notesJa>
+      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-52.zip" type="application/octet-stream" sparkle:edSignature="1dBwe4fxrFYoMnsE4idvoaZ0iuGvfu4IdpYqOyr9U318HuoWIhqLXu9c7JqrpglkN//2pFQs3OI/rIjaaVp1Cg==" length="4594218"></enclosure>
+    </item>
+    <item>
+      <title>Dropfit 2.0</title>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 09:00:33 +0000</pubDate>
+      <sparkle:phasedRolloutInterval>28800</sparkle:phasedRolloutInterval>
+      <description><![CDATA[<ul><li>새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다.</li><li>칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크.</li><li>Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다.</li><li>체험이 하루 남으면 한 번 알려 드립니다.</li></ul>]]></description>
+      <dropfit:notesEn><![CDATA[<ul><li>New Dropfit Pro feature, Watermark: add text and an image at once, and save them as presets.</li><li>New slots: Compress, Crop, PDF and Watermark.</li><li>The Dropfit Pro trial is now 7 days from the day you first opened Dropfit.</li><li>Dropfit lets you know once when one day is left.</li></ul>]]></dropfit:notesEn>
+      <dropfit:notesJa><![CDATA[<ul><li>新しいPro機能「透かし」：文字と画像を一度に入れて、プリセットとして保存できます。</li><li>スロットが新しくなりました：圧縮・切り抜き・PDF・透かし。</li><li>Dropfit Proのお試し期間は、最初に開いた日から7日間になりました。</li><li>残り1日になると、一度だけお知らせします。</li></ul>]]></dropfit:notesJa>
+      <enclosure url="https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-51.zip" type="application/octet-stream" sparkle:edSignature="KRcPBnPzu8h87l2QG/f3U7eDVwH1Skogw2m9BC+MmItYmPg9yymYRDId6OIDW1XCqeOhnq8mh1jmrZzsXyDsDA==" length="4565602"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: x7CQT1LKgNMbxWuZTl+zM50G6NyPX0wT1LAdR37T7sHfDjpGMFt66WPHaKqns21/k27SmjjftmEykKDVVt5JDg==
+length: 4857
+-->

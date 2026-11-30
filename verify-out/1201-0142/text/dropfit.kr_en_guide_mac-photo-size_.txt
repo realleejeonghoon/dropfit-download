@@ -1,0 +1,182 @@
+URL https://dropfit.kr/en/guide/mac-photo-size/
+FINAL https://dropfit.kr/en/guide/mac-photo-size/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to compress photos on Mac (many at once, to a size you set)
+
+November 2026 · macOS 14 or later
+
+The easiest way to compress a photo on a Mac is the built-in Preview app: choose File → Export, pick JPEG and move the Quality slider left until the estimated size is small enough. For many photos, Finder's Convert Image quick action works on all of them at once, but it can't hold each file under a set size. If every photo has to be under a limit such as 1 MB, an app with a maximum size is quicker.
+
+A form says "JPG, max 1 MB" and you have twenty photos. Online compressors work, but you upload every photo to someone else's server and download them one by one. Your Mac can do it without uploading anything.
+
+1. Preview (free, one or two photos)
+Open the photo in Preview.
+Choose File → Export.
+Pick JPEG and move the Quality slider left. The estimated file size changes as you move it.
+Save when it is under your limit.
+
+Stop a little under the limit: very low quality blurs text and faces. Select the saved file and press ⌘I to see its real size.
+
+2. Finder Convert Image (free, many photos)
+Select the photos in Finder.
+Control-click and choose Quick Actions → Convert Image.
+Choose the format and image size, then convert.
+
+Every photo changes at once, but you pick a pixel size, not a file size. You still have to check each result against a limit like 1 MB.
+
+3. Many photos under a set size: Dropfit for Mac
+
+Dropfit for Mac is an app I built. You drop files on a small circle on your desktop and they come out in the format you choose.
+
+Control-click the circle and, in Settings, set a maximum size on the JPG preset (for example, 1 MB). You only do this once.
+Drag the photos, or the whole folder, onto the circle and drop them on that preset.
+Each photo is saved under that size next to its original. The originals are untouched, and nothing leaves your Mac.
+
+iPhone photos (HEIC) can go in as they are; they become JPG and fit the size in the same step. If a photo can't get under the size you set, Dropfit tells you. You can name each preset, such as "Visa form 1 MB" or "Portfolio 500 KB", and just drop next time.
+
+Compared
+Method	Price	Many at once	Set a target size	Upload
+Preview	Free (built in)	One at a time	Quality slider, by hand	None
+Finder Convert Image	Free (built in)	Yes	Pixel size only	None
+ImageOptim	Free (open source)	Yes	Mostly lossless	None
+Clop	Free · Pro €15 one-time	Free: 5 at a time	Fit under a size	None
+Zipic	Free 25 a day · $29.99 one-time	Yes	Compression strength	None
+Dropfit	Free converting · Dropfit Pro one-time	Yes, or a whole folder	Under the size on a Pro preset	None
+
+Converting is free; setting a size on a preset is part of Dropfit Pro. Try every Pro feature free for 7 days with no card, and the free features keep working after the trial. Full refund within 14 days of purchase, no questions asked.
+
+FAQ
+How do I compress a photo on a Mac for free?
+
+Open it in Preview, choose File → Export, pick JPEG and move the Quality slider left. The estimated file size updates as you move it. Save when it is under your limit.
+
+Can I compress many photos at once on a Mac?
+
+Yes. Select them in Finder, Control-click and choose Quick Actions → Convert Image. It changes format and image size for all of them, but it can't keep each file under a set size like 1 MB.
+
+How do I make every photo under 1 MB?
+
+In Dropfit for Mac, set a maximum JPG size (for example 1 MB) on a preset once, then drop the photos or the whole folder on it. Each photo is saved under that size next to the original.
+
+Do iPhone HEIC photos work?
+
+Yes. Drop HEIC photos in as they are; Dropfit converts them to JPG and fits the size in the same step.
+
+Related guides
+Photo too large to upload? Get it under 1 MB
+How to convert HEIC to JPG on Mac
+How to resize many photos at once on Mac
+Best image compression apps for Mac
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Preview User Guide (export), Apple Finder Quick Actions. Prices from each app's site. Checked 2026-11-23.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to compress photos on Mac (many at once, to a size you set)
+description: Three ways to make photos smaller on a Mac without uploading them: Preview, Finder's Convert Image, and Dropfit for Mac with a maximum size. Compared by price, batch and target size.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-photo-size/
+og:title: How to compress photos on Mac (many at once, to a size you set)
+og:description: Compress photos on Mac with Preview, Finder or an app, no uploads. Batch and target size compared.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-photo-size/#article",
+      "headline": "How to compress photos on Mac (many at once, to a size you set)",
+      "description": "Three ways to make photos smaller on a Mac without uploading them: Preview, Finder's Convert Image, and Dropfit for Mac with a maximum size. Compared by price, batch and target size.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-photo-size/",
+      "image": [
+        "https://dropfit.kr/en/guide/upload-size-limit/dropfit-drag.jpg"
+      ],
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-photo-size/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I compress a photo on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it in Preview, choose File → Export, pick JPEG and move the Quality slider left. The estimated file size updates as you move it. Save when it is under your limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compress many photos at once on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Select them in Finder, Control-click and choose Quick Actions → Convert Image. It changes format and image size for all of them, but it can't keep each file under a set size like 1 MB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make every photo under 1 MB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Dropfit for Mac, set a maximum JPG size (for example 1 MB) on a preset once, then drop the photos or the whole folder on it. Each photo is saved under that size next to the original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do iPhone HEIC photos work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Drop HEIC photos in as they are; Dropfit converts them to JPG and fits the size in the same step."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to compress photos on Mac (many at once, to a size you set)",
+          "item": "https://dropfit.kr/en/guide/mac-photo-size/"
+        }
+      ]
+    }
+  ]
+}

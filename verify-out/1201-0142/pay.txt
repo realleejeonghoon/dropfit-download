@@ -1,0 +1,78 @@
+■ ko / mac: 도착 / · 첫 화면 구입 버튼 0/1 · 가격 칸 위치 6360px(창 높이 900) · scrollY 0
+  가격 칸 '$6.99' (789ms) · 버튼 'Pro 구입 · 9,900원'
+  클릭→결제창 금액 1111ms · 금액 US$6.99 / US$6.99 / US$9.16 / US$2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usul(으)로 돌아가기 지금 US$6.99추정 세액 포함 Dropfit Pro US$6.99 Quantity 1 소계 US$9.16 할인 −US$2.75 세금 Enter your zip to calculate tax 오늘까지 US$- - 日本語 中文(繁體) 中文(简体) 한국어 Dansk Deutsch 영어 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska "
+  나라 KR 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 US 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 JP 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ ko /pro?from=app mac: 도착 /?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 900) · scrollY 6296
+  가격 칸 '$6.99' (10ms) · 버튼 'Pro 구입 · 9,900원'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 55ms · 금액 US$6.99 / US$6.99 / US$9.16 / US$2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usul(으)로 돌아가기 지금 US$6.99추정 세액 포함 Dropfit Pro US$6.99 Quantity 1 소계 US$9.16 할인 −US$2.75 세금 Enter your zip to calculate tax 오늘까지 US$- - 日本語 中文(繁體) 中文(简体) 한국어 Dansk Deutsch 영어 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska "
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ ko /pro?from=app mac13: 도착 /?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 720) · scrollY 5406
+  가격 칸 '$6.99' (6ms) · 버튼 'Pro 구입 · 9,900원'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 30ms · 금액 US$6.99 / US$6.99 / US$9.16 / US$2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usul(으)로 돌아가기 지금 US$6.99추정 세액 포함 Dropfit Pro US$6.99 Quantity 1 소계 US$9.16 할인 −US$2.75 세금 Enter your zip to calculate tax 오늘까지 US$- - 日本語 中文(繁體) 中文(简体) 한국어 Dansk Deutsch 영어 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska "
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ en /en/ mac: 도착 /en/ · 첫 화면 구입 버튼 0/1 · 가격 칸 위치 6415px(창 높이 900) · scrollY 0
+  가격 칸 '$6.99' (786ms) · 버튼 'Buy Dropfit Pro · $6.99'
+  클릭→결제창 금액 1590ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Return to Usul $6.99 nowinc. estimated tax Dropfit Pro $6.99 Quantity 1 Subtotal $9.16 Discount −$2.75 Tax Enter your zip to calculate tax Due today $- - Dansk Deutsch English Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svens"
+  나라 KR 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 US 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 JP 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ en /en/pro?from=app mac: 도착 /en/?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 900) · scrollY 6351
+  가격 칸 '$6.99' (5ms) · 버튼 'Buy Dropfit Pro · $6.99'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 54ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Return to Usul $6.99 nowinc. estimated tax Dropfit Pro $6.99 Quantity 1 Subtotal $9.16 Discount −$2.75 Tax Enter your zip to calculate tax Due today $- - Dansk Deutsch English Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svens"
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ en /en/pro?from=app mac13: 도착 /en/?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 720) · scrollY 5461
+  가격 칸 '$6.99' (6ms) · 버튼 'Buy Dropfit Pro · $6.99'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 48ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Return to Usul $6.99 nowinc. estimated tax Dropfit Pro $6.99 Quantity 1 Subtotal $9.16 Discount −$2.75 Tax Enter your zip to calculate tax Due today $- - Dansk Deutsch English Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svens"
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ ja /ja/ mac: 도착 /ja/ · 첫 화면 구입 버튼 0/1 · 가격 칸 위치 6446px(창 높이 900) · scrollY 0
+  가격 칸 '$6.99' (786ms) · 버튼 'Dropfit Proを購入 · $6.99'
+  클릭→결제창 금액 1182ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usulに戻る 現在 $6.99税概算込み Dropfit Pro $6.99 Quantity 1 小計 $9.16 割引 −$2.75 税金 Enter your zip to calculate tax 今日が期日 $- - Dansk Deutsch 英語 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska Türkçe 中文(繁體) 中文(简体) 日本語 Русский العربية"
+  나라 KR 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 US 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  나라 JP 바꾸기 실패: locator.selectOption: Timeout 5000ms exceeded.
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ ja /ja/pro?from=app mac: 도착 /ja/?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 900) · scrollY 6382
+  가격 칸 '$6.99' (5ms) · 버튼 'Dropfit Proを購入 · $6.99'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 51ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usulに戻る 現在 $6.99税概算込み Dropfit Pro $6.99 Quantity 1 小計 $9.16 割引 −$2.75 税金 Enter your zip to calculate tax 今日が期日 $- - Dansk Deutsch 英語 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska Türkçe 中文(繁體) 中文(简体) 日本語 Русский العربية"
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ ja /ja/pro?from=app mac13: 도착 /ja/?from=app#pricing · 첫 화면 구입 버튼 1/1 · 가격 칸 위치 64px(창 높이 720) · scrollY 5492
+  가격 칸 '$6.99' (5ms) · 버튼 'Dropfit Proを購入 · $6.99'
+  결제창이 도착하자마자 저절로 열림(클릭 없음)
+  클릭→결제창 금액 52ms · 금액 $6.99 / $6.99 / $9.16 / $2.75
+  결제창 칸 [pri_01m7meqdc6y15147vppscdsdfg, select-one, email, cardHolder, cardNumber, expiry, cvv, countryCode, postcode]
+  결제창 글 "Usulに戻る 現在 $6.99税概算込み Dropfit Pro $6.99 Quantity 1 小計 $9.16 割引 −$2.75 税金 Enter your zip to calculate tax 今日が期日 $- - Dansk Deutsch 英語 Español Français Italiano Nederlands Norsk Polski Português Português (Brasil) Svenska Türkçe 中文(繁體) 中文(简体) 日本語 Русский العربية"
+  콘솔 오류: Failed to load resource: net::ERR_FAILED
+■ 팀 5명 /?buy=team5: 결제창 금액 US$48.54 / US$48.54 / US$44.49 / US$48.54 · "Usul(으)로 돌아가기 지금 US$48.54추정 세액 포함 Dropfit Pro US$48.54 수량: 1 소계 US$44.49 세금 Enter your zip to calculate tax 오늘까지 US$- - "
+■ 팀 10명 /?buy=team10: 결제창 금액 US$81.44 / US$81.44 / US$74.65 / US$81.44 · "Usul(으)로 돌아가기 지금 US$81.44추정 세액 포함 Dropfit Pro US$81.44 수량: 1 소계 US$74.65 세금 Enter your zip to calculate tax 오늘까지 US$- - "
+■ 영 팀 5명 /en/?buy=team5: 결제창 금액 US$48.54 / US$48.54 / US$44.49 / US$48.54 · "Return to Usul US$48.54 nowinc. estimated tax Dropfit Pro US$48.54 Qty: 1 Subtotal US$44.49 Tax Enter your zip to calcul"
+■ 일 팀 10명 /ja/?buy=team10: 결제창 금액 US$81.44 / US$81.44 / US$74.65 / US$81.44 · "Usulに戻る 現在 US$81.44税概算込み Dropfit Pro US$81.44 数量：1 小計 US$74.65 税金 Enter your zip to calculate tax 今日が期日 US$- - 日本語 中文(繁體"
+■ 팀 기념가 team5: 한국 금액(할인 적용 가격 조회) ₩44,500
+■ 팀 기념가 team10: 한국 금액(할인 적용 가격 조회) ₩79,000
+■ 사이트 팀 칸(보이는 글): 5명 44,500원 74,500원 기념가 40% 할인 · 1명당 8,900원 | 10명 79,000원 149,000원 기념가 47% 할인 · 1명당 7,900원 | 20명 이상 별도 문의 기관 전체도 가능
+■ 팀 가격 한국(PricePreview): 5명 ₩59,000 (세금 ₩5,364) · 10명 ₩99,000 (세금 ₩9,000)
+■ 나라별 금액(PricePreview): KR ₩9,900 (정가 ₩14,900) · US $6.99 (정가 $9.99) · JP ¥980 (정가 ¥1,480)

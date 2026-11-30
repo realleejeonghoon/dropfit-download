@@ -1,0 +1,177 @@
+URL https://dropfit.kr/en/guide/mac-image-convert/
+FINAL https://dropfit.kr/en/guide/mac-image-convert/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to convert images on Mac: HEIC and PNG to JPG in bulk
+
+November 2026 · macOS 14 or later
+
+To convert many photos at once on a Mac, select them in Finder, Control-click, and choose Quick Actions → Convert Image. You can pick JPEG, PNG or HEIF. To set the quality of a single image, use Export in Preview. To convert a whole folder, or turn every page of a PDF into images, an app is quicker. None of these upload your files.
+
+Dozens of iPhone photos need to be JPGs, and opening each one to export it gets old fast. Your Mac has two built-in ways to convert images, and each has limits.
+
+1. Finder Quick Actions: Convert Image (many at once)
+Select the photos in Finder.
+Control-click and choose Quick Actions → Convert Image.
+Pick a format (JPEG, PNG or HEIF) and a size, then click Convert. New files appear in the same folder.
+
+Only JPEG, PNG and HEIF are offered. Selecting a folder does not convert the photos inside it, so open the folder and select the photos themselves.
+
+2. Preview: Export (one image, fine control)
+Open the image in Preview and choose File → Export.
+Pick a format. For JPEG, use the Quality slider.
+Save it under a new name.
+
+You can judge quality image by image, but turning a multi-page PDF into images means exporting each page separately.
+
+3. One drag and drop: Dropfit for Mac
+
+Dropfit for Mac is an app I built. A small circle sits on your desktop; drag files onto it and the formats fan out.
+
+Drag photos, PDFs or a folder onto the circle.
+Drop them on one of the formats: JPG, PNG, HEIC, TIFF, GIF or PDF.
+New files are saved next to the originals. The originals are untouched.
+Drop a whole folder to convert every photo inside it.
+Drop a PDF on JPG to get one image per page.
+
+Format conversion, folder conversion and merging PDFs are free, with no account and no limits.
+
+Compared
+Method	Price	Formats	Whole folder	PDF → image per page	Upload
+Finder Convert Image	Free (built in)	JPEG, PNG, HEIF	No	No	None
+Preview	Free (built in)	Many	No	One page at a time	None
+Dropfit	Free	JPG, PNG, HEIC, TIFF, GIF, PDF	Yes	All pages at once	None
+Online converters	Mostly free (limits)	Varies	Mostly no	Varies	Uploaded to a server
+
+For a photo or two now and then, the built-in tools are enough. If you convert whole folders or PDFs often, an app is quicker.
+
+FAQ
+Can I convert HEIC to JPG on a Mac for free?
+
+Yes. Finder's Convert Image Quick Action and Preview's Export are built into macOS and free. Format conversion in Dropfit for Mac is free too.
+
+What happens to the original photos?
+
+All three methods create new files and leave the originals as they are. Dropfit saves the new files next to the originals.
+
+How do I convert a WebP image saved from the web to JPG?
+
+Open it in Preview and choose File → Export, then set Format to JPEG. For many files, drop them on JPG in Dropfit and they are converted at once.
+
+Can I convert every photo in a folder at once?
+
+Finder's Convert Image does not convert photos inside a selected folder, so you select the photos themselves. In Dropfit, drop the whole folder and every photo inside is converted.
+
+Related guides
+How to convert PDF to JPG on Mac
+Photo too large to upload? Get it under 1 MB
+How to convert photos to PDF on Mac
+
+Dropfit for Mac · Format conversion is free
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to convert images on Mac: HEIC and PNG to JPG in bulk
+description: Three ways to convert HEIC, PNG, JPG and PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Converting many photos and whole folders, compared.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-image-convert/
+og:title: How to convert images on Mac: HEIC and PNG to JPG in bulk
+og:description: Convert images on Mac with Finder, Preview or an app. Bulk, whole folders and PDF pages. No uploads.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-image-convert/#article",
+      "headline": "How to convert images on Mac: HEIC and PNG to JPG in bulk",
+      "description": "Three ways to convert HEIC, PNG, JPG and PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Converting many photos and whole folders, compared.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-image-convert/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-image-convert/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I convert HEIC to JPG on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder's Convert Image Quick Action and Preview's Export are built into macOS and free. Format conversion in Dropfit for Mac is free too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to the original photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All three methods create new files and leave the originals as they are. Dropfit saves the new files next to the originals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert a WebP image saved from the web to JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it in Preview and choose File → Export, then set Format to JPEG. For many files, drop them on JPG in Dropfit and they are converted at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert every photo in a folder at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finder's Convert Image does not convert photos inside a selected folder, so you select the photos themselves. In Dropfit, drop the whole folder and every photo inside is converted."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to convert images on Mac: HEIC and PNG to JPG in bulk",
+          "item": "https://dropfit.kr/en/guide/mac-image-convert/"
+        }
+      ]
+    }
+  ]
+}

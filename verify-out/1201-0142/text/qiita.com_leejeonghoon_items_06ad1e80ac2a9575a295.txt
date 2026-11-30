@@ -1,0 +1,192 @@
+URL https://qiita.com/leejeonghoon/items/06ad1e80ac2a9575a295
+FINAL https://qiita.com/leejeonghoon/items/06ad1e80ac2a9575a295
+STATUS 200
+
+Go to Qiita Advent Calendar Top
+search
+Login
+Signup
+Trend
+Advent Calendar
+Stock List
+Question
+Official Event
+Qiita Zine
+open_in_new
+Organization
+Qiita Careers
+open_in_new
+AI x Dev x Team
+open_in_new
+Qiita Careers powered by IndeedPR
+
+求人サイト「Qiita Careers powered by Indeed」では、エンジニアのあなたにマッチした求人が見つかります。
+
+求人を探す
+open_in_new
+Close
+close
+0
+0
+more_horiz
+前提
+順番：まず品質、次に画素数
+なぜこの順番か
+アプリについて
+@leejeonghoon
+macOSで「◯MB以下」に画像を収めるアルゴリズム ― 個人開発の変換アプリで決めた順番
+Swift
+macOS
+ImageIO
+個人開発
+0
+Posted at 2026-11-30
+
+Macで画像・PDFを変換する個人開発アプリ Dropfit を作っているイ・ジョンフンです。
+「5MB以下で」「1MB以下で」という指定に画像を収める処理で、どの順番で品質とサイズを落とすかを決めた話です。
+
+前提
+Swift + ImageIO(CGImageDestination)で書き出し
+元のファイルは変えず、元の隣に新しいファイルを作る
+順番：まず品質、次に画素数
+元の解像度のまま書き出し、上限以下ならそのまま。
+品質を下げる。目立って荒れない線(0.5)で一度書き出し、それでも上限以下なら、0.5〜元の品質の間を二分探索で5回だけ探し、上限に収まる一番高い品質を取る。
+0.5でも収まらない場合だけ、縦横を縮める。容量はおおむね画素数に比例するので、はみ出た比率の平方根だけ縮め、まだ大きければ少しずつ縮める(最大8回)。
+let lowest = 0.5
+if let top, let low = full(lowest), low.count <= limit {
+    var best = low, lo = lowest, hi = top
+    for _ in 0..<5 {
+        let mid = (lo + hi) / 2
+        guard let d = full(mid) else { break }
+        if d.count <= limit { best = d; lo = mid } else { hi = mid }
+    }
+    return best
+}
+// ここから縮小: scale *= sqrt(limit / size) * 0.97
+
+なぜこの順番か
+
+画素数を先に落とすと、印刷や拡大表示で使う人の画像が先に壊れます。品質を先に落としても0.5より下は目に見えて荒れるので、そこで止めて縮小に切り替えました。二分探索を5回にしたのは、書き出し1回のコストと、差がほとんど見えなくなる回数の釣り合いです。
+
+アプリについて
+
+Dropfit（ドロップフィット）は、Macを使うクリエイターのためのツールです。
+ファイルを形式の枠にドラッグすると、元のファイルの隣に変換後のファイルができます。形式変換・フォルダごと・PDFの結合と分割は無料、枠ごとに形式・容量・保存先を決めておく機能、決めた容量以下に圧縮、切り抜き、複数の画像にまとめて透かしはPro(7日間の体験のあと買い切り)です。ファイルはMacの外に出ません。
+
+容量合わせで別の順番を使っている方がいれば、ぜひ教えてください。
+
+0
+0
+comment
+0
+
+Register as a new user and use Qiita more conveniently
+
+You get articles that match your needs
+You can efficiently read back useful information
+You can use dark theme
+What you can do with signing up
+Sign up
+Login
+関連記事 Recommended by 
+(Twitterとかに)zipファイルを(画像ファイルに変換して)アップロードできるツールをつくりま...
+by redshoga
+Unityシーン容量削減勉強会 第2回 ～テクスチャ編～
+by segur
+CloudFront + Lambda 関数 URL で画像を配信時に縮小して、ページの画像容量半分...
+by Tukirukiki
+【朗報】macOS 15.4でsortコマンドのソート順がまともに修正されました！ 〜 マーズとマ...
+by ko1nksm
+フーディー・浜田岳文氏も登壇！飲食店オーナー向けイベント詳報
+PR アメリカン・エキスプレス
+MDM開発の面白さ！OSの仕組みに迫り知的好奇心を刺激する
+PR 株式会社アイキューブドシステムズ
+Comments
+No comments
+
+Let's comment your feelings that are more than good
+
+Login
+Sign Up
+park
+Qiita Advent Calendar is held!
+
+Qiita Advent Calendar is an article posting event where you post articles by filling a calendar 🎅
+
+Some calendars come with gifts and some gifts are drawn from all calendars 👀
+
+Please tie the article to your calendar and let's enjoy Christmas together!
+
+Find calendar
+search
+Present Calendar
+redeem
+
+How developers code is here.
+
+© 2011-2026Qiita Inc.
+
+Guide & Help
+
+About
+Terms
+Privacy
+Guideline
+Media Kit
+Feedback/Requests
+Help
+Advertisement
+
+Contents
+
+Release Note
+Official Event
+Advent Calendar
+Qiita Tech Festa
+Qiita Award
+Engineer White Paper
+API
+
+Official Accounts
+
+@Qiita
+@qiita_milestone
+@qiitapoi
+Facebook
+YouTube
+Podcast
+
+Our service
+
+Qiita Team
+Qiita Zine
+Official Shop
+
+Company
+
+About Us
+Careers
+Qiita Blog
+News Release
+Qiita Advent Calendar 2026
+Held until December 25✨
+
+You can register articles posted on or after October 30!
+Some calendars also offer great prizes 🎁
+
+Learn more 🎅
+close
+
+=== 메타 ===
+TITLE: macOSで「◯MB以下」に画像を収めるアルゴリズム ― 個人開発の変換アプリで決めた順番 #Swift - Qiita
+description: Macで画像・PDFを変換する個人開発アプリ Dropfit を作っているイ・ジョンフンです。 「5MB以下で」「1MB以下で」という指定に画像を収める処理で、どの順番で品質とサイズを落とすかを決めた話です。 前提 Swift + ImageIO(CGImageDest...
+twitter:card: summary_large_image
+twitter:site: @Qiita
+og:type: article
+og:title: macOSで「◯MB以下」に画像を収めるアルゴリズム ― 個人開発の変換アプリで決めた順番 - Qiita
+og:image: https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS2NqMkNHb20wM016bmN1MmhadTFwYTAyNVh6X3kxdDM3QVVzRnNTOHRJVHpTQ2h5c3QlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjM3OGFhZDY0ZjdmNDgzZWUxYjIzMWM2NmRjODc2NTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0b3a82fc954dfb1fd553cbf96c4fe1aa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9bWFjT1MlRTMlODElQTclRTMlODAlOEMlRTIlOTclQUZNQiVFNCVCQiVBNSVFNCVCOCU4QiVFMyU4MCU4RCVFMyU4MSVBQiVFNyU5NCVCQiVFNSU4MyU4RiVFMyU4MiU5MiVFNSU4RiU4RSVFMyU4MiU4MSVFMyU4MiU4QiVFMyU4MiVBMiVFMyU4MyVBQiVFMyU4MiVCNCVFMyU4MyVBQSVFMyU4MiVCQSVFMyU4MyVBMCUyMCVFMiU4MCU5NSUyMCVFNSU4MCU4QiVFNCVCQSVCQSVFOSU5NiU4QiVFNyU5OSVCQSVFMyU4MSVBRSVFNSVBNCU4OSVFNiU4RiU5QiVFMyU4MiVBMiVFMyU4MyU5NyVFMyU4MyVBQSVFMyU4MSVBNyVFNiVCMSVCQSVFMyU4MiU4MSVFMyU4MSU5RiVFOSVBMCU4NiVFNyU5NSVBQSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWM5Njg3ZDc1OTJlYjc1MmE1MGIzZGI0YWM5ZTY2ODUy&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZWVqZW9uZ2hvb24mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xYTFjODdkMzZjMjA3NDU4YTRmMjU4NDUzYWIwN2IxZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1dde63c17c71e8899615b06a0945f515
+og:description: Macで画像・PDFを変換する個人開発アプリ Dropfit を作っているイ・ジョンフンです。 「5MB以下で」「1MB以下で」という指定に画像を収める処理で、どの順番で品質とサイズを落とすかを決めた話です。 前提 Swift + ImageIO(CGImageDest...
+og:url: https://qiita.com/leejeonghoon/items/06ad1e80ac2a9575a295
+og:site_name: Qiita
+SCRIPT: {"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"/","name":"Qiita"}},{"@type":"ListItem","position":2,"item":{"@id":"/tags/swift","name":"Swift"}}]}
+SCRIPT: {"@context":"http://schema.org","@type":"Article","datePublished":"2026-11-30T23:12:49.000+09:00","dateModified":"2026-11-30T23:12:49.000+09:00","headline":"macOSで「◯MB以下」に画像を収めるアルゴリズム ― 個人開発の変換アプリで決めた順番","image":"https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS2NqMkNHb20wM016bmN1MmhadTFwYTAyNVh6X3kxdDM3QVVzRnNTOHRJVHpTQ2h5c3QlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjM3OGFhZDY0ZjdmNDgzZWUxYjIzMWM2NmRjODc2NTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0b3a82fc954dfb1fd553cbf96c4fe1aa?ixlib=rb-4.1.1\u0026w=1200\u0026fm=jpg\u0026mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9bWFjT1MlRTMlODElQTclRTMlODAlOEMlRTIlOTclQUZNQiVFNCVCQiVBNSVFNCVCOCU4QiVFMyU4MCU4RCVFMyU4MSVBQiVFNyU5NCVCQiVFNSU4MyU4RiVFMyU4MiU5MiVFNSU4RiU4RSVFMyU4MiU4MSVFMyU4MiU4QiVFMyU4MiVBMiVFMyU4MyVBQiVFMyU4MiVCNCVFMyU4MyVBQSVFMyU4MiVCQSVFMyU4MyVBMCUyMCVFMiU4MCU5NSUyMCVFNSU4MCU4QiVFNCVCQSVCQSVFOSU5NiU4QiVFNyU5OSVCQSVFMyU4MSVBRSVFNSVBNCU4OSVFNiU4RiU5QiVFMyU4MiVBMiVFMyU4MyU5NyVFMyU4MyVBQSVFMyU4MSVBNyVFNiVCMSVCQSVFMyU4MiU4MSVFMyU4MSU5RiVFOSVBMCU4NiVFNyU5NSVBQSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWM5Njg3ZDc1OTJlYjc1MmE1MGIzZGI0YWM5ZTY2ODUy\u0026mark-x=120\u0026mark-y=112\u0026blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZWVqZW9uZ2hvb24mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xYTFjODdkMzZjMjA3NDU4YTRmMjU4NDUzYWIwN2IxZQ\u0026blend-x=242\u0026blend-y=480\u0026blend-w=838\u0026blend-h=46\u0026blend-fit=crop\u0026blend-crop=left%2Cbottom\u0026blend-mode=normal\u0026s=1dde63c17c71e8899615b06a0945f515","mainEntityOfPage":"https://qiita.com/leejeonghoon/items/06ad1e80ac2a9575a295","author":{"@type":"Person","address":null,"email":null,"identifier":"leejeonghoon","name":"leejeonghoon","image":"https://qiita-user-profile-images.imgix.net/https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocKcj2CGom03Mzncu2hZu1pa025Xz_y1t37AUsFsS8tITzSChyst%3Ds96-c?ixlib=rb-4.1.1\u0026auto=compress%2Cformat\u0026lossless=0\u0026w=75\u0026s=2b196e1218831ae661430f2e8c41d366","url":"https://qiita.com/leejeonghoon","description":null,"memberOf":[]},"publisher":{"@type":"Organization","name":"Qiita","logo":{"@type":"ImageObject","url":"https://cdn.qiita.com/assets/public/qiita-logo-c39ded593afa388e2e1ba435b110554e.png"}}}

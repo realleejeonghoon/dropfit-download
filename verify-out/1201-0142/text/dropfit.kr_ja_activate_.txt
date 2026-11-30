@@ -1,0 +1,21 @@
+URL https://dropfit.kr/ja/activate/
+FINAL https://dropfit.kr/ja/activate/
+STATUS 200
+
+Dropfit
+ライセンスキーを読み取れませんでした
+
+購入メールを開き、「Dropfitを開く」をもう一度クリックしてください。
+
+メールが見つからない場合は、購入時のメールアドレスを入力してください。ライセンスキーを再送します。
+
+キーを再送
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: Dropfit Proを有効にする · Dropfit

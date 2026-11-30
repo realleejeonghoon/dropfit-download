@@ -1,0 +1,186 @@
+URL https://dropfit.kr/ja/guide/mac-photo-size/
+FINAL https://dropfit.kr/ja/guide/mac-photo-size/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）
+
+2026年11月 · macOS 14以降
+
+Macで写真の容量を小さくするいちばん簡単な方法は、標準のプレビューでファイル → 書き出すを選び、JPEGにして品質のスライダを左へ動かすことです。予想サイズが十分小さくなったら保存します。枚数が多いときはFinderのイメージを変換でまとめて変えられますが、1枚ずつを決まった容量以下に収めることはできません。「すべて1MB以下」のような上限があるなら、上限サイズを決められるアプリが速いです。
+
+応募フォームに「JPG・1MBまで」とあって、写真は20枚。圧縮サイトでもできますが、すべての写真を他人のサーバーにアップロードして、1枚ずつダウンロードし直すことになります。Macならアップロードせずにできます。
+
+1. プレビュー（無料・1〜2枚）
+写真をプレビューで開きます。
+ファイル → 書き出すを選びます。
+JPEGを選び、品質のスライダを左へ動かします。動かすとファイルサイズの予想が変わります。
+上限より小さくなったら保存します。
+
+上限より少し下で止めるのがコツです。品質を下げすぎると文字や顔がぼやけます。保存したファイルを選んで⌘Iを押すと、実際の大きさを確かめられます。
+
+2. Finderのイメージを変換（無料・まとめて）
+Finderで写真を選びます。
+Controlキーを押しながらクリックし、クイックアクション → イメージを変換を選びます。
+フォーマットとイメージサイズを選んで変換します。
+
+すべての写真が一度に変わりますが、選べるのは画素の大きさで、ファイルの容量ではありません。1MBのような上限に入ったかは、1枚ずつ確かめる必要があります。
+
+3. たくさんの写真を決めた容量以下に：Dropfit for Mac
+
+Dropfit for Macは私が作ったアプリです。デスクトップの小さな円にファイルをドラッグすると、選んだ形式で出てきます。
+
+円をControlキーを押しながらクリックして設定を開き、JPGのプリセットに最大サイズ（例：1MB）を決めます。最初の一度だけです。
+写真、またはフォルダごと円にドラッグし、そのプリセットの上で離します。
+どの写真もその容量以下で元のファイルの隣に保存されます。元のファイルはそのままで、ファイルはMacから出ません。
+
+iPhoneの写真（HEIC）もそのまま入れられます。JPGへの変換と容量合わせを一度に行います。決めた容量に収まらない写真があれば、Dropfitが知らせます。プリセットには「応募フォーム 1MB」「ポートフォリオ 500KB」のように名前を付けられ、次からはドラッグするだけです。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+比較
+方法	料金	まとめて	容量の指定	アップロード
+プレビュー	無料（標準機能）	1枚ずつ	品質スライダで手動	なし
+Finder イメージを変換	無料（標準機能）	できる	画素の大きさのみ	なし
+ImageOptim	無料（オープンソース）	できる	主に画質を落とさない圧縮	なし
+Clop	無料・Pro €15 買い切り	無料版は5枚ずつ	容量以下に収める	なし
+Zipic	1日25枚まで無料・$29.99 買い切り	できる	圧縮の強さ	なし
+Dropfit	変換は無料・Dropfit Pro 買い切り	できる（フォルダごとも）	Proのプリセットで容量以下に	なし
+
+変換は無料です。プリセットに容量を決める機能はDropfit Proに含まれます。最初の7日間はProのすべての機能をカード登録なしで試せて、試用が終わっても無料の機能はそのまま使えます。購入から14日以内なら理由を問わず全額返金します。
+
+よくある質問
+Macで写真の容量を無料で小さくするには？
+
+プレビューで開いてファイル → 書き出すを選び、JPEGにして品質のスライダを左へ動かします。動かすと予想サイズが変わるので、上限より小さくなったら保存します。
+
+Macで写真をまとめて小さくできますか？
+
+できます。Finderで写真を選び、Controlキーを押しながらクリックしてクイックアクション → イメージを変換を選ぶと、形式と画素の大きさをまとめて変えられます。ただし1枚ずつを1MBのような容量以下に収めることはできません。
+
+すべての写真を1MB以下にするには？
+
+Dropfit for MacでJPGのプリセットに最大サイズ（例：1MB）を一度決め、写真やフォルダごとそのプリセットに離します。どの写真もその容量以下で元の隣に保存されます。
+
+iPhoneのHEIC写真も使えますか？
+
+使えます。HEICの写真をそのまま入れると、DropfitがJPGに変換して容量合わせまで一度に行います。
+
+関連ガイド
+MacでHEICをJPGに変換する方法
+MacでPDFを結合する方法
+
+Dropfit for Mac · Dropfit Proの7日間無料試用（カード登録なし）
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple プレビューユーザガイド（書き出し）、Apple Finderのクイックアクション。料金は各アプリのサイトより（2026年11月23日時点）。2026年11月24日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）
+description: アップロードせずにMacだけで写真の容量を小さくする3つの方法（プレビュー、Finderのイメージを変換、上限サイズを決められるDropfit for Mac）。料金・一括・指定サイズで比較。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-photo-size/
+og:title: Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）
+og:description: Macで写真の容量を小さく。プレビュー・Finder・アプリを比較、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-photo-size/#article",
+      "headline": "Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）",
+      "description": "アップロードせずにMacだけで写真の容量を小さくする3つの方法（プレビュー、Finderのイメージを変換、上限サイズを決められるDropfit for Mac）。料金・一括・指定サイズで比較。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-photo-size/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-photo-size/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Macで写真の容量を無料で小さくするには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "プレビューで開いてファイル → 書き出すを選び、JPEGにして品質のスライダを左へ動かします。動かすと予想サイズが変わるので、上限より小さくなったら保存します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macで写真をまとめて小さくできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Finderで写真を選び、Controlキーを押しながらクリックしてクイックアクション → イメージを変換を選ぶと、形式と画素の大きさをまとめて変えられます。ただし1枚ずつを1MBのような容量以下に収めることはできません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "すべての写真を1MB以下にするには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfit for MacでJPGのプリセットに最大サイズ（例：1MB）を一度決め、写真やフォルダごとそのプリセットに離します。どの写真もその容量以下で元の隣に保存されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhoneのHEIC写真も使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "使えます。HEICの写真をそのまま入れると、DropfitがJPGに変換して容量合わせまで一度に行います。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）",
+          "item": "https://dropfit.kr/ja/guide/mac-photo-size/"
+        }
+      ]
+    }
+  ]
+}

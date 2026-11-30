@@ -1,0 +1,160 @@
+URL https://dropfit.kr/en/guide/mac-id-photo-size/
+FINAL https://dropfit.kr/en/guide/mac-id-photo-size/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to resize an ID photo to under 500 KB or 1 MB on Mac
+
+November 2026 · macOS 14 or later
+
+If your ID photo is over the size limit, open it in Preview on your Mac, choose File → Export, set Format to JPEG, and lower the Quality slider while watching the file size shown below it. If you have to meet the same limit again and again, an app that lets you set a target (for example, 500 KB) and just drop the photo is quicker. Neither method uploads your photo.
+
+An application or government form says "max 500 KB" or "max 1 MB" for your photo. It's a picture of your face, and you may not want to upload it to some website just to shrink it.
+
+First: check what the form asks for
+File size: a limit such as 500 KB or 1 MB.
+Format: usually JPG. HEIC photos and PNGs need converting.
+Dimensions: if pixels or a ratio (such as 3:4) are specified, fix those before the file size.
+1. Preview, by hand (free)
+Open the photo in Preview.
+Choose File → Export and set Format to JPEG.
+Move the Quality slider left and watch the file size shown below until it's under the limit.
+Save it under a new name.
+
+You repeat this for every application, and going too low can blur your face, so open the result and check it.
+
+2. Set the limit once: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Control-click the circle on your desktop and, in Settings, make a preset with a maximum JPG size (for example, 500 KB).
+Drag the photo onto the circle and drop it on that preset. HEIC and PNG work too.
+A JPG under that size is saved next to the original. The original is untouched.
+
+If it can't get under the size you set, Dropfit keeps the smallest version and tells you. If you need a set ratio, choose one such as 3:4, or Custom, in Crop.
+
+Compared
+Method	Price	Target size	Many photos	Upload
+Preview	Free (built in)	Adjust the slider by hand	One at a time	None
+Dropfit	Dropfit Pro (one-time)	Set once, then just drop	Many, or a whole folder	None
+Online photo resizers	Mostly free	Varies	Varies	Uploaded to a server
+
+Format conversion and merging PDFs are free; setting a size is part of Dropfit Pro. Try every Pro feature free for 7 days with no card, and the free features keep working after the trial. Full refund within 14 days of purchase, no questions asked.
+
+FAQ
+Can I shrink an ID photo on a Mac for free?
+
+Yes. In Preview, choose File → Export, set Format to JPEG, and lower the Quality slider while watching the file size shown below it.
+
+Can I use a photo I took on my iPhone?
+
+Yes. Export it from Preview as JPEG, or drop it on Dropfit and the HEIC photo is saved as a JPG under the size you set.
+
+Will shrinking the file ruin the photo?
+
+Lowering the quality a lot can blur the outline of your face. Open the result to check it, and don't go far below the limit.
+
+Related guides
+Photo too large to upload? Get it under 1 MB
+How to convert HEIC to JPG on Mac
+How to reduce PDF file size on Mac
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to resize an ID photo to under 500 KB or 1 MB on Mac
+description: Application or government sites often cap ID photo size. Two ways to shrink an ID photo on a Mac without uploading it: Preview by hand, and Dropfit for Mac with a set target size.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-id-photo-size/
+og:title: How to resize an ID photo to under 500 KB or 1 MB on Mac
+og:description: Get an ID photo under 500 KB or 1 MB on Mac, no uploads. Preview vs. an app.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-id-photo-size/#article",
+      "headline": "How to resize an ID photo to under 500 KB or 1 MB on Mac",
+      "description": "Application or government sites often cap ID photo size. Two ways to shrink an ID photo on a Mac without uploading it: Preview by hand, and Dropfit for Mac with a set target size.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-id-photo-size/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-id-photo-size/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I shrink an ID photo on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Preview, choose File → Export, set Format to JPEG, and lower the Quality slider while watching the file size shown below it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a photo I took on my iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Export it from Preview as JPEG, or drop it on Dropfit and the HEIC photo is saved as a JPG under the size you set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will shrinking the file ruin the photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lowering the quality a lot can blur the outline of your face. Open the result to check it, and don't go far below the limit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to resize an ID photo to under 500 KB or 1 MB on Mac",
+          "item": "https://dropfit.kr/en/guide/mac-id-photo-size/"
+        }
+      ]
+    }
+  ]
+}

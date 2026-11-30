@@ -1,0 +1,180 @@
+URL https://dropfit.kr/en/guide/mac-pdf-size/
+FINAL https://dropfit.kr/en/guide/mac-pdf-size/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to reduce PDF file size on Mac (to 10 MB or 5 MB)
+
+November 2026 · macOS 14 or later
+
+To shrink a PDF for free on a Mac, open it in Preview, choose File → Export, and set Quartz Filter to Reduce File Size. You can't set a target size, though, and photos can get blurry. If you have to meet a limit like 10 MB or 5 MB, an app that lets you set the target is quicker. PDFs with selectable text shrink a lot; scans, where every page is a picture, shrink less.
+
+You put your application documents into one PDF and the upload form says "Max 10 MB." The usual next step is an online compressor, but you may not want to upload a file with your ID or employment details to an unknown server. Your Mac can shrink it without uploading anything.
+
+First: what kind of PDF is it?
+Text PDF: you can select the text. Files saved from Word or Pages are like this. Most of the size comes from the photos inside, so they shrink a lot.
+Scan: the text can't be selected. Every page is a picture, so there is a limit to how small it gets.
+1. Preview Quartz filter (free, one file)
+Open the PDF in Preview.
+Choose File → Export and set Quartz Filter to Reduce File Size.
+Save it under a new name.
+
+You can't set a target size, and photos and scanned text can blur until they're hard to read. Some files even get bigger. Always open the result and check its size and text.
+
+2. Hit a set size: Dropfit for Mac
+
+Dropfit for Mac is an app I built.
+
+Control-click the circle on your desktop and, in Settings, make a preset with a maximum PDF size (for example, 10 MB).
+Drag the PDF onto the circle and drop it on that preset.
+A smaller PDF under that size is saved next to the original. The original is untouched.
+
+What I measured:
+
+A 12-page, 1.8 MB PDF with text and photos, set to 1 MB: about 130 KB. Text stays selectable and searchable.
+A noisy 8-page, 42.1 MB scan, set to 10 MB: 7.1 MB, same page count.
+The same scan set to 5 MB can't fit. Dropfit keeps the smallest version, 7.1 MB, and tells you: "Can't get under 5 MB (smallest 7.1 MB)."
+
+For text PDFs, the text is kept and only the photos are recompressed. Your file never leaves your Mac.
+
+If a scan must be under 5 MB
+
+Rescanning at around 200 dpi is the reliable fix. Scans made at 300 dpi or more tend to blur the text whichever way you shrink them.
+
+Compared
+Method	Price	Set a target size	Selectable text	Many files	Upload
+Preview Quartz filter	Free (built in)	No	Usually kept	One at a time	None
+Dropfit	Dropfit Pro (one-time)	Yes	Kept	Many, or a whole folder	None
+Online compressors	Mostly free (limits)	Varies	Varies	Varies	Uploaded to a server
+
+Converting and merging PDFs are free; setting a size is part of Dropfit Pro. Try every Pro feature free for 7 days with no card, and the free features keep working after the trial. Full refund within 14 days of purchase, no questions asked.
+
+FAQ
+Can I reduce a PDF's size on a Mac for free?
+
+Yes. In Preview, choose File → Export and set Quartz Filter to Reduce File Size. You can't choose a target size, though.
+
+Does compressing a PDF ruin the text?
+
+Dropfit keeps the text of PDFs with selectable text and recompresses only the photos inside, so the text stays selectable and searchable.
+
+What if it can't get under the size I set?
+
+Dropfit keeps the smallest version it could make and tells you its size, for example "Can't get under 5 MB (smallest 7.1 MB)." The original stays as it is.
+
+Preview made my PDF bigger. Why?
+
+PDFs that are already compressed or mostly text can grow after the Quartz filter. Keep the original in that case, or use an app that saves to a size limit you set. If a PDF is already under the limit, Dropfit saves an unchanged copy instead of recompressing it.
+
+Related guides
+How to combine PDFs on Mac
+Photo too large to upload? Get it under 1 MB
+How to convert photos to PDF on Mac
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Preview User Guide (Quartz filters). Dropfit results measured with the version 1.0 engine on 2026-11-19. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to reduce PDF file size on Mac (to 10 MB or 5 MB)
+description: Two ways to make a PDF smaller on a Mac without uploading it: Preview's Quartz filter, and Dropfit for Mac with a target size. Real test results for text PDFs and scans.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-pdf-size/
+og:title: How to reduce PDF file size on Mac (to 10 MB or 5 MB)
+og:description: Reduce PDF size on Mac with Preview or an app, no uploads. Real results for text PDFs and scans.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-size/#article",
+      "headline": "How to reduce PDF file size on Mac (to 10 MB or 5 MB)",
+      "description": "Two ways to make a PDF smaller on a Mac without uploading it: Preview's Quartz filter, and Dropfit for Mac with a target size. Real test results for text PDFs and scans.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-pdf-size/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-size/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I reduce a PDF's size on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Preview, choose File → Export and set Quartz Filter to Reduce File Size. You can't choose a target size, though."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does compressing a PDF ruin the text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfit keeps the text of PDFs with selectable text and recompresses only the photos inside, so the text stays selectable and searchable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if it can't get under the size I set?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfit keeps the smallest version it could make and tells you its size, for example \"Can't get under 5 MB (smallest 7.1 MB).\" The original stays as it is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preview made my PDF bigger. Why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDFs that are already compressed or mostly text can grow after the Quartz filter. Keep the original in that case, or use an app that saves to a size limit you set. If a PDF is already under the limit, Dropfit saves an unchanged copy instead of recompressing it."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to reduce PDF file size on Mac (to 10 MB or 5 MB)",
+          "item": "https://dropfit.kr/en/guide/mac-pdf-size/"
+        }
+      ]
+    }
+  ]
+}

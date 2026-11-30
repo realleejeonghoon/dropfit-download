@@ -1,0 +1,175 @@
+URL https://dropfit.kr/en/guide/mac-pages-keynote-pdf/
+FINAL https://dropfit.kr/en/guide/mac-pages-keynote-pdf/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+They can’t open your Pages or Keynote file? Send several as one PDF
+
+November 2026 · macOS 14 or later
+
+.pages and .key files don’t open directly on Windows PCs or Android phones, so the reply is often “I can’t open this.” On a Mac, open the document and choose Share → Export and Send → PDF in the toolbar, and anyone can open it. If there are several, export each to PDF and combine them so the recipient gets one file.
+
+You email a proposal written in Pages and a deck made in Keynote, and the reply comes back: “The files won’t open. Could you send PDFs?” Most office and school computers run Windows, which has no Pages or Keynote. When the portal says “upload one PDF,” you also have to combine everything into a single file.
+
+It happens to students who write on a Mac, freelancers and solo designers sending work to Windows-based clients, and job seekers who must submit their documents as one PDF. When the request comes right before a deadline, you end up exporting each document and putting them in order in a hurry.
+
+1. Export each document to PDF (built into Pages and Keynote)
+Open the Pages document or Keynote presentation.
+Click the Share button in the toolbar, then click Export and Send.
+Choose PDF, click Save, and choose where to save it. The original stays as it is.
+
+Numbers spreadsheets export to PDF the same way. If the recipient needs to edit the content, choose Word (Pages) or PowerPoint (Keynote) instead of PDF.
+
+2. Combine the PDFs into one file (built into Finder)
+Select all the exported PDFs in Finder.
+Control-click and choose Quick Actions → Create PDF.
+A new single PDF appears in the same folder.
+
+There is no screen for changing the order. If the order matters, add numbers like 01 and 02 to the start of the file names first.
+
+3. If this keeps happening: Dropfit for Mac
+
+Dropfit, a Mac app I built, doesn’t convert Pages files, but it shortens the combining step. Drag the PDFs onto the circle on your screen and drop them on PDF; after a window for setting the order, one file appears next to the originals. Merging PDFs is free.
+
+Drop two PDFs on PDF, and Proposal and 1 more.pdf appears.
+
+If the combined PDF is over the upload limit, see PDF size limits for applications. Fitting a PDF under a size you set is part of Dropfit Pro.
+
+Check before you send
+A PDF keeps the layout fixed, so fonts don’t change and lines don’t shift. If the recipient doesn’t need to edit, PDF is the safest choice.
+Adding a date or version to the file name avoids confusion if you’re asked to resend.
+Keynote animations don’t play in a PDF. If motion matters, export to PowerPoint or a movie.
+FAQ
+Can I open a .pages file on a Windows PC?
+
+Not directly, because Windows has no Pages app. If the recipient has an Apple Account, they can sign in at iCloud.com, click the More button on the file, and choose Download a Copy to get a PDF or Word file. The surest way is for the sender to export a PDF.
+
+Can I send a Keynote file as PowerPoint?
+
+Yes. In Keynote, choose Share, then Export and Send, then PowerPoint to get a .pptx file. Choose PowerPoint if the recipient needs to edit it, and PDF if they only need to view it.
+
+Can I export many Pages documents to PDF at once?
+
+Export in Pages and Keynote works one document at a time. You can batch it with AppleScript or Automator, but that takes setup. For a handful of documents, exporting each one and then combining the PDFs is faster.
+
+Can Dropfit convert a Pages file to PDF?
+
+No. Dropfit does not open Pages or Keynote files. Export the PDFs from Pages first, then use Dropfit to combine them into one file or fit them under a size limit.
+
+Related guides
+How to combine PDFs on Mac
+PDF size limits for applications
+
+Dropfit for Mac · Merging PDFs is free, and files never leave your Mac
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Support, “Convert Pages, Numbers, or Keynote files to Microsoft Word, Excel, PowerPoint, PDF, and more” (support.apple.com/105050), Apple Mac User Guide (Finder Quick Actions). Dropfit behavior as of version 1.0.1. Checked 2026-11-25.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: They can’t open your Pages or Keynote file? Send several as one PDF
+description: When someone on Windows can’t open your Pages or Keynote files: export each document to PDF on your Mac and combine them into one PDF, starting with built-in tools.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-pages-keynote-pdf/
+og:title: They can’t open your Pages or Keynote file? Send several as one PDF
+og:description: When they can’t open .pages or .key files: export to PDF and send one combined file.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-pages-keynote-pdf/#article",
+      "headline": "They can’t open your Pages or Keynote file? Send several as one PDF",
+      "description": "When someone on Windows can’t open your Pages or Keynote files: export each document to PDF on your Mac and combine them into one PDF, starting with built-in tools.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-pages-keynote-pdf/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-pages-keynote-pdf/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I open a .pages file on a Windows PC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly, because Windows has no Pages app. If the recipient has an Apple Account, they can sign in at iCloud.com, click the More button on the file, and choose Download a Copy to get a PDF or Word file. The surest way is for the sender to export a PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send a Keynote file as PowerPoint?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Keynote, choose Share, then Export and Send, then PowerPoint to get a .pptx file. Choose PowerPoint if the recipient needs to edit it, and PDF if they only need to view it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export many Pages documents to PDF at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export in Pages and Keynote works one document at a time. You can batch it with AppleScript or Automator, but that takes setup. For a handful of documents, exporting each one and then combining the PDFs is faster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Dropfit convert a Pages file to PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Dropfit does not open Pages or Keynote files. Export the PDFs from Pages first, then use Dropfit to combine them into one file or fit them under a size limit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit Guides",
+          "item": "https://dropfit.kr/en/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "They can’t open your Pages or Keynote file? Send several as one PDF",
+          "item": "https://dropfit.kr/en/guide/mac-pages-keynote-pdf/"
+        }
+      ]
+    }
+  ]
+}

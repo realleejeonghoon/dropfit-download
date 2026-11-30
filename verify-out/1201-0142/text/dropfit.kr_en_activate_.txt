@@ -1,0 +1,21 @@
+URL https://dropfit.kr/en/activate/
+FINAL https://dropfit.kr/en/activate/
+STATUS 200
+
+Dropfit
+We couldn’t read your license key
+
+Open your purchase email and click Open Dropfit again.
+
+Can’t find the email? Enter the email you used to buy Dropfit, and we’ll send your license key again.
+
+Resend license key
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Activate Dropfit Pro · Dropfit

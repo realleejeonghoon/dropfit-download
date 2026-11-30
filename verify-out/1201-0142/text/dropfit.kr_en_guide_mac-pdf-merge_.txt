@@ -1,0 +1,165 @@
+URL https://dropfit.kr/en/guide/mac-pdf-merge/
+FINAL https://dropfit.kr/en/guide/mac-pdf-merge/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to combine PDFs on Mac
+
+November 2026 · macOS 14 or later
+
+To combine PDFs on a Mac quickly, select the files in Finder, Control-click, and choose Quick Actions → Create PDF. If you need to arrange individual pages, use Preview. If you combine files often and want to set the order and file name in one step, a small app is quicker. None of these upload your files.
+
+"Please send it as a single PDF" comes up all the time, and uploading a contract or an ID scan to a website just to merge it can feel wrong. Your Mac can do it without installing anything.
+
+1. Combine in Finder (fastest)
+In Finder, select all the PDFs and images you want to combine.
+Control-click and choose Quick Actions → Create PDF.
+A combined PDF appears in the same folder.
+
+There is no screen for changing the order. If the order matters, add 01, 02 and so on to the start of the file names first.
+
+2. Arrange pages in Preview
+Open the first PDF in Preview.
+Choose View → Thumbnails to show the page list on the left.
+Drag the next PDF from Finder into that list, where you want it to go.
+Drag pages in the list to change their order.
+Choose File → Export as PDF and save it under a new name.
+
+A plain Save changes the original PDF you opened. To keep the original, use Export as PDF.
+
+3. Set the order and name in one step: Dropfit for Mac
+
+I make Dropfit for Mac, a small app that sits on your desktop as a circle. Drag files onto PDF on the circle and they become one PDF.
+
+Select the PDFs and photos and drag them onto PDF on the circle.
+In the order window, drag files to reorder them or sort by name. The file count and total pages are shown at the top.
+Type a file name and press Return.
+The combined PDF is saved next to the first file.
+Text and lines in your PDFs stay sharp; pages are copied as they are.
+Each photo becomes one page, in its original orientation.
+Leave the name empty and the file is named after the first file. Drop a whole folder and it is named after the folder.
+
+Merging PDFs is free, with no sign-up and no limits.
+
+Compared
+Method	Price	Mix photos and PDFs	Set the order	Uploads files
+Finder Create PDF	Free (built in)	Yes	No order screen	No
+Preview	Free (built in)	Easiest with PDFs	Drag pages	No
+Dropfit for Mac	Free	Yes	Drag files · sort by name	No
+Online PDF sites	Mostly free, with limits	Varies	Yes	Yes, to their servers
+Before you send it
+If there is a size limit, select the combined file and press ⌘I to check its size. Scans and photos make PDFs large quickly.
+Password-protected PDFs need to be unlocked before you can combine them.
+For contracts and ID documents, combining on your Mac keeps them off other people's servers.
+Questions
+Can I combine PDFs on a Mac for free?
+
+Yes. Finder's Create PDF quick action and Preview are built into macOS, and merging PDFs in Dropfit for Mac is also free.
+
+Can I combine photos and PDFs into one file?
+
+Finder's Create PDF and Dropfit for Mac both merge photos and PDFs into one PDF. Each photo becomes one page.
+
+Does combining change my original PDFs?
+
+Finder and Dropfit create a new file and leave the originals alone. In Preview, a plain Save changes the PDF you opened first, so use Export as PDF to make a new file.
+
+Dropfit for Mac · Merging PDFs is free
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Preview User Guide (combine PDFs), Apple Mac User Guide (Finder Quick Actions). Checked 2026-11-18.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to combine PDFs on Mac
+description: Three ways to combine PDFs and photos into one PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. How to set the page order and file name, compared.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-pdf-merge/
+og:title: How to combine PDFs on Mac
+og:description: Combine PDFs on Mac with Finder, Preview or an app. No uploads.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-merge/#article",
+      "headline": "How to combine PDFs on Mac",
+      "description": "Three ways to combine PDFs and photos into one PDF on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. How to set the page order and file name, compared.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-pdf-merge/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-pdf-merge/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I combine PDFs on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder's Create PDF quick action and Preview are built into macOS, and merging PDFs in Dropfit for Mac is also free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine photos and PDFs into one file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finder's Create PDF and Dropfit for Mac both merge photos and PDFs into one PDF. Each photo becomes one page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does combining change my original PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finder and Dropfit create a new file and leave the originals alone. In Preview, a plain Save changes the PDF you opened first, so use Export as PDF to make a new file."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to combine PDFs on Mac",
+          "item": "https://dropfit.kr/en/guide/mac-pdf-merge/"
+        }
+      ]
+    }
+  ]
+}

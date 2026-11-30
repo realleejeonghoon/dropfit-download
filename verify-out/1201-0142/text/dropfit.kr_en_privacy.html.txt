@@ -1,0 +1,78 @@
+URL https://dropfit.kr/en/privacy.html
+FINAL https://dropfit.kr/en/privacy.html
+STATUS 200
+
+Dropfit
+Privacy Policy
+
+Effective November 19, 2026
+
+The Dropfit app converts your files on your Mac and does not send them anywhere. This policy covers the small amount of personal data we handle when you buy Dropfit Pro, email us, or visit our website.
+
+1. Who we are
+
+The controller is Jeonghoon Lee, operating as Usul, leejeonghoon.official@gmail.com.
+
+2. What we collect, why, and for how long
+When	What	Why	Legal basis	Kept for
+You buy Dropfit Pro	Email address, order number, country, amount and currency, time of purchase (from Paddle; we never receive card details), the link tag you arrived with (for example a friend referral link starting with p-), and any messages you send us about your order or a refund	Issuing your license key and sending the key email in your language, re-sending the key, answering order and refund messages, the friend referral offer (checking three purchases and sending one refund email)	Performance of a contract	5 years from purchase, so we can re-send your key and answer order and refund messages. If you ask us to delete it, we delete it right away, and we can then no longer re-send your key
+You email us, including via Send Feedback in the app	Email address, message, Dropfit and macOS version in the message	Replying, improving the app	Legitimate interest	1 year from receipt
+Dropfit checks for updates, if Share usage statistics is on in Settings (on by default)	Dropfit version (including build number) and macOS version, chip type, Free, Trial or Pro status, feature usage counts, conversion and update failure counts, crash and hang counts, and whether it is the first check of the day or the first check ever. No file names or contents, no email address, no device identifier	Delivering updates, learning which features are used and where errors happen to improve Dropfit	Legitimate interest	Raw records are deleted within 2 days after being added up by day. The daily totals cannot identify anyone and are kept without a time limit
+You sign up for release news (Korean site)	Email address, sign-up time, version and referral source, emails we sent and when they were opened or clicked, your replies	Sending release news and checking delivery	Consent	Deleted right after the release email, or 1 year after sign-up
+You ask for the Mac link by email on your phone (“Email me the link”)	Email address, time of the request, how you arrived, device type	Sending one email with the Dropfit download link	Your request	Your email address is discarded right after sending and is not stored. To avoid resending to the same address within a few hours, we keep only a one-way code made from it for up to 6 hours. Time, arrival path and device type are kept with visit counts
+
+Your license key contains a partly hidden version of your purchase email (for example, le***@gmail.com), a one-way code made from your email, and your order number, so you can see whose key it is. The full address is not in the key.
+
+3. Paddle, our reseller
+
+Dropfit Pro is sold by Paddle.com Market Limited (United Kingdom, privacy@paddle.com) as Merchant of Record. Paddle contracts with you directly for the purchase and handles your payment details under its own privacy notice. Only Paddle sees your card details. From Paddle, we receive only the purchase data listed in section 2.
+
+4. Service providers and international transfers
+Recipient (contact)	Country	Data	Purpose
+Google LLC (googlekrsupport@google.com)	United States	Data in section 2, IP address when you sign up or email	Storage in Google Sheets, sending and receiving email via Gmail
+Paddle.com Market Limited (privacy@paddle.com)	United Kingdom	IP address and browser information when you view the pricing section or open checkout	Showing prices for your country, opening checkout
+GitHub, Inc. (privacy@github.com)	United States	IP address, browser and app information	Hosting the website and update files
+Cloudflare, Inc. (privacyquestions@cloudflare.com)	United States	IP address, Dropfit version and the anonymous counts sent with update checks	Relaying update checks (update.dropfit.kr). Dropfit does not store IP addresses; raw records are deleted within 2 days
+
+These transfers are needed to answer your email, issue license keys, and deliver the website and updates. If you do not want your data transferred, do not buy or email us; the app itself still works. You can turn off Share usage statistics in Dropfit Settings to stop sending usage counts; updates are then checked directly with GitHub. You can also turn off Automatic Updates so that updates are checked only when you click Check Now.
+
+5. Cookies and similar technologies
+
+Our own website code sets no cookies. To count visits, it keeps a note of how you arrived in your browser tab storage, which is cleared when you close the tab, and it remembers in your browser whether you already signed up so we do not ask again. If you arrive with a friend referral link (starting with p-), it keeps only that tag in your browser storage for 7 days and passes it to the Dropfit Pro checkout. None of these identifies you. When counting visits and taps on ‘Send to Mac’, it sends only the time, how you arrived, the device type (one of Mac, phone, tablet, or other), the language of the page you opened (Korean, English, or Japanese), a country-level region worked out from your browser time zone (for example Korea, Japan, or the Americas), whether the link was shared or copied, and whether you opened a link sent that way. We do not store the time zone itself or your IP address. The pricing section and checkout are provided by Paddle, which may use cookies for payment and fraud prevention. You can clear or block site data in your browser settings, and downloading Dropfit still works.
+
+The emails we send contain a tiny image and tracked links that record when an email is opened and when a link is followed. To avoid this, turn off automatic image loading in your email app.
+
+6. Deletion
+
+When the retention period ends, we permanently delete the record from Google Sheets and the email from Gmail.
+
+7. Your rights
+
+You can ask to access, correct, delete, or restrict the use of your data, object to its use, or receive a copy. Email leejeonghoon.official@gmail.com and we will respond within 10 days. Where processing is based on consent, you can withdraw it at any time. You also have the right to complain to the data protection authority where you live.
+
+8. Security
+
+Only Paddle receives card and other payment details; Dropfit does not. The Google, GitHub and Cloudflare accounts that handle personal data use two-step verification, and only one person has access. The website, sign-up and update checks are all encrypted (HTTPS), and your license key is stored only in your Mac's keychain.
+
+9. Contact
+
+Jeonghoon Lee · leejeonghoon.official@gmail.com
+
+10. Changes
+
+November 19, 2026: English version published, including Dropfit Pro purchases and Paddle. Later the same day, update failure and hang counts and first-check flags were added to usage statistics, the setting was renamed Share usage statistics, and the Cloudflare entry now states that IP addresses are not stored.
+November 21, 2026: usage statistics now state that the Dropfit version includes the build number (from Dropfit 1.0 build 47).
+November 22, 2026: added “Email me the link”, which emails a Mac download link from your phone.
+November 25, 2026: visit and ‘Copy link’ counts now also send the page language and a country-level region.
+November 30, 2026: ‘Copy link’ became ‘Send to Mac’; counts now note whether the link was shared or copied and whether a visit came from such a link.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Privacy Policy · Dropfit
+description: What personal data Dropfit handles, why, for how long, and your rights.

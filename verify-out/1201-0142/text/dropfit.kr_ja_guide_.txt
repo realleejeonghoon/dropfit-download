@@ -1,0 +1,41 @@
+URL https://dropfit.kr/ja/guide/
+FINAL https://dropfit.kr/ja/guide/
+STATUS 200
+
+Dropfit
+Dropfit ガイド
+
+2026年11月 · macOS 14以降
+
+Macで画像やPDFを扱うときによくある困りごとを、標準機能とアプリで比べてまとめました。どれもファイルをアップロードしない方法です。
+
+MacでHEICをJPGに変換する方法（iPhoneの写真）
+MacでPDFを結合する方法
+Macで写真の容量を小さくする方法（まとめて・指定サイズ以下に）
+PDF結合：サイトにアップロードせず、自分のパソコンでまとめる方法
+MacでWebPをJPGに変換する方法（フォルダごと）
+Macで画像のサイズを一括変更する方法（幅1080pxなど）
+MacでPDFを圧縮する方法（10MB・5MB以下に）
+
+Dropfit for Mac · 形式の変換とPDFの結合は無料
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: Dropfit ガイド：Macで画像・PDFを扱う方法
+description: Macで画像やPDFを変換・結合・圧縮する方法を、標準機能とアプリで比べて解説します。どれもファイルをアップロードしない方法です。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/
+og:title: Dropfit ガイド：Macで画像・PDFを扱う方法
+og:description: Macで画像・PDFを変換・結合・圧縮する方法。アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
