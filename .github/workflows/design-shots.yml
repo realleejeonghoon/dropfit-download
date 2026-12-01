@@ -5,6 +5,9 @@ name: 디자인 검증 화면 (원본 크기)
 # ① 장면이 모두 그려지는지 ② 같은 장면의 창 크기가 세 언어에서 같은지(글자가 길어져 창이 늘거나 잘리지 않는지) ③ 화면 문구가 언어표에 모두 있는지 본다.
 # GitHub의 공개 저장소 Mac에서 돌아 무료다. 정훈 님 Mac·Claude 토큰을 쓰지 않는다. 소스는 올리지 않고 화면 사진만 남긴다.
 on:
+  push:
+    branches: [claude/project-thread-scorbq]
+    paths: ['.github/workflows/design-shots.yml']
   workflow_dispatch:
     inputs:
       src:
@@ -24,7 +27,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     env:
-      SRC_BRANCH: ${{ inputs.src || 'main' }}   # 부를 때 고른 가지, 기본 main
+      SRC_BRANCH: ${{ inputs.src || 'claude/project-thread-scorbq' }}   # 부를 때 고른 가지, 기본 main
     steps:
       - name: 비공개 소스 받기 (읽기 전용 열쇠)
         env:
