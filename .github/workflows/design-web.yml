@@ -1,0 +1,24 @@
+name: 디자인 검증 웹 (사이트·결제창)
+
+# 2026-12-01 정훈 님 요청 '2.0 디자인·사용감 검증'. 공개 사이트를 한·영·일 × 4폭으로 찍고 결제창을 띄우기만 한다.
+# 입력·결제·로그인 없음, 방문 집계 막음. 그림은 기록에만 남긴다.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-scorbq]
+    paths: ['tools/design/**', '.github/workflows/design-web.yml']
+permissions:
+  contents: read
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: 찍기
+        run: |
+          cd "$RUNNER_TEMP" && npm init -y >/dev/null && npm i --no-audit --no-fund playwright-core@1.49.1 >/dev/null
+          cp "$GITHUB_WORKSPACE"/tools/design/web_shots.mjs . && OUT="$RUNNER_TEMP/web" node web_shots.mjs
