@@ -1,0 +1,205 @@
+URL https://dropfit.kr/guide/mac-image-compress-apps/
+FINAL https://dropfit.kr/guide/mac-image-compress-apps/
+STATUS 200
+
+Dropfit
+
+드롭핏 가이드
+
+맥 이미지 압축 앱 비교: 상황별로 고르기
+
+2026년 11월 · macOS 14 이상 기준 · 드롭핏을 만든 사람이 쓴 글입니다
+
+사진 한두 장이면 맥 기본 앱 미리보기로 충분합니다. 웹 이미지를 화질 손실 없이 줄이려면 ImageOptim, 한 장을 화질을 보며 세밀하게 맞추려면 브라우저의 Squoosh가 맞습니다. 여러 장이나 폴더째를 "1MB 이하"처럼 정한 용량 아래로 매번 맞춰야 한다면 용량을 정해 두는 앱(Clop, Tangerine, 드롭핏)이 빠릅니다.
+
+상황별로 고르기
+이런 상황이면	맞는 도구	이유
+사진 한두 장	미리보기	설치 없이 내보내기 창에서 예상 용량을 보며 줄입니다.
+여러 장 크기만 줄이기	Finder 이미지 변환	여러 장을 선택해 한 번에 가로 크기를 줄입니다. 용량은 정하지 못합니다.
+웹 이미지 무손실 압축	ImageOptim	무료 오픈 소스. 화질을 그대로 두고 불필요한 데이터를 덜어냅니다.
+한 장을 세밀하게	Squoosh	브라우저에서 전후를 나란히 보며 포맷·품질을 고릅니다.
+영상·음성까지 줄이기	Tangerine	이미지 말고 영상·음성·문서도 다룹니다.
+여러 장·폴더째를 정한 용량 아래로	드롭핏	프리셋에 용량을 한 번 정해 두고 끌어다 놓으면 끝납니다. 아이폰 사진(HEIC)도 JPG로 함께 바뀝니다.
+도구별 비교
+도구	가격	쓰는 곳	여러 장 한 번에	정한 용량에 맞추기
+미리보기	무료(기본 앱)	맥 안	한 장씩	품질 막대로 직접 조절
+Finder 이미지 변환	무료(기본 기능)	맥 안	됨	크기만 고름
+ImageOptim	무료(오픈 소스)	맥 안	됨	무손실 압축 위주
+Squoosh	무료(오픈 소스)	브라우저, 기기 밖으로 안 보낸다고 안내	한 장씩	품질 직접 조절
+TinyPNG	웹 무료 · 유료 Web Pro	웹 서비스	무료 화면 기준 20장, 장당 5MB까지	자동 압축
+Clop	무료판 · Pro €15 한 번	맥 안	무료판은 한 번에 5개	정한 크기 아래로(Fit under size)
+Tangerine	처음 20개 무료 · 25,000원 한 번	맥 안(M1 이상, macOS 13 이상)	됨	목표 용량
+드롭핏	변환 무료 · Pro 14,900원 한 번	맥 안(Apple Silicon·Intel, macOS 14 이상)	됨(폴더째)	Pro 프리셋에 정한 용량 아래로
+
+가격·제한은 각 공식 페이지 기준입니다(Clop 11월 17일, Tangerine 11월 20일 App Store, TinyPNG·Squoosh 11월 23일). 드롭핏 Pro는 2026년 12월 31일까지 기념가 9,900원입니다.
+
+드롭핏(Dropfit)이 다른 점
+
+드롭핏은 맥 화면에 떠 있는 동그라미에 파일을 끌어다 놓으면 원하는 포맷과 용량으로 바꿔 주는 앱입니다. 바뀐 파일은 원본 옆에 저장되고, 파일은 맥 밖으로 나가지 않습니다.
+
+무료 기능(포맷 변환, 폴더째 변환, PDF 합치기·나누기)은 개수 제한이 없습니다.
+폴더를 끌어다 놓으면 결과가 '폴더 이름 (포맷)' 새 폴더에 모입니다.
+Pro 프리셋에 "JPG, 1MB 이하"처럼 정해 두면, 다음부터는 끌어다 놓기 한 번이면 됩니다.
+
+처음 7일 동안은 Pro 기능까지 무료로 사용해 보실 수 있고, 체험이 끝나도 무료 기능은 그대로 씁니다.
+
+드롭핏이 맞지 않는 경우
+사진을 가끔 한두 장만 줄인다면 미리보기로 충분합니다.
+웹사이트 이미지를 화질 그대로 가볍게만 하려면 ImageOptim이 맞습니다.
+영상·음성 파일까지 줄여야 한다면 Tangerine이나 영상 전용 앱을 쓰십시오. 드롭핏은 이미지와 PDF만 다룹니다.
+자주 묻는 질문
+맥에서 사진 용량을 줄이는 무료 방법은 무엇인가요?
+
+한두 장은 기본 앱 미리보기에서 파일 → 내보내기를 누르고 JPEG 품질 막대를 낮춰 저장합니다. 여러 장은 Finder의 빠른 동작 → 이미지 변환으로 한 번에 크기를 줄일 수 있습니다. 웹 이미지를 화질 손실 없이 줄이려면 무료 오픈 소스 앱 ImageOptim이 맞습니다.
+
+여러 장을 모두 1MB 이하처럼 정한 용량 아래로 맞추려면 어떤 앱이 맞나요?
+
+미리보기·Finder·ImageOptim은 용량을 정해서 맞추지 않습니다. 정한 크기 아래로 맞추는 기능은 Clop(Fit under size), Tangerine, 드롭핏(Dropfit) Pro 프리셋에 있습니다. 드롭핏은 프리셋에 JPG 최대 용량을 한 번 정해 두고, 사진이나 폴더를 끌어다 놓으면 원본 옆에 그 크기 아래로 저장합니다.
+
+신분증·서류 사진을 온라인 압축 사이트에 올려도 되나요?
+
+처리 방식은 사이트마다 다릅니다. Squoosh는 사진을 기기 밖으로 보내지 않는다고 안내합니다. 확인이 어렵다면 미리보기, ImageOptim, 드롭핏처럼 맥 안에서 처리하는 앱을 쓰는 쪽이 마음이 편합니다.
+
+Intel 맥에서도 쓸 수 있나요?
+
+미리보기·Finder·ImageOptim과 드롭핏은 Intel 맥에서도 씁니다. 드롭핏은 macOS 14 이상이면 Apple Silicon과 Intel 모두 지원합니다. Tangerine은 Apple Silicon(M1 이상)만 지원합니다.
+
+함께 보면 좋은 글
+맥 사진 용량 줄이기
+용량 초과로 업로드가 안 될 때: 사진을 1MB·2MB 이하로 줄이는 법
+증명사진 용량 줄이기: 맥에서 500KB·1MB 제출 기준에 맞추는 법
+아이폰 사진 JPG 변환: 맥에서 HEIC를 JPG로 바꾸기
+
+드롭핏(Dropfit) 맥 앱 · 변환 무료 · 처음 7일 Pro 포함
+
+macOS 14 이상 · Apple Silicon과 Intel 모두 지원
+
+dropfit.kr에서 보기
+
+출처: Apple 미리보기 사용 설명서, Apple Mac 사용 설명서(Finder 빠른 동작), imageoptim.com, squoosh.app·GoogleChromeLabs/squoosh, tinypng.com, lowtechguys.com/clop, App Store Tangerine. 2026-11-23 확인.
+
+Dropfit
+이용 약관
+환불 규정
+개인정보 처리방침
+English
+日本語
+
+=== 메타 ===
+TITLE: 맥 이미지 압축 앱 비교: 미리보기·ImageOptim·Squoosh·TinyPNG·드롭핏
+description: 맥에서 사진 용량을 줄이는 앱을 상황별로 비교했습니다. 한두 장은 미리보기, 웹 이미지 무손실은 ImageOptim, 한 장 세밀 조절은 Squoosh, 여러 장을 정한 용량 아래로는 드롭핏. 가격·여러 장·용량 맞추기·처리 위치 비교.
+og:type: article
+og:site_name: Dropfit
+og:locale: ko_KR
+og:url: https://dropfit.kr/guide/mac-image-compress-apps/
+og:title: 맥 이미지 압축 앱 비교: 미리보기·ImageOptim·Squoosh·TinyPNG·드롭핏
+og:description: 한두 장은 미리보기, 무손실은 ImageOptim, 여러 장을 정한 용량 아래로는 드롭핏. 상황별 비교.
+og:image: https://dropfit.kr/assets/og.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/guide/mac-image-compress-apps/#article",
+      "headline": "맥 이미지 압축 앱 비교: 미리보기·ImageOptim·Squoosh·TinyPNG·드롭핏",
+      "description": "맥에서 사진 용량을 줄이는 앱을 상황별로 비교했습니다. 한두 장은 미리보기, 웹 이미지 무손실은 ImageOptim, 한 장 세밀 조절은 Squoosh, 여러 장을 정한 용량 아래로는 드롭핏. 가격·여러 장·용량 맞추기·처리 위치 비교.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "mainEntityOfPage": "https://dropfit.kr/guide/mac-image-compress-apps/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dropfit.kr/#founder",
+      "name": "이정훈",
+      "jobTitle": "대표",
+      "worksFor": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "sameAs": [
+        "https://blog.naver.com/miles_cch",
+        "https://www.instagram.com/leejeonghoon.gut/",
+        "https://www.threads.net/@leejeonghoon.gut"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dropfit.kr/#org",
+      "name": "Dropfit",
+      "alternateName": "드롭핏",
+      "url": "https://dropfit.kr/",
+      "logo": "https://dropfit.kr/assets/icon-256.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/guide/mac-image-compress-apps/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥에서 사진 용량을 줄이는 무료 방법은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "한두 장은 기본 앱 미리보기에서 파일 → 내보내기를 누르고 JPEG 품질 막대를 낮춰 저장합니다. 여러 장은 Finder의 빠른 동작 → 이미지 변환으로 한 번에 크기를 줄일 수 있습니다. 웹 이미지를 화질 손실 없이 줄이려면 무료 오픈 소스 앱 ImageOptim이 맞습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "여러 장을 모두 1MB 이하처럼 정한 용량 아래로 맞추려면 어떤 앱이 맞나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미리보기·Finder·ImageOptim은 용량을 정해서 맞추지 않습니다. 정한 크기 아래로 맞추는 기능은 Clop(Fit under size), Tangerine, 드롭핏(Dropfit) Pro 프리셋에 있습니다. 드롭핏은 프리셋에 JPG 최대 용량을 한 번 정해 두고, 사진이나 폴더를 끌어다 놓으면 원본 옆에 그 크기 아래로 저장합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "신분증·서류 사진을 온라인 압축 사이트에 올려도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "처리 방식은 사이트마다 다릅니다. Squoosh는 사진을 기기 밖으로 보내지 않는다고 안내합니다. 확인이 어렵다면 미리보기, ImageOptim, 드롭핏처럼 맥 안에서 처리하는 앱을 쓰는 쪽이 마음이 편합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Intel 맥에서도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미리보기·Finder·ImageOptim과 드롭핏은 Intel 맥에서도 씁니다. 드롭핏은 macOS 14 이상이면 Apple Silicon과 Intel 모두 지원합니다. Tangerine은 Apple Silicon(M1 이상)만 지원합니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "드롭핏 가이드",
+          "item": "https://dropfit.kr/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "맥 이미지 압축 앱 비교: 미리보기·ImageOptim·Squoosh·TinyPNG·드롭핏",
+          "item": "https://dropfit.kr/guide/mac-image-compress-apps/"
+        }
+      ]
+    }
+  ]
+}

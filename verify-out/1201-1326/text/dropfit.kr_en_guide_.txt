@@ -1,0 +1,97 @@
+URL https://dropfit.kr/en/guide/
+FINAL https://dropfit.kr/en/guide/
+STATUS 200
+
+Dropfit
+Dropfit Guides
+
+How to work with images and PDFs on a Mac.
+
+How to compress photos on Mac (many at once, to a size you set)
+
+Preview, Finder’s Convert Image, or an app that keeps every photo under a size like 1 MB.
+
+Best image compression apps for Mac
+
+Preview, ImageOptim, Squoosh, TinyPNG, Clop, Tangerine and Dropfit compared by situation.
+
+Photo too large to upload? How to get it under 1 MB on a Mac
+
+Three checks when a site says “file too large,” and how to shrink photos under the limit.
+
+Portfolio and application PDFs with a size limit: merge into one file under 50 MB
+
+Merge scanned documents in order and fit them under limits like “one PDF, 50 MB or less.”
+
+How to merge PDFs without uploading them
+
+Before you upload ID scans or tax forms to a merge site: combine PDFs offline on Mac and Windows.
+
+Uploading client files to an online converter?
+
+When you’d rather not upload unreleased mockups or client shoots: convert and resize on your Mac without uploading.
+
+Email attachment over 25 MB?
+
+When Gmail swaps your files for a Drive link: shrink design PDFs and mockups on your Mac to send them as attachments.
+
+How to combine PDFs on Mac
+
+Three ways to combine PDFs and photos into one PDF without uploading, compared.
+
+They can’t open your Pages or Keynote file?
+
+When someone on Windows can’t open .pages or .key files: export to PDF and send one combined file.
+
+How to reduce PDF file size on Mac (to 10 MB or 5 MB)
+
+Preview’s Quartz filter vs. an app with a target size, with real results for text PDFs and scans.
+
+How to convert images on Mac: HEIC and PNG to JPG in bulk
+
+What Finder Quick Actions, Preview and an app can and can’t do.
+
+How to convert photos to PDF on Mac
+
+Turn photos of documents into one PDF, with the order and name you choose.
+
+How to convert PDF to JPG on Mac
+
+A page or two in Preview, or every page at once.
+
+How to convert HEIC to JPG on Mac (iPhone photos)
+
+When iPhone photos won’t upload. Many at once, or a whole folder.
+
+How to convert PNG to JPG on Mac
+
+Many at once, and what happens to transparency.
+
+How to resize an ID photo to under 500 KB or 1 MB on Mac
+
+By hand in Preview, or set the limit once.
+
+How to crop many photos to the same ratio on Mac (1:1, 4:5)
+
+Pick the ratio once and frame every photo.
+
+How to resize many photos at once on Mac
+
+Finder, Preview, or an exact width in an app.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Dropfit Guides
+description: How to compress photos, combine PDFs and convert images on a Mac.
+og:type: website
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/
+og:title: Dropfit Guides
+og:description: How to compress photos, combine PDFs and convert images on a Mac.

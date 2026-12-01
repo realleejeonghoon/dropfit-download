@@ -1,0 +1,445 @@
+URL https://dropfit.kr/ja/pro/
+FINAL https://dropfit.kr/ja/?from=app#pricing
+STATUS 200
+
+Dropfit
+使い方
+価格
+よくある質問
+Macに送る
+
+Mac用 画像・PDF変換アプリ Dropfit
+
+DropfitはMac用アプリです。
+リンクをMacに送れば、すぐにダウンロードできます。
+
+Macに送る
+
+またはメールで受け取る
+
+メールアドレス
+リンクをメールで受け取る
+
+リンクを1通だけお送りします。アドレスは保存しません。
+
+旅行.heic
+旅行.heic
+旅行.png
+PNG
+PNG
+切り抜き
+写真を真ん中のDropfitにドラッグしてみてください
+Dropfitに、ファイルをドラッグ。
+
+こんな場面で使われています
+
+ネットショップ運営者
+
+モールごとに容量の上限が違う。そのたびに写真を縮め直す。
+
+上限をDropfitのプリセットに保存。写真をドラッグすれば、収まります。
+
+コンテンツクリエイター
+
+サムネイルは16:9、フィードは4:5。1枚ずつ切り抜く。
+
+まとめてドラッグして比率を選べば、一度に切り抜きできます。
+
+就職・転職活動中の方
+
+写真は「容量オーバー」。書類はバラバラのファイル。
+
+写真は上限に合わせて縮小、書類は1つのPDFに結合。
+
+大学生・大学院生
+
+課題の提出はPDF1つ。でも手元の資料は写真とバラバラのファイル。
+
+まとめてDropfitにドラッグすれば、写真もPDFも1つのPDFに。
+
+フリーランスデザイナー
+
+クライアントのPDFを結合するのに、Webサイトへアップロード。
+
+DropfitならMacの中で結合。どこにもアップロードしません。
+
+写真の仕事をする方
+
+iPhoneの写真(HEIC)を受け付けないサイトがある。
+
+フォルダごとドラッグしてJPGを選べば、すべて変換されます。
+
+D
+r
+o
+p
+f
+i
+t
+
+Mac用 画像・PDF変換アプリ Dropfit
+
+ドラッグして、おわり。
+
+画像もPDFも、必要な形式とサイズに。
+1ファイルでも、フォルダごとでも。
+
+無料で使える · Dropfit Pro 7日間お試し · macOS 14以降
+
+Finder
+ファイル
+編集
+表示
+移動
+ウインドウ
+ヘルプ
+12月1日(火) 4:22
+旅行.heic
+旅行.png
+海.heic
+海.png
+砂漠.heic
+砂漠.png
+森.heic
+森.png
+夕焼け.heic
+夕焼け.png
+路地.heic
+路地.png
+カフェ.heic
+カフェ.png
+旅行の写真
+旅行の写真 (JPG)
+1日目.heic
+2日目.heic
+3日目.heic
+4日目.heic
+5日目.heic
+6日目.heic
+PDF
+1日目ほか5枚.pdf
+海.heic
+海 (切り抜き).heic
+PNG
+PNG
+切り抜き
+旅行.heic
+海.heic
+砂漠.heic
+森.heic
+夕焼け.heic
+路地.heic
+カフェ.heic
+旅行の写真
+1日目.heic
+2日目.heic
+3日目.heic
+4日目.heic
+5日目.heic
+6日目.heic
+海.heic
+ドラッグして、選んで、おわり。
+JPG
+PNG
+HEIC
+WebP
+TIFF
+GIF
+BMP
+PDF
+01
+Dropfitにドラッグ
+
+画像・PDF・フォルダを、画面のDropfitの円へ。円はいつも画面にあります。
+
+02
+形式を選ぶ
+
+形式が広がります。使いたい形式の上へ。
+
+03
+指を離せば、おわり。
+
+新しいファイルは同じフォルダに保存。元のファイルはそのままです。
+
+変換サイトは、もういらない。 画面にDropfitを置いておくだけ。
+
+「ファイルサイズが大きすぎます」 このメッセージのせいで、いくつ変換サイトを回りましたか?
+
+変換サイト
+
+画像変換 無料
+写真 圧縮
+PDF 結合
++
+アップロード、待つ、ダウンロード。サイトを渡り歩く
+無料は回数制限つき。その先は登録か支払い
+写真も契約書も、他人のサーバーへ
+
+次のファイルで、また最初から。
+
+Dropfit
+
+旅行.heic
+旅行.heic
+旅行.png
+海.heic
+砂漠.heic
+森.heic
+海.heic
+砂漠.heic
+森.heic
+海.png
+砂漠.png
+森.png
+旅行
+旅行
+旅行 (PNG)
+海.heic
+砂漠.heic
+森.heic
+海.heic
+砂漠.heic
+森.heic
+PDF
+海ほか2枚.pdf
+海.heic
+海.heic
+海 (切り抜き).heic
+商品.heic
+4.2MB
+商品.heic
+4.2MB
+商品.jpg
+2MB以下 · アップロード用フォルダ
+PNG
+PNG
+切り抜き
+1枚
+PNG
+PNG
+切り抜き
+まとめて
+PNG
+PNG
+切り抜き
+フォルダごと
+PNG
+PNG
+切り抜き
+1つのPDFに
+PNG
+PNG
+切り抜き
+切り抜き
+PNG
+PNG
+切り抜き
+プリセットにドラッグ
+PNG
+PNG
+切り抜き
+1枚
+
+ドラッグして、おわり。元のファイルはそのまま。
+
+無料
+
+¥0
+
+アカウント不要 · 変換回数の制限なし · お試し期間後も無料
+
+画像とPDFを変換 JPG·PNG·HEIC·WebP·TIFF·GIF·BMP·PDF
+複数ファイルもフォルダごとも一度に
+PDFの結合・分割
+自動アップデート
+
+このバージョンをご利用中です
+
+Dropfit Pro
+
+$6.99 $9.99
+
+発売記念価格 · 2026年12月31日まで(韓国時間) · 買い切り · サブスクなし
+終了まで 30日 10:36:57
+
+形式と容量をプリセットに保存
+仕事に合わせて最大6つ
+複数の画像を同じ比率で切り抜き
+1:1 · 4:5 · 16:9 など
+複数の画像にまとめて透かし
+文字・画像 · プリセットに保存
+決めた容量以下に圧縮
+写真もPDFも
+サブフォルダまでまとめて変換
+フォルダ構成も名前もそのまま
+プリセットごとに保存先を指定
+無料版の機能すべて
+Dropfit Proを購入
+ · $6.99
+
+Dropfit Proを7日間無料で、カード登録なし · 14日間返金保証
+
+チームで購入
+
+ライセンスは1人1つ。同じDropfit Proを、買い切りで、サブスクなし。
+
+5人以上
+お問い合わせ
+円建てでお見積もりします
+メールで問い合わせ
+
+会社名と人数をメールでお送りください。見積もりと購入方法をお送りします。
+
+Apple公証済み
+ファイルはMacの中で処理
+決済と領収書は販売代理店Paddleが担当
+返金ポリシー
+よくある質問
+Dropfitとは?
+
+Usulが作ったMac用の画像・PDF変換アプリです。サイトで「ファイルサイズが大きすぎます」と出ても、変換サイトを探す必要はありません。画面の円に写真やPDFをドラッグして、必要な形式とサイズを選ぶだけ。アカウントもアップロードも不要で、ファイルはMacから出ません。2026年11月19日リリース。同名のフィットネスアプリや衣料ブランドとは関係ありません。
+
+インストール方法は?
+7日後はどうなりますか?
+支払い方法は?
+Dropfit Proの有効化は?
+複数のMacで使えますか?
+ライセンスキーをなくしたら?
+
+こんなお悩みで来られた方へ
+iPhone写真（HEIC）が開けない · PDFを1つにまとめる · 写真の容量を小さく · WebPをJPGに · ガイド一覧
+
+Dropfit
+ドラッグして、おわり。
+
+最初の7日間はDropfit Proも無料 · 14日間返金保証
+
+Macに送る
+Dropfit · Usul · Jeonghoon Lee · 事業者登録番号 372-57-00909（大韓民国） · ホスティング：GitHub, Inc.
+Unit 1509, Building 103, 8 Hangang-daero 43-gil, Yongsan-gu, Seoul, Republic of Korea · +82 10-9617-9325 · leejeonghoon.official@gmail.com
+ガイド
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: Dropfit for Mac · 画像・PDF変換アプリ
+description: Dropfit（ドロップフィット）は、Macを使うクリエイターのためのツールです。Mac用の画像・PDF変換アプリで、ファイルをドラッグすれば、JPG・PNG・HEIC・WebP・TIFF・GIF・BMP・PDFに、必要なサイズで変換。元のファイルの隣に保存されます。
+og:type: website
+og:site_name: Dropfit
+og:title: Dropfit for Mac · 画像・PDF変換アプリ
+og:description: ドラッグして、おわり。画像とPDFを、必要な形式とサイズに。Macの中で。
+og:url: https://dropfit.kr/ja/
+og:image: https://dropfit.kr/assets/og-ja.png?v=1
+og:image:width: 1200
+og:image:height: 630
+og:image:alt: Dropfitのアプリアイコンと「ドラッグして、おわり。Mac用 画像・PDF変換アプリ Dropfit」の文字
+og:locale: ja_JP
+twitter:card: summary_large_image
+twitter:image: https://dropfit.kr/assets/og-ja.png?v=1
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://dropfit.kr/ja/#webpage",
+  "url": "https://dropfit.kr/ja/",
+  "name": "Dropfit for Mac",
+  "description": "Mac用の画像・PDF変換アプリ Dropfit。",
+  "inLanguage": "ja",
+  "isPartOf": { "@id": "https://dropfit.kr/#website" },
+  "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://dropfit.kr/#app",
+    "name": "Dropfit for Mac",
+    "description": "Dropfit（ドロップフィット）は、Macを使うクリエイターのためのツールです。Mac用の画像・PDF変換アプリで、画面に浮かぶ丸に画像やPDFをドラッグすると、JPG・PNG・HEIC・WebP・TIFF・GIF・BMP・PDFに必要なサイズで変換します。ファイルはMacの外に出ません。",
+    "alternateName": ["Dropfit", "ドロップフィット", "드롭핏", "드롭핏 맥 앱"],
+    "disambiguatingDescription": "A Mac app that converts and merges images and PDFs. Not the DRAW FIT clothing brand or the dropfit.app fitness app. Version 1.0 released on November 19, 2026; downloaded directly from dropfit.kr, not the Mac App Store.",
+    "applicationCategory": "MultimediaApplication",
+    "applicationSubCategory": "Image and PDF converter",
+    "operatingSystem": "macOS 14 or later",
+    "softwareVersion": "1.0",
+    "datePublished": "2026-11-19",
+    "downloadUrl": "https://dropfit.kr/ja/",
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "JPY" },
+      { "@type": "Offer", "name": "Dropfit Pro", "price": "1480", "priceCurrency": "JPY" }
+    ],
+    "author": {
+      "@type": "Person",
+      "@id": "https://dropfit.kr/#founder",
+      "name": "Jeonghoon Lee",
+      "jobTitle": "Founder",
+      "worksFor": { "@type": "Organization", "name": "Usul" },
+      "sameAs": [
+        "https://blog.naver.com/miles_cch",
+        "https://www.instagram.com/leejeonghoon.gut/",
+        "https://www.threads.net/@leejeonghoon.gut"
+      ]
+    }
+  }
+}
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dropfitとは?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usulが作ったMac用の画像・PDF変換アプリです。サイトで「ファイルサイズが大きすぎます」と出ても、変換サイトを探す必要はありません。画面の円に写真やPDFをドラッグして、必要な形式とサイズを選ぶだけ。アカウントもアップロードも不要で、ファイルはMacから出ません。2026年11月19日リリース。同名のフィットネスアプリや衣料ブランドとは関係ありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "インストール方法は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "zipを開いてDropfitをダブルクリック。確認が出たら「開く」、続けて「移動」を押すとアプリケーションフォルダに入ります。Apple公証済みなので、確認は最初の1回だけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7日後はどうなりますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ファイル・フォルダの変換とPDFの結合・分割は無料のまま。プリセット・切り抜き・透かし・圧縮・サブフォルダ変換・保存先はDropfit Proが必要です。作ったプリセットは残ります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支払い方法は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "カードなど、決済画面に表示される方法でお支払いください。どの国で発行されたカードでも使えます。決済・消費税・領収書は販売代理店のPaddleが担当します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dropfit Proの有効化は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "お支払い後、ライセンスキーをメールでお送りします。Macでメールを開き「Dropfitを開く」を押せば有効になります。支払いはスマホからでもできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "複数のMacで使えますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい、ご自身が使うMacならすべてで使えます。会社やチームでは1人1ライセンスが必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ライセンスキーをなくしたら?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "購入時のメールアドレスを入力すれば、もう一度お送りします。"
+      }
+    }
+  ]
+}

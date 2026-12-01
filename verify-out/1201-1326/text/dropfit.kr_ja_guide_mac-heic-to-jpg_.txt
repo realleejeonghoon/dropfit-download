@@ -1,0 +1,172 @@
+URL https://dropfit.kr/ja/guide/mac-heic-to-jpg/
+FINAL https://dropfit.kr/ja/guide/mac-heic-to-jpg/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+MacでHEICをJPGに変換する方法（iPhoneの写真）
+
+2026年11月 · macOS 14以降
+
+iPhoneのカメラのフォーマットが「高効率」のとき、写真はHEICで保存されるため、JPGしか受け付けないアップロード先では弾かれます。Macでは、Finderで写真を選んでControlキーを押しながらクリックし、クイックアクション → イメージを変換でフォーマットをJPEGにすると、まとめて変換できます。これから撮る写真をJPGにしたいときは、iPhoneの設定 → カメラ → フォーマット → 「互換性優先」を選びます。
+
+iPhoneの写真をAirDropでMacに送ったら、アップロード画面に「JPGまたはPNGのみ」と出る。送った相手が開けないと言う。ファイル名が.heicで終わっていたら、変換が必要です。
+
+まず：これから撮る写真をJPGにする
+
+iPhoneの設定 → カメラ → フォーマットで「互換性優先」を選ぶと、その後に撮る写真はJPGで保存されます。すでにあるHEICの写真は、下の方法で変換します。
+
+1. Finderのクイックアクション「イメージを変換」（まとめて）
+FinderでHEICファイルを選びます。
+Controlキーを押しながらクリックし、クイックアクション → イメージを変換を選びます。
+フォーマットをJPEGにして変換をクリックします。新しいファイルが同じフォルダにできます。
+
+フォルダを選んでも中のファイルは変換されません。フォルダを開いて、ファイルそのものを選んでください。
+
+2. プレビューで書き出す（1枚ずつ）
+HEICファイルをプレビューで開き、ファイル → 書き出すを選びます。
+フォーマットをJPEGにして、品質を選びます。
+新しい名前で保存します。
+
+写真ごとに画質を確かめられますが、枚数が多いと同じ手順を繰り返すことになります。
+
+3. ドラッグ1回で：Dropfit for Mac
+
+締め切りまであと少しのとき、iPhoneで撮った画像をMacに移してアップロードしようとしたら、HEIC形式だからと受け付けられませんでした。変換サイトに1つずつアップロードして、変換して、またダウンロード。「一度で済ませてくれるツールはないのか？」と思い、自分で作ったのがDropfit for Macです。デスクトップに小さな円が置かれ、ファイルをドラッグすると形式が広がります。
+
+HEICファイル、またはHEICが入ったフォルダを円にドラッグします。
+JPGの上で離します。
+新しいファイルが元のファイルの隣に保存されます。元のファイルはそのままです。
+
+フォルダごとドラッグすると、中のファイルをすべて変換します。形式の変換は無料で、アカウント登録も枚数制限もありません。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+比較
+方法	料金	複数枚	フォルダごと	アップロード
+Finder イメージを変換	無料（標準機能）	できる	できない	なし
+プレビュー	無料（標準機能）	1枚ずつ	できない	なし
+Dropfit	無料	できる	できる	なし
+変換サイト	多くは無料（制限あり）	サイトによる	多くはできない	サーバーにアップロード
+よくある質問
+iPhoneの写真がアップロードできないのはなぜですか？
+
+カメラのフォーマットが「高効率」のとき、iPhoneは写真をHEICで保存します。JPGやPNGしか受け付けないアップロード先では弾かれるため、JPGに変換するとアップロードできます。
+
+MacでHEICを無料でJPGに変換できますか？
+
+できます。Finderのクイックアクション「イメージを変換」とプレビューの書き出しはmacOSの標準機能で無料です。Dropfit for Macの形式変換も無料です。
+
+iPhoneで最初からJPGで保存できますか？
+
+できます。設定 → カメラ → フォーマットで「互換性優先」を選ぶと、その後に撮る写真はJPGで保存されます。
+
+関連ガイド
+Macで写真の容量を小さくする方法
+MacでPDFを結合する方法
+
+Dropfit for Mac · 形式の変換は無料
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple Mac ユーザガイド（Finderのクイックアクション）、Apple プレビューユーザガイド（書き出し）。Dropfitの動作はバージョン1.0時点。2026年11月24日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: MacでHEICをJPGに変換する方法（iPhoneの写真・まとめて・フォルダごと）
+description: iPhoneの写真がアップロードできない・開けないときに。アップロード不要でMacだけでHEICをJPGに変換する3つの方法（Finderのクイックアクション、プレビュー、Dropfit for Mac）。複数枚・フォルダごとの一括変換にも対応。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-heic-to-jpg/
+og:title: MacでHEICをJPGに変換する方法（iPhoneの写真・まとめて・フォルダごと）
+og:description: iPhoneのHEIC写真をMacでJPGに。まとめて・フォルダごと、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-heic-to-jpg/#article",
+      "headline": "MacでHEICをJPGに変換する方法（iPhoneの写真・まとめて・フォルダごと）",
+      "description": "iPhoneの写真がアップロードできない・開けないときに。アップロード不要でMacだけでHEICをJPGに変換する3つの方法（Finderのクイックアクション、プレビュー、Dropfit for Mac）。複数枚・フォルダごとの一括変換にも対応。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-heic-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-heic-to-jpg/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "iPhoneの写真がアップロードできないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "カメラのフォーマットが「高効率」のとき、iPhoneは写真をHEICで保存します。JPGやPNGしか受け付けないアップロード先では弾かれるため、JPGに変換するとアップロードできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacでHEICを無料でJPGに変換できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Finderのクイックアクション「イメージを変換」とプレビューの書き出しはmacOSの標準機能で無料です。Dropfit for Macの形式変換も無料です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhoneで最初からJPGで保存できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。設定 → カメラ → フォーマットで「互換性優先」を選ぶと、その後に撮る写真はJPGで保存されます。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでHEICをJPGに変換する方法（iPhoneの写真・まとめて・フォルダごと）",
+          "item": "https://dropfit.kr/ja/guide/mac-heic-to-jpg/"
+        }
+      ]
+    }
+  ]
+}

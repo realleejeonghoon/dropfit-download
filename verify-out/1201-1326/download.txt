@@ -1,0 +1,24 @@
+■ 사이트 다운로드 버튼: https://realleejeonghoon.github.io/dropfit-download/Dropfit-macOS.zip
+  최종 주소 https://realleejeonghoon.github.io/dropfit-download/Dropfit-macOS.zip?v=verify
+  크기 4598485 bytes · sha256 앞 12자 8620d93aadb4 · 앱 2.0 (52) min macOS 14.0 · ['Dropfit/Dropfit.app/Contents/Info.plist']
+■ GitHub README 다운로드: https://github.com/realleejeonghoon/dropfit-download/raw/main/Dropfit-macOS.zip
+  최종 주소 https://raw.githubusercontent.com/realleejeonghoon/dropfit-download/main/Dropfit-macOS.zip
+  크기 4598485 bytes · sha256 앞 12자 8620d93aadb4 · 앱 2.0 (52) min macOS 14.0 · ['Dropfit/Dropfit.app/Contents/Info.plist']
+■ appcast.xml: item 2개
+  제목 'Dropfit 2.0' · 버전 2.0 · 빌드 52 · 최소 14.0 · 날짜 Mon, 30 Nov 2026 14:43:13 +0000
+  주소 https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-52.zip · 길이 4594218 · 서명 있음
+  설명:  새 Pro 기능: 폴더를 놓으면 하위 폴더 안의 이미지까지 같은 폴더 구조로 함께 바꿉니다. 새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다. 칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크. Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다. 체험이 하루 남으면 한 번 알려 드립니다. 
+  받은 파일: 앱 2.0 (52) min macOS 14.0 · 길이 일치
+  제목 'Dropfit 2.0' · 버전 2.0 · 빌드 51 · 최소 14.0 · 날짜 Mon, 30 Nov 2026 09:00:33 +0000
+  주소 https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-51.zip · 길이 4565602 · 서명 있음
+  설명:  새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다. 칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크. Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다. 체험이 하루 남으면 한 번 알려 드립니다. 
+  받은 파일: 앱 2.0 (51) min macOS 14.0 · 길이 일치
+■ appcast-now.xml: item 2개
+  제목 'Dropfit 2.0' · 버전 2.0 · 빌드 52 · 최소 14.0 · 날짜 Mon, 30 Nov 2026 14:43:13 +0000
+  주소 https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-52.zip · 길이 4594218 · 서명 있음
+  설명:  새 Pro 기능: 폴더를 놓으면 하위 폴더 안의 이미지까지 같은 폴더 구조로 함께 바꿉니다. 새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다. 칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크. Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다. 체험이 하루 남으면 한 번 알려 드립니다. 
+  받은 파일: 앱 2.0 (52) min macOS 14.0 · 길이 일치
+  제목 'Dropfit 2.0' · 버전 2.0 · 빌드 51 · 최소 14.0 · 날짜 Mon, 30 Nov 2026 09:00:33 +0000
+  주소 https://realleejeonghoon.github.io/dropfit-download/updates/Dropfit-2.0-51.zip · 길이 4565602 · 서명 있음
+  설명:  새 Pro 기능 워터마크: 글자와 이미지를 한 번에 넣고 프리셋으로 저장할 수 있습니다. 칸이 새로 바뀌었습니다: 용량 줄이기 · 자르기 · PDF · 워터마크. Pro 체험 기간이 처음 연 날부터 7일로 바뀌었습니다. 체험이 하루 남으면 한 번 알려 드립니다. 
+  받은 파일: 앱 2.0 (51) min macOS 14.0 · 길이 일치

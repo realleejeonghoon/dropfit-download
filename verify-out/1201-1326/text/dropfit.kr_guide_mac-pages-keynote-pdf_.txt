@@ -1,0 +1,175 @@
+URL https://dropfit.kr/guide/mac-pages-keynote-pdf/
+FINAL https://dropfit.kr/guide/mac-pages-keynote-pdf/
+STATUS 200
+
+Dropfit
+
+드롭핏 가이드
+
+Pages·키노트 파일, 받는 사람이 못 열 때: 여러 개를 PDF 한 파일로 보내는 법
+
+2026년 11월 · macOS 14 이상
+
+.pages·.key 파일은 윈도우 PC나 안드로이드에서 바로 열리지 않아, 받는 사람이 "파일이 안 열려요"라고 답하기 쉽습니다. 맥에서 문서를 열고 도구 막대의 공유 → 내보내기 및 보내기 → PDF로 바꾸면 어디서나 열립니다. 문서가 여러 개면 PDF로 바꾼 뒤 한 파일로 합쳐 보내면 받는 쪽이 한 번에 봅니다.
+
+Pages로 쓴 기획서와 키노트로 만든 발표 자료를 메일로 보냈는데 "파일이 안 열려요. PDF로 다시 보내 주실 수 있나요?"라는 답이 옵니다. 회사·학교 컴퓨터 대부분은 윈도우라 Pages와 키노트가 없습니다. 제출처가 "PDF 한 파일로 올려 주세요"라고 정해 둔 경우에는 파일을 하나로 묶는 일까지 남습니다.
+
+맥으로 과제를 쓰는 대학생, 윈도우를 쓰는 회사에 자료를 넘기는 프리랜서·1인 디자이너, 지원 서류를 PDF 한 파일로 내야 하는 취업 준비생이 자주 겪는 일입니다. 마감 직전에 다시 보내 달라는 연락을 받으면, 문서마다 PDF로 바꾸고 순서를 맞춰 묶는 일을 급하게 처리하게 됩니다.
+
+1. 문서 하나씩 PDF로 내보내기 (Pages·키노트 기본 기능)
+Pages 문서나 키노트 프레젠테이션을 엽니다.
+도구 막대의 공유 버튼을 누르고 '내보내기 및 보내기'를 고릅니다.
+PDF를 고른 뒤 '저장'을 누르고 저장할 곳을 정합니다. 원본 문서는 그대로 남습니다.
+
+Numbers 스프레드시트도 같은 방법으로 PDF가 됩니다. 받는 사람이 내용을 고쳐야 한다면 PDF 대신 Word(Pages)나 PowerPoint(키노트)를 고릅니다.
+
+2. 여러 PDF를 한 파일로 묶기 (Finder 기본 기능)
+Finder에서 내보낸 PDF를 모두 선택합니다.
+마우스 오른쪽 버튼 → 빠른 동작 → PDF 생성을 누릅니다.
+새 PDF 한 파일이 같은 폴더에 생깁니다.
+
+순서를 바꾸는 화면은 없습니다. 원하는 순서가 있으면 파일 이름 앞에 01, 02처럼 번호를 붙여 두면 안전합니다.
+
+3. 이런 일이 잦다면: 드롭핏(Dropfit) 맥 앱
+
+제가 직접 만든 맥 앱 드롭핏은 Pages 파일을 바꾸지는 않지만, 내보낸 PDF를 묶는 단계를 줄입니다. PDF들을 화면의 동그라미에 끌어다 놓고 PDF 칸에서 놓으면, 순서를 정하는 창을 거쳐 원본 옆에 한 파일이 생깁니다. PDF 합치기는 무료입니다.
+
+PDF 두 개를 PDF 칸에 놓으면 '기획서 외 1개.pdf'가 생깁니다.
+
+합친 PDF가 제출처 용량 한도를 넘으면 PDF 용량 제한 글을 참고하세요. 정해 둔 용량 아래로 맞추는 기능은 드롭핏 Pro에 있습니다.
+
+보내기 전 확인할 것
+PDF는 보이는 그대로 고정되므로 글꼴이 바뀌거나 줄이 밀리지 않습니다. 받는 사람이 고칠 필요가 없으면 PDF가 가장 안전합니다.
+파일 이름에 날짜나 버전을 붙이면 다시 보내 달라는 연락을 받았을 때 헷갈리지 않습니다.
+키노트의 애니메이션은 PDF에서 움직이지 않습니다. 움직임이 중요하면 PowerPoint나 동영상으로 내보냅니다.
+자주 묻는 질문
+윈도우 PC에서 .pages 파일을 열 수 있나요?
+
+윈도우에는 Pages가 없어 바로 열리지 않습니다. 받는 사람이 Apple 계정이 있다면 iCloud.com에 로그인해 파일의 더 보기 버튼 → '복사본 다운로드'로 PDF나 Word로 받을 수 있습니다. 가장 확실한 방법은 보내는 쪽에서 PDF로 바꿔 보내는 것입니다.
+
+키노트 파일을 PPT로 보낼 수도 있나요?
+
+네. 키노트의 공유 → 내보내기 및 보내기에서 PowerPoint를 고르면 .pptx로 바뀝니다. 받는 사람이 고쳐야 하면 PowerPoint, 보기만 하면 PDF가 화면이 덜 바뀝니다.
+
+Pages 문서 여러 개를 한 번에 PDF로 내보낼 수 있나요?
+
+Pages와 키노트의 내보내기는 문서마다 한 번씩입니다. AppleScript나 Automator로 묶는 방법도 있지만 직접 설정해야 합니다. 문서가 몇 개라면 하나씩 PDF로 내보낸 뒤 한 파일로 합치는 편이 빠릅니다.
+
+드롭핏으로 Pages 파일을 바로 PDF로 바꿀 수 있나요?
+
+아니요. 드롭핏은 Pages·키노트 파일을 직접 바꾸지 않습니다. Pages에서 PDF로 내보낸 다음, 그 PDF들을 한 파일로 합치거나 용량을 맞출 때 씁니다.
+
+함께 보면 좋은 글
+PDF 합치기: 맥에서 여러 PDF와 사진을 한 파일로
+포트폴리오·지원 서류 PDF 용량 제한
+
+드롭핏(Dropfit) 맥 앱 · PDF 합치기 무료, 파일은 맥 밖으로 나가지 않음
+
+macOS 14 이상 · Apple Silicon과 Intel 모두 지원
+
+dropfit.kr에서 보기
+
+출처: Apple 지원 'Pages, Numbers 또는 Keynote 파일을 Microsoft Word, Excel, PowerPoint, PDF 등으로 변환하기'(support.apple.com/ko-kr/105050, 2026년 11월 19일 게시), Apple Mac 사용 설명서(Finder 빠른 동작). 드롭핏 동작은 1.0.1 기준. 2026-11-25 확인.
+
+Dropfit
+이용 약관
+환불 규정
+개인정보 처리방침
+English
+日本語
+
+=== 메타 ===
+TITLE: Pages·키노트 파일, 받는 사람이 못 열 때: 여러 개를 PDF 한 파일로 보내는 법
+description: 맥에서 만든 Pages·키노트 파일을 윈도우에서 못 열 때. 문서를 PDF로 내보내고 여러 개를 PDF 한 파일로 묶어 보내는 법을 맥 기본 기능부터 정리했습니다.
+og:type: article
+og:site_name: Dropfit
+og:locale: ko_KR
+og:url: https://dropfit.kr/guide/mac-pages-keynote-pdf/
+og:title: Pages·키노트 파일, 받는 사람이 못 열 때: 여러 개를 PDF 한 파일로 보내는 법
+og:description: 받는 사람이 .pages·.key를 못 열 때. PDF로 내보내고 한 파일로 묶어 보내는 법.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/guide/mac-pages-keynote-pdf/#article",
+      "headline": "Pages·키노트 파일, 받는 사람이 못 열 때: 여러 개를 PDF 한 파일로 보내는 법",
+      "description": "맥에서 만든 Pages·키노트 파일을 윈도우에서 못 열 때. 문서를 PDF로 내보내고 여러 개를 PDF 한 파일로 묶어 보내는 법을 맥 기본 기능부터 정리했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://dropfit.kr/guide/mac-pages-keynote-pdf/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/guide/mac-pages-keynote-pdf/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "윈도우 PC에서 .pages 파일을 열 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "윈도우에는 Pages가 없어 바로 열리지 않습니다. 받는 사람이 Apple 계정이 있다면 iCloud.com에 로그인해 파일의 더 보기 버튼 → '복사본 다운로드'로 PDF나 Word로 받을 수 있습니다. 가장 확실한 방법은 보내는 쪽에서 PDF로 바꿔 보내는 것입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "키노트 파일을 PPT로 보낼 수도 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 키노트의 공유 → 내보내기 및 보내기에서 PowerPoint를 고르면 .pptx로 바뀝니다. 받는 사람이 고쳐야 하면 PowerPoint, 보기만 하면 PDF가 화면이 덜 바뀝니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pages 문서 여러 개를 한 번에 PDF로 내보낼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pages와 키노트의 내보내기는 문서마다 한 번씩입니다. AppleScript나 Automator로 묶는 방법도 있지만 직접 설정해야 합니다. 문서가 몇 개라면 하나씩 PDF로 내보낸 뒤 한 파일로 합치는 편이 빠릅니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "드롭핏으로 Pages 파일을 바로 PDF로 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 드롭핏은 Pages·키노트 파일을 직접 바꾸지 않습니다. Pages에서 PDF로 내보낸 다음, 그 PDF들을 한 파일로 합치거나 용량을 맞출 때 씁니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "드롭핏 가이드",
+          "item": "https://dropfit.kr/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pages·키노트 파일, 받는 사람이 못 열 때: 여러 개를 PDF 한 파일로 보내는 법",
+          "item": "https://dropfit.kr/guide/mac-pages-keynote-pdf/"
+        }
+      ]
+    }
+  ]
+}

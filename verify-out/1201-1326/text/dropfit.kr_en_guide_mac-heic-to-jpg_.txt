@@ -1,0 +1,177 @@
+URL https://dropfit.kr/en/guide/mac-heic-to-jpg/
+FINAL https://dropfit.kr/en/guide/mac-heic-to-jpg/
+STATUS 200
+
+Dropfit
+
+Dropfit Guides
+
+How to convert HEIC to JPG on Mac or MacBook (iPhone photos)
+
+November 2026 · macOS 14 or later
+
+When the iPhone Camera format is set to High Efficiency, photos are saved as HEIC, so upload fields that accept only JPG won’t take them. On a Mac, select the photos in Finder, Control-click, choose Quick Actions → Convert Image, and set Format to JPEG to convert many at once. To get JPG from now on, choose Settings → Camera → Formats → Most Compatible on your iPhone.
+
+You AirDrop iPhone photos to your Mac, and the upload form says "JPG or PNG only," or the person you send them to can't open them. If the file ends in .heic, it needs converting.
+
+First: to get JPG from now on
+
+On your iPhone, go to Settings → Camera → Formats and choose Most Compatible. Photos you take after that are saved as JPG. For HEIC photos you already have, use one of the methods below.
+
+1. Finder Quick Actions: Convert Image (many at once)
+Select the HEIC files in Finder.
+Control-click and choose Quick Actions → Convert Image.
+Set Format to JPEG and click Convert. New files appear in the same folder.
+
+Selecting a folder does not convert the files inside it, so open the folder and select the files themselves.
+
+2. Preview: Export (one at a time)
+Open the HEIC file in Preview and choose File → Export.
+Set Format to JPEG and choose the quality.
+Save it under a new name.
+
+You can judge the quality of each photo, but with many photos you repeat the steps for each one.
+
+3. One drag and drop: Dropfit for Mac
+
+With a deadline almost up, I moved an image I’d shot on my iPhone to my Mac to upload it, and it wouldn’t go through: the site didn’t support HEIC. After uploading files to a converter site one by one, converting them and downloading them all over again, I built a tool that does it in one go: Dropfit for Mac. A small circle sits on your desktop; drag files onto it and the formats fan out.
+
+Drop a photo on JPG, and Trip.jpg appears next to it.
+Drag HEIC files, or a folder of them, onto the circle.
+Drop them on JPG.
+New files are saved next to the originals. The originals are untouched.
+
+Drop a whole folder to convert every file inside it. Format conversion is free, with no account and no limits.
+
+Compared
+Method	Price	Many files	Whole folder	Upload
+Finder Convert Image	Free (built in)	Yes	No	None
+Preview	Free (built in)	One at a time	No	None
+Dropfit	Free	Yes	Yes	None
+Online converters	Mostly free (limits)	Varies	Mostly no	Uploaded to a server
+FAQ
+Why won't my iPhone photos upload?
+
+When the Camera format is set to High Efficiency, iPhones save photos as HEIC, so upload fields that accept only JPG or PNG won’t take them. Converting the files to JPG lets you upload them.
+
+Can I convert HEIC to JPG on a Mac for free?
+
+Yes. Finder's Convert Image Quick Action and Preview's Export are built into macOS and free. Format conversion in Dropfit for Mac is free too.
+
+Can my iPhone save photos as JPG in the first place?
+
+Yes. Go to Settings → Camera → Formats and choose Most Compatible. Photos you take after that are saved as JPG.
+
+How do I change HEIC to JPG on my iPhone?
+
+For new photos, go to Settings → Camera → Formats and choose Most Compatible. For photos you copy to a Mac or PC with a cable, go to Settings → Photos and, under Transfer to Mac or PC, choose Automatic: the iPhone converts them to JPG as it copies.
+
+Related guides
+How to convert images on Mac
+Photo too large to upload?
+How to convert photos to PDF on Mac
+
+Dropfit for Mac · Format conversion is free
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Mac User Guide (Finder Quick Actions), Apple Preview User Guide (export, PDF). Dropfit behavior as of version 1.0. Checked 2026-11-20.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: How to convert HEIC to JPG on Mac or MacBook (iPhone photos)
+description: iPhone photos won't upload or open? Three ways to convert HEIC to JPG on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Many photos and whole folders at once.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-heic-to-jpg/
+og:title: How to convert HEIC to JPG on Mac or MacBook (iPhone photos)
+og:description: Convert iPhone HEIC photos to JPG on Mac. Bulk and whole folders. No uploads.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-heic-to-jpg/#article",
+      "headline": "How to convert HEIC to JPG on Mac or MacBook (iPhone photos)",
+      "description": "iPhone photos won't upload or open? Three ways to convert HEIC to JPG on a Mac without uploading: Finder Quick Actions, Preview, and Dropfit for Mac. Many photos and whole folders at once.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-heic-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-heic-to-jpg/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why won't my iPhone photos upload?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When the Camera format is set to High Efficiency, iPhones save photos as HEIC, so upload fields that accept only JPG or PNG won’t take them. Converting the files to JPG lets you upload them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert HEIC to JPG on a Mac for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Finder's Convert Image Quick Action and Preview's Export are built into macOS and free. Format conversion in Dropfit for Mac is free too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my iPhone save photos as JPG in the first place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Go to Settings → Camera → Formats and choose Most Compatible. Photos you take after that are saved as JPG."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I change HEIC to JPG on my iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For new photos, go to Settings → Camera → Formats and choose Most Compatible. For photos you copy to a Mac or PC with a cable, go to Settings → Photos and, under Transfer to Mac or PC, choose Automatic: the iPhone converts them to JPG as it copies."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to convert HEIC to JPG on Mac or MacBook (iPhone photos)",
+          "item": "https://dropfit.kr/en/guide/mac-heic-to-jpg/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+URL https://dropfit.kr/robots.txt
+FINAL https://dropfit.kr/robots.txt
+STATUS 200
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dropfit.kr/sitemap.xml

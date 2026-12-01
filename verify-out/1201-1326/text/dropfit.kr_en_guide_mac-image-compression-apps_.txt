@@ -1,0 +1,204 @@
+URL https://dropfit.kr/en/guide/mac-image-compression-apps/
+FINAL https://dropfit.kr/en/guide/mac-image-compression-apps/
+STATUS 200
+
+Dropfit
+
+Dropfit guides
+
+Best image compression apps for Mac, by situation
+
+November 2026 · macOS 14 or later · Written by the maker of Dropfit
+
+For one or two photos, the built-in Preview app is enough. For lossless compression of web images, use ImageOptim. To tune a single image while comparing before and after, Squoosh in the browser works well. If you often need many photos or a whole folder under a size like 1 MB, an app that fits files to a size you set (Clop, Tangerine or Dropfit) is fastest.
+
+Pick by situation
+If you need to	Use	Why
+Shrink one or two photos	Preview	Nothing to install; the Export window shows the estimated size as you go.
+Resize many photos	Finder Convert Image	Select them all and change the pixel size at once. It can't target a file size.
+Losslessly compress web images	ImageOptim	Free and open source. Strips extra data without touching quality.
+Fine-tune one image	Squoosh	Compare before and after side by side while you pick a format and quality.
+Compress video and audio too	Tangerine	Handles video, audio and documents as well as images.
+Fit many photos or a folder under a set size	Dropfit	Set the size on a preset once, then just drop files on it. iPhone HEIC photos become JPG in the same step.
+Side-by-side comparison
+Tool	Price	Where it runs	Many at once	Set a target size
+Preview	Free (built in)	On your Mac	One at a time	Quality slider, by hand
+Finder Convert Image	Free (built in)	On your Mac	Yes	Pixel size only
+ImageOptim	Free (open source)	On your Mac	Yes	Mostly lossless
+Squoosh	Free (open source)	Browser; says images never leave your device	One at a time	Quality, by hand
+TinyPNG	Free web · paid Web Pro	Web service	Free page: up to 20 images, 5 MB each	Automatic
+Clop	Free · Pro €15 one-time	On your Mac	Free: 5 at a time	Fit under a size
+Tangerine	First 20 files free · $14.99 one-time	On your Mac (M1 or later, macOS 13+)	Yes	Target size
+Dropfit	Free converting · Dropfit Pro one-time	On your Mac (Apple Silicon and Intel, macOS 14+)	Yes, or a whole folder	Under the size on a Pro preset
+
+Prices and limits from each official page (Clop Nov 17, Tangerine Nov 20 on the US App Store, TinyPNG and Squoosh Nov 23, 2026).
+
+What makes Dropfit different
+
+Dropfit for Mac is a small circle that floats on your screen. Drop files on it and they come out in the format and size you chose, saved next to the originals. Files never leave your Mac.
+
+Free features (converting, whole folders, combining and splitting PDFs) have no file limit.
+Drop a folder and the results gather in a new folder named after it and the format.
+Save a Dropfit Pro preset like "JPG, under 1 MB" once, and from then on it's one drop.
+
+Try every Pro feature free for 7 days with no card, and the free features keep working after the trial.
+
+When Dropfit isn't the right fit
+If you only shrink a photo now and then, Preview is enough.
+If you just want lighter website images at the same quality, ImageOptim fits better.
+If you also need to compress video or audio, use Tangerine or a video app. Dropfit handles images and PDFs only.
+FAQ
+What is the best free way to compress photos on a Mac?
+
+For one or two photos, open them in Preview, choose File → Export, pick JPEG and lower the Quality slider. For many photos, Finder's Quick Actions → Convert Image makes them smaller in one step. For lossless compression of web images, ImageOptim is free and open source.
+
+Which Mac app keeps every photo under a set size like 1 MB?
+
+Preview, Finder and ImageOptim don't fit files to a size you set. Clop (Fit under size), Tangerine and Dropfit Pro presets do. In Dropfit for Mac you set a maximum JPG size on a preset once, then drop photos or a whole folder on it; each one is saved under that size next to the original.
+
+Is it safe to upload ID or document photos to an online compressor?
+
+It depends on the site. Squoosh says images never leave your device. If you can't tell, use an app that works on your Mac, such as Preview, ImageOptim or Dropfit.
+
+Do these apps work on Intel Macs?
+
+Preview, Finder, ImageOptim and Dropfit work on Intel Macs. Dropfit runs on macOS 14 or later on both Apple Silicon and Intel. Tangerine requires Apple Silicon (M1 or later).
+
+Related guides
+How to compress photos on Mac (many at once, to a size you set)
+Photo too large to upload? Get it under 1 MB
+How to resize an ID photo on Mac
+How to convert HEIC to JPG on Mac
+
+Dropfit for Mac · 7-day Dropfit Pro trial, no card
+
+macOS 14 or later · Apple Silicon and Intel
+
+See Dropfit for Mac
+
+Sources: Apple Preview User Guide, Apple Finder Quick Actions, imageoptim.com, squoosh.app and GoogleChromeLabs/squoosh, tinypng.com, lowtechguys.com/clop, App Store Tangerine. Checked 2026-11-23.
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Best image compression apps for Mac: Preview, ImageOptim, Squoosh, TinyPNG and Dropfit
+description: Mac image compressors compared by situation: Preview for one or two photos, ImageOptim for lossless web images, Squoosh for fine-tuning one image, Dropfit to fit many photos under a set size. Price, batch, target size and where files go.
+og:type: article
+og:site_name: Dropfit
+og:locale: en_US
+og:url: https://dropfit.kr/en/guide/mac-image-compression-apps/
+og:title: Best image compression apps for Mac: Preview, ImageOptim, Squoosh, TinyPNG and Dropfit
+og:description: Preview, ImageOptim, Squoosh, TinyPNG, Clop, Tangerine and Dropfit compared by situation.
+og:image: https://dropfit.kr/assets/og-en.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-image-compression-apps/#article",
+      "headline": "Best image compression apps for Mac: Preview, ImageOptim, Squoosh, TinyPNG and Dropfit",
+      "description": "Mac image compressors compared by situation: Preview for one or two photos, ImageOptim for lossless web images, Squoosh for fine-tuning one image, Dropfit to fit many photos under a set size. Price, batch, target size and where files go.",
+      "inLanguage": "en",
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-image-compression-apps/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dropfit.kr/#founder",
+      "name": "Jeonghoon Lee",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "sameAs": [
+        "https://blog.naver.com/miles_cch",
+        "https://www.instagram.com/leejeonghoon.gut/",
+        "https://www.threads.net/@leejeonghoon.gut"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dropfit.kr/#org",
+      "name": "Dropfit",
+      "url": "https://dropfit.kr/",
+      "logo": "https://dropfit.kr/assets/icon-256.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-image-compression-apps/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best free way to compress photos on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For one or two photos, open them in Preview, choose File → Export, pick JPEG and lower the Quality slider. For many photos, Finder's Quick Actions → Convert Image makes them smaller in one step. For lossless compression of web images, ImageOptim is free and open source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Mac app keeps every photo under a set size like 1 MB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Preview, Finder and ImageOptim don't fit files to a size you set. Clop (Fit under size), Tangerine and Dropfit Pro presets do. In Dropfit for Mac you set a maximum JPG size on a preset once, then drop photos or a whole folder on it; each one is saved under that size next to the original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to upload ID or document photos to an online compressor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the site. Squoosh says images never leave your device. If you can't tell, use an app that works on your Mac, such as Preview, ImageOptim or Dropfit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do these apps work on Intel Macs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Preview, Finder, ImageOptim and Dropfit work on Intel Macs. Dropfit runs on macOS 14 or later on both Apple Silicon and Intel. Tangerine requires Apple Silicon (M1 or later)."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit guides",
+          "item": "https://dropfit.kr/en/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Best image compression apps for Mac: Preview, ImageOptim, Squoosh, TinyPNG and Dropfit",
+          "item": "https://dropfit.kr/en/guide/mac-image-compression-apps/"
+        }
+      ]
+    }
+  ]
+}

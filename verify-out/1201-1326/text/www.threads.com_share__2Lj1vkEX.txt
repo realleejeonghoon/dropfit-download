@@ -1,0 +1,221 @@
+URL https://www.threads.com/share/_2Lj1vkEX
+FINAL https://www.threads.com/@leejeonghoon.gut/post/DgHGs45EvzK?xmt=AQG0Sr4PTh0Qsh6Bpr5IaTywGGuVtJ7Ix55zV9Al0BzeEuIdtsLo2SdCNs0hOL7q-PiZmeo&slof=1
+STATUS 200
+
+홈
+새로운 스레드
+검색
+메시지
+활동
+프로필
+인사이트
+로그인
+더 보기
+스레드
+조회 56회
+leejeonghoon.gut
+Mac Apps
+6일
+"PDF 한 파일로 올려 주세요."
+사진 여러 장을 한 파일로 묶으려면
+미리보기를 열고, 쪽을 끌어다 붙이고, 다시 내보냅니다.
+그러다 순서가 섞이면 처음부터 다시 합니다.
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에서는
+사진들을 끌어다 PDF 칸에 놓으면 PDF 한 파일이 됩니다.
+합치기 전에 순서를 정할 수 있고, 새 파일은 원본 옆에 생깁니다.
+PDF 합치기는 무료 기능입니다.
+신분증·증명서 사진도 맥 밖으로 올라가지 않습니다.
+받는 곳 ↓
+dropfit.kr…
+PDF 한 파일로 내라는 곳, 어디가 가장 자주 있으셨나요?
+dropfit.kr
+Dropfit · Mac용 이미지·PDF 변환 앱
+2
+3
+leejeonghoon.gut
+6일
+·
+작성자
+1
+관련 스레드
+leejeonghoon.gut
+Mac Apps
+3일
+맥 창작자분들!
+상세페이지 대표 이미지를 올리려는데 "JPG만 등록 가능합니다". 캡처는 전부 PNG일 때, 미리보기로 하나씩 열어 내보내시나요?
+드롭핏에서는 캡처 여러 장을 JPG 칸에 한 번에 놓으면 원본 옆에 JPG가 생깁니다. 원본 PNG는 그대로 남고, 모든 변환은 무료입니다.
+dropfit.kr 드롭핏 공식 랜딩 페이지에서 지금 바로 확인 가능합니다!
+Mac에서 바로 받기 ↓
+dropfit.kr…
+dropfit.kr
+Dropfit · Mac용 이미지·PDF 변환 앱
+1
+leejeonghoon.gut
+Mac Apps
+2026-11-23
+"2MB 이하로 다시 보내 주세요."
+이 말을 들으면 내보내기 창을 또 엽니다.
+올리는 곳마다 조건이 다릅니다.
+여기는 JPG 2MB 이하, 저기는 PNG, 납품 폴더는 또 따로.
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에는 칸마다 정해 두는 기능을 넣었습니다.
+칸 하나에 이름, 포맷, 용량, 저장 위치를 정해 둡니다.
+한 번 정해 두면, 다음부터는 그 칸에 끌어다 놓기만 하면 됩니다. 사진은 처음부터 맥 밖으로 올라가지 않습니다.
+여러분은 어디에 올릴 때 용량 때문에 가장 자주 다시 작업하시나요?
+1
+2
+ghostyak
+4일
+사무실에서 PDF 쓰는사람
+당장 내가 만든 앱 써봐
+이제 다른 거 못쓸껄
+클로드로 딸깍했어
+8
+3
+2
+1
+pilnyeon_notes
+인쇄
+2026-11-24
+개인적으로 PDF에서 제일 많이 사용하는 기능.
+blog.naver.com/ibm33…
+blog.naver.com
+[TIP] PDF에서 내용 축소/확대하기
+1
+parameter_va
+재테크
+2일
+PDF 파일 하나 보겠다고 무거운 편집 프로그램 설치하는 사람 꼭 있더라 🖱️
+사실 크롬이나 엣지 창에 PDF 파일을 그냥 드래그만 해봐
+상단 도구 모음에 숨겨진 펜 아이콘 누르면 바로 형광펜 칠하고 메모까지 가능함
+따로 저장 버튼 누를 것도 없이 PDF 자체에 수정 사항이 바로 박히니까 진짜 편함 슥슥
+진작 알았으면 시간 좀 아꼈을 텐데 📁
+1
+1
+Threads에 로그인 또는 가입하기
+사람들의 이야기를 확인하고 대화에 참여해보세요.
+Instagram으로 계속하기
+사용자 이름으로 로그인
+© 2026
+Threads 약관
+개인정보처리방침
+소비자 건강 개인정보처리방침
+쿠키 정책
+문제 신고
+Threads에서 소통해보세요
+Threads에 가입하여 생각을 공유하고 소식을 확인하거나 사람들을 팔로우하는 등 다양한 활동을 시작해보세요.
+Instagram으로 계속하기
+
+=== 메타 ===
+og:site_name: Threads
+og:type: article
+og:type: article
+og:title: Threads의 이정훈 | 1인 창업가(@leejeonghoon.gut)님
+og:description: "PDF 한 파일로 올려 주세요."
+
+사진 여러 장을 한 파일로 묶으려면
+미리보기를 열고, 쪽을 끌어다 붙이고, 다시 내보냅니다.
+그러다 순서가 섞이면 처음부터 다시 합니다.
+
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에서는
+사진들을 끌어다 PDF 칸에 놓으면 PDF 한 파일이 됩니다.
+합치기 전에 순서를 정할 수 있고, 새 파일은 원본 옆에 생깁니다.
+
+PDF 합치기는 무료 기능입니다.
+신분증·증명서 사진도 맥 밖으로 올라가지 않습니다.
+
+받는 곳 ↓
+https://dropfit.kr/?from=th-1124
+
+PDF 한 파일로 내라는 곳, 어디가 가장 자주 있으셨나요?
+og:url: https://www.threads.com/@leejeonghoon.gut/post/DgHGs45EvzK
+og:image: https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/888311434_17911475844350334_1109474124541250174_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GIqO8jR_ARtzZKI-AH7KxIjWpGUPbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_9bZoxH-B4cQ7kNvwExOOnC&_nc_oc=AdpBz5xjG14zNJ-0EKd-B0woK0cxeUwK8nYFgxIlzXWw6TXOyqoJfftjm_v0Kge7PtI&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=TbIyd8Jld-4Vuuw0i7jxqw&_nc_ss=7f389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU6VOAGF8cMU_v-48KfOwH__9WtJcdPqhR_lUOVhfM-HA&oe=6B1410A2
+description: "PDF 한 파일로 올려 주세요."
+
+사진 여러 장을 한 파일로 묶으려면
+미리보기를 열고, 쪽을 끌어다 붙이고, 다시 내보냅니다.
+그러다 순서가 섞이면 처음부터 다시 합니다.
+
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에서는
+사진들을 끌어다 PDF 칸에 놓으면 PDF...
+twitter:card: summary
+twitter:title: Threads의 이정훈 | 1인 창업가(@leejeonghoon.gut)님
+twitter:description: "PDF 한 파일로 올려 주세요."
+
+사진 여러 장을 한 파일로 묶으려면
+미리보기를 열고, 쪽을 끌어다 붙이고, 다시 내보냅니다.
+그러다 순서가 섞이면 처음부터 다시 합니다.
+
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에서는
+사진들을 끌어다 PDF 칸에 놓으면 PDF 한 파일이 됩니다.
+합치기 전에 순서를 정할 수 있고, 새 파일은 원본 옆에...
+twitter:image: https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/888311434_17911475844350334_1109474124541250174_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GIqO8jR_ARtzZKI-AH7KxIjWpGUPbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_9bZoxH-B4cQ7kNvwExOOnC&_nc_oc=AdpBz5xjG14zNJ-0EKd-B0woK0cxeUwK8nYFgxIlzXWw6TXOyqoJfftjm_v0Kge7PtI&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=TbIyd8Jld-4Vuuw0i7jxqw&_nc_ss=7f389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU6VOAGF8cMU_v-48KfOwH__9WtJcdPqhR_lUOVhfM-HA&oe=6B1410A2
+TITLE: "PDF 한 파일로 올려 주세요."
+
+사진 여러 장을 한 파일로 묶으려면
+미리보기를 열고, 쪽을 끌어다 붙이고, 다시 내보냅니다.
+그러다 순서가 섞이면 처음부터 다시 합니다.
+
+그래서 제가 만든 맥 앱 드롭핏(Dropfit)에서는
+사진들을 끌어다 PDF 칸에 놓으면 PDF 한 파일이 됩니다.
+합치기 전에 순서를 정할 수 있고, 새 파일은 원본 옆에 생깁니다.
+
+PDF 합치기는 무료 기능입니다.
+신분증·증명서 사진도 맥 밖으로 올라가지 않습니다.
+
+받는 곳 ↓
+https://dropfit.kr/?from=th-1124
+
+PDF 한 파일로 내라는 곳, 어디가 가장 자주 있으셨나요?
+title: 홈
+title: 만들기
+title: 검색
+title: 메시지
+title: 알림
+title: 프로필
+title: 인사이트
+title: 홈
+title: 만들기
+title: 검색
+title: 메시지
+title: 알림
+title: 프로필
+title: 인사이트
+title: 더 보기
+title: 돌아가기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: 더 보기
+title: 좋아요
+title: 댓글
+title: 리포스트
+title: 공유하기
+title: Instagram
+title: 로그인

@@ -1,0 +1,163 @@
+URL https://dropfit.kr/guide/mac-png-to-jpg/
+FINAL https://dropfit.kr/guide/mac-png-to-jpg/
+STATUS 200
+
+Dropfit
+
+드롭핏 가이드
+
+PNG JPG 변환: 맥에서 여러 장을 한 번에 JPG로
+
+2026년 11월 · macOS 14 이상 기준
+
+맥에서 PNG를 JPG로 바꾸려면 Finder에서 PNG 파일을 선택하고 마우스 오른쪽 버튼 → 빠른 동작 → 이미지 변환에서 포맷을 JPEG로 고릅니다. 한 장은 미리보기의 내보내기로도 됩니다. 폴더째 바꾸려면 앱이 빠릅니다. JPG는 투명한 배경을 담지 못하므로, 투명한 곳은 단색으로 채워집니다.
+
+화면 캡처나 디자인 시안은 PNG로 저장되는데, 제출처나 쇼핑몰이 "JPG만 올릴 수 있습니다"라고 하면 바꿔야 합니다. PNG는 용량도 커서 JPG로 바꾸면 업로드 용량 제한에 걸리는 일도 줄어듭니다.
+
+1. Finder 빠른 동작 '이미지 변환' (여러 장 한 번에)
+Finder에서 PNG 파일을 모두 선택합니다.
+마우스 오른쪽 버튼 → 빠른 동작 → 이미지 변환을 누릅니다.
+포맷을 JPEG로 고르고 변환을 누르면 같은 폴더에 새 파일이 생깁니다.
+
+폴더를 선택하면 안의 파일은 바뀌지 않으므로, 폴더를 열어 파일을 직접 선택합니다.
+
+2. 미리보기 '내보내기' (한 장씩)
+PNG 파일을 미리보기로 열고 파일 → 내보내기를 누릅니다.
+포맷을 JPEG로 고르고 품질을 정합니다.
+새 이름으로 저장합니다.
+
+한 장씩 화질을 보며 정할 수 있지만, 여러 장이면 같은 과정을 반복해야 합니다.
+
+3. 끌어다 놓기 한 번: 드롭핏(Dropfit) 맥 앱
+
+드롭핏(Dropfit for Mac)은 제가 만든 맥 앱입니다. 화면에 떠 있는 동그라미에 파일을 끌어다 놓으면 포맷이 펼쳐집니다.
+
+PNG 파일이나 그 파일이 든 폴더를 동그라미에 끌어다 놓습니다.
+펼쳐진 포맷 중 'JPG' 위로 끌어다 놓습니다.
+원본 옆에 새 파일이 생기고, 원본은 그대로 남습니다.
+
+폴더째 끌어다 놓으면 안에 든 파일을 모두 바꿉니다. 포맷 변환은 무료이고 가입이나 횟수 제한이 없습니다.
+
+방법별 비교
+방법	가격	여러 장	폴더째	파일 업로드
+Finder 이미지 변환	무료(기본 기능)	됨	안 됨	없음
+미리보기	무료(기본 앱)	한 장씩	안 됨	없음
+드롭핏	무료	됨	됨	없음
+온라인 변환 사이트	대부분 무료(횟수·용량 제한)	사이트마다 다름	대부분 안 됨	서버에 올림
+
+투명한 배경이 있는 PNG를 JPG로 바꾸면 투명한 곳이 채워집니다. 로고처럼 배경이 비어 있어야 하는 이미지는 PNG로 둡니다.
+
+자주 묻는 질문
+맥에서 PNG를 JPG로 무료로 바꿀 수 있나요?
+
+네. Finder 빠른 동작의 '이미지 변환'과 미리보기의 내보내기는 맥 기본 기능이라 무료이고, 드롭핏(Dropfit) 맥 앱의 포맷 변환도 무료입니다.
+
+PNG의 투명한 배경은 JPG에서 어떻게 되나요?
+
+JPG는 투명한 배경을 담지 못합니다. 드롭핏은 투명한 곳을 흰 바탕으로 채워 검게 나오지 않게 합니다. 투명한 배경을 지켜야 하면 PNG 그대로 씁니다.
+
+PNG를 JPG로 바꾸면 용량이 줄어드나요?
+
+사진이나 캡처처럼 색이 많은 이미지는 대개 크게 줄어듭니다. 글자와 단색이 많은 이미지는 차이가 작을 수 있습니다.
+
+함께 보면 좋은 글
+맥북 이미지 변환: HEIC·PNG를 JPG로
+아이폰 사진 JPG 변환: 맥에서 HEIC를 JPG로
+맥 사진 용량 줄이기
+
+드롭핏(Dropfit) 맥 앱 · 포맷 변환 무료
+
+macOS 14 이상 · Apple Silicon과 Intel 모두 지원
+
+dropfit.kr에서 보기
+
+출처: Apple Mac 사용 설명서(Finder 빠른 동작), Apple 미리보기 사용 설명서(내보내기·PDF). 드롭핏 동작은 앱 1.0 기준, 2026-11-20 확인.
+
+Dropfit
+이용 약관
+환불 규정
+개인정보 처리방침
+English
+日本語
+
+=== 메타 ===
+TITLE: PNG JPG 변환: 맥에서 여러 장을 한 번에 JPG로
+description: 맥에서 PNG를 JPG로 바꾸는 방법. Finder 빠른 동작, 미리보기, 드롭핏 앱으로 업로드 없이 여러 장과 폴더째 바꾸는 법과 투명한 배경이 어떻게 되는지까지.
+og:type: article
+og:site_name: Dropfit
+og:locale: ko_KR
+og:url: https://dropfit.kr/guide/mac-png-to-jpg/
+og:title: PNG JPG 변환: 맥에서 여러 장을 한 번에 JPG로
+og:description: Finder, 미리보기, 앱으로 업로드 없이 PNG를 JPG로. 여러 장·폴더째.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/guide/mac-png-to-jpg/#article",
+      "headline": "PNG JPG 변환: 맥에서 여러 장을 한 번에 JPG로",
+      "description": "맥에서 PNG를 JPG로 바꾸는 방법. Finder 빠른 동작, 미리보기, 드롭핏 앱으로 업로드 없이 여러 장과 폴더째 바꾸는 법과 투명한 배경이 어떻게 되는지까지.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/guide/mac-png-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/guide/mac-png-to-jpg/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥에서 PNG를 JPG로 무료로 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. Finder 빠른 동작의 '이미지 변환'과 미리보기의 내보내기는 맥 기본 기능이라 무료이고, 드롭핏(Dropfit) 맥 앱의 포맷 변환도 무료입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PNG의 투명한 배경은 JPG에서 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG는 투명한 배경을 담지 못합니다. 드롭핏은 투명한 곳을 흰 바탕으로 채워 검게 나오지 않게 합니다. 투명한 배경을 지켜야 하면 PNG 그대로 씁니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PNG를 JPG로 바꾸면 용량이 줄어드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사진이나 캡처처럼 색이 많은 이미지는 대개 크게 줄어듭니다. 글자와 단색이 많은 이미지는 차이가 작을 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PNG JPG 변환: 맥에서 여러 장을 한 번에 JPG로",
+          "item": "https://dropfit.kr/guide/mac-png-to-jpg/"
+        }
+      ]
+    }
+  ]
+}

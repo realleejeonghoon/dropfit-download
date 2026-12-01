@@ -1,0 +1,174 @@
+URL https://dropfit.kr/ja/guide/mac-batch-resize/
+FINAL https://dropfit.kr/ja/guide/mac-batch-resize/
+STATUS 200
+
+Dropfit
+
+Dropfit ガイド
+
+Macで画像のサイズを一括変更する方法（幅1080pxなど）
+
+2026年11月 · macOS 14以降
+
+Macで画像のサイズを無料でまとめて変える方法は2つあります。Finderで画像を選び、Controlキーを押しながらクリックしてクイックアクション → イメージを変換でサイズ（小・中・大）を選ぶ方法と、プレビューですべての画像を開きツール → サイズを調整で幅をピクセルで入れる方法です。1080pxのように決まった幅を何度も使うなら、幅を一度入れて全部保存できるアプリが速いです。
+
+撮影した写真30枚を、SNS用に幅1080pxにそろえてクライアントに渡す。カメラやiPhoneの写真は幅4000pxを超えることが多く、そのままではアップロードが遅く、サイトの容量上限を超えることもあります。変換サイトを使わなくても、Macの中でまとめて変えられます。
+
+1. Finderのイメージを変換（無料・いちばん簡単）
+Finderで画像を選びます。
+Controlキーを押しながらクリックし、クイックアクション → イメージを変換を選びます。
+フォーマットとイメージサイズ（小・中・大・実際のサイズ）を選んで変換します。
+
+新しいファイルが同じフォルダにでき、元のファイルは残ります。ただし1080pxのような数字は入れられません。
+
+2. プレビューのサイズを調整（無料・ピクセルで指定）
+画像をすべて選んでプレビューで開きます。
+サイドバーのサムネールをクリックし、⌘Aですべて選びます。
+ツール → サイズを調整を選び、単位をピクセルにして幅を入れます。縦横の比率を保つ設定はオンのままにします。
+ウインドウを閉じると変更が保存されます。
+
+プレビューは元のファイルに上書きします。元のサイズも必要なら、先に複製しておきます。
+
+3. 決めた幅でまとめて保存：Dropfit for Mac
+
+Dropfit for Macは私が作ったアプリです。
+
+画像をデスクトップの円にドラッグし、「N枚を切り抜く」の上で離します。
+切り抜きウインドウでサイズ指定を選び、幅の欄にだけ1080と入れます。高さは比率に合わせて決まります。
+必要なら形式（JPGなど）と最大容量を選び、保存をクリックします。
+どの画像も幅1080pxで元のファイルの隣に保存されます。元のファイルはそのままで、ファイルはMacから出ません。
+
+端を切らずにサイズだけ変えたいときは、枠をそのままにして保存します。
+
+Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。
+
+比較
+方法	料金	サイズの指定	元のファイル	アップロード
+Finder イメージを変換	無料（標準機能）	小・中・大のみ	残る	なし
+プレビュー サイズを調整	無料（標準機能）	ピクセルで指定	上書き	なし
+Dropfit	Dropfit Pro 買い切り	ピクセルで指定、容量の上限も	残る	なし
+変換サイト	多くは無料	サイトによる	-	サーバーにアップロード
+
+形式の変換とPDFの結合は無料です。切り抜きとプリセットはDropfit Proに含まれます。最初の7日間はProのすべての機能をカード登録なしで試せて、試用が終わっても無料の機能はそのまま使えます。購入から14日以内なら理由を問わず全額返金します。
+
+よくある質問
+Macで画像のサイズを無料でまとめて変えられますか？
+
+できます。Finderで画像を選んでクイックアクション → イメージを変換を使うか、プレビューですべて選んでツール → サイズを調整で幅をピクセルで入れます。
+
+サイズを小さくするとファイルの容量も小さくなりますか？
+
+多くの場合、容量もかなり小さくなります。サイトに容量の上限もあるなら、Dropfitで最大容量を選ぶとその容量以下で保存されます。
+
+縦の写真と横の写真がまざっているときは？
+
+幅だけを入れると、どの写真も自分の比率のままその幅になります。長い辺をそろえたいときは、縦の写真を別にまとめて高さを入れます。
+
+関連ガイド
+Macで写真の容量を小さくする方法
+MacでHEICをJPGに変換する方法
+MacでWebPをJPGに変換する方法
+
+Dropfit for Mac · Dropfit Proの7日間無料試用（カード登録なし）
+
+macOS 14以降 · Apple シリコン・Intel
+
+Dropfit for Macを見る
+
+出典：Apple Mac ユーザガイド（Finderのクイックアクション）、Apple プレビューユーザガイド（サイズを調整）。Dropfit 1.0.3の動作。2026年11月26日確認。
+
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+한국어
+
+=== 메타 ===
+TITLE: Macで画像のサイズを一括変更する方法（幅1080pxなど）
+description: Macで画像のサイズ（ピクセル）を一括で変える3つの方法。Finderのイメージを変換、プレビューのサイズを調整、幅を一度入れて保存できるDropfit for Mac。アップロードなし。
+og:type: article
+og:site_name: Dropfit
+og:locale: ja_JP
+og:url: https://dropfit.kr/ja/guide/mac-batch-resize/
+og:title: Macで画像のサイズを一括変更する方法（幅1080pxなど）
+og:description: Macで画像のサイズを一括変更。Finder・プレビュー・アプリを比較、アップロードなし。
+og:image: https://dropfit.kr/assets/og-ja.png
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-batch-resize/#article",
+      "headline": "Macで画像のサイズを一括変更する方法（幅1080pxなど）",
+      "description": "Macで画像のサイズ（ピクセル）を一括で変える3つの方法。Finderのイメージを変換、プレビューのサイズを調整、幅を一度入れて保存できるDropfit for Mac。アップロードなし。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-batch-resize/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-batch-resize/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Macで画像のサイズを無料でまとめて変えられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Finderで画像を選んでクイックアクション → イメージを変換を使うか、プレビューですべて選んでツール → サイズを調整で幅をピクセルで入れます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "サイズを小さくするとファイルの容量も小さくなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多くの場合、容量もかなり小さくなります。サイトに容量の上限もあるなら、Dropfitで最大容量を選ぶとその容量以下で保存されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "縦の写真と横の写真がまざっているときは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "幅だけを入れると、どの写真も自分の比率のままその幅になります。長い辺をそろえたいときは、縦の写真を別にまとめて高さを入れます。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macで画像のサイズを一括変更する方法（幅1080pxなど）",
+          "item": "https://dropfit.kr/ja/guide/mac-batch-resize/"
+        }
+      ]
+    }
+  ]
+}

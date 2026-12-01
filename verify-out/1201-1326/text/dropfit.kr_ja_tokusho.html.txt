@@ -1,0 +1,28 @@
+URL https://dropfit.kr/ja/tokusho.html
+FINAL https://dropfit.kr/ja/tokusho.html
+STATUS 200
+
+Dropfit
+特定商取引法に基づく表記
+販売事業者	Usul 代表 Jeonghoon Lee(イ・ジョンフン)
+事業者登録番号	372-57-00909(大韓民国)
+所在地	Unit 1509, Building 103, 8 Hangang-daero 43-gil, Yongsan-gu, Seoul, Republic of Korea
+電話番号	+82 10-9617-9325
+メールアドレス	leejeonghoon.official@gmail.com
+販売代理店(契約・決済)	Paddle.com Market Ltd(決済・消費税・領収書を担当)
+販売価格	Dropfit Pro ¥1,480(税込・買い切り)。2026年12月31日まで発売記念価格 ¥980(税込)。日本国外からのご購入は、決済画面に現地通貨の税込金額が表示されます
+商品代金以外の費用	インターネット接続料金のみ
+支払方法	クレジットカードほか決済画面に表示される方法
+支払時期	ご注文時に決済されます
+引渡時期	決済完了後すぐ、ライセンスキーをメールでお送りします
+返品・返金	購入から14日以内なら理由を問わず全額返金します
+動作環境	macOS 14以降(Apple シリコン・Intel)
+Dropfit
+利用規約
+返金ポリシー
+プライバシーポリシー
+特定商取引法に基づく表記
+
+=== 메타 ===
+TITLE: 特定商取引法に基づく表記 · Dropfit
+description: Dropfit（Mac用 画像・PDF変換アプリ）の特定商取引法に基づく表記です。

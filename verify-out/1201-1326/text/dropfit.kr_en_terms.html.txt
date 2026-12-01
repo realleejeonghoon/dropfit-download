@@ -1,0 +1,80 @@
+URL https://dropfit.kr/en/terms.html
+FINAL https://dropfit.kr/en/terms.html
+STATUS 200
+
+Dropfit
+Terms of Use
+
+Effective November 19, 2026 · Revised November 30, 2026 (Dropfit Pro trial changed from 14 to 7 days)
+
+1. About these terms
+
+These terms cover your use of Dropfit, an image and PDF conversion app for Mac, and Dropfit Pro. Your agreement is with the seller named in section 2. By downloading and using Dropfit or buying Dropfit Pro, you agree to these terms.
+
+2. Seller
+Seller	Jeonghoon Lee (sole proprietor)
+Business name	Usul
+Business registration number	372-57-00909
+Email	leejeonghoon.official@gmail.com
+3. Free features and Dropfit Pro
+
+Format conversion, merging and splitting PDFs, and converting whole folders stay free.
+
+Pro features such as presets and cropping are available for 7 days from the day you first open a version of Dropfit that includes Dropfit Pro. After that, you can keep using them by buying Dropfit Pro.
+
+Dropfit Pro is a one-time purchase. There is no subscription. The price is shown at checkout.
+
+4. Orders and payment
+
+Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns. Payment and billing are governed by Paddle's Buyer Terms.
+
+5. License
+
+After purchase, we email you a license key. You can use the key on every Mac you personally use.
+
+One key is for one person. You may not sell, share, or publish your key. The key is checked on your Mac only, and neither the key nor your files are sent over the internet. The key contains a partly hidden version of your purchase email (for example, le***@gmail.com) so you can see whose key it is.
+
+6. Updates
+
+Dropfit delivers fixes through automatic updates. Dropfit Pro, once bought, keeps working in later updates at no extra cost.
+
+7. What you may not do
+
+You may not use Dropfit to break the law or to process files in a way that infringes others' rights, bypass or modify Dropfit's code signature or license check, or redistribute or resell Dropfit.
+
+8. Ownership
+
+The seller owns the rights to the Dropfit app, name, icon, and website. Files you create with Dropfit belong to you.
+
+9. Your files and our liability
+
+Dropfit processes files only on your Mac and saves a new file next to the original, leaving the original unchanged. Dropfit adjusts format, dimensions, and file size, but does not guarantee that a file will meet other requirements of the place you upload it to (such as photo background rules).
+
+We do not guarantee that Dropfit will always work without errors. Except in cases of the seller's intent or gross negligence, we are not liable for indirect damages arising from the use of Dropfit. Nothing in these terms limits your rights as a consumer under applicable law.
+
+10. Termination
+
+If you break section 7 or make a fraudulent payment, we may end the right to use the license key concerned.
+
+11. Refunds
+
+See our Refund Policy.
+
+12. Changes to these terms
+
+We will post any change and its effective date on this page at least 7 days before it takes effect.
+
+13. Governing law and contact
+
+These terms are governed by the laws of the Republic of Korea. Nothing in this section removes protections you have under the mandatory consumer laws of your country of residence. Questions: leejeonghoon.official@gmail.com
+
+Dropfit
+Terms
+Refund Policy
+Privacy Policy
+Korean
+日本語
+
+=== 메타 ===
+TITLE: Terms of Use · Dropfit
+description: Terms of use for Dropfit and Dropfit Pro: seller, free features, payment, and license.

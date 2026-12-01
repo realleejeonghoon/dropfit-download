@@ -1,0 +1,141 @@
+URL https://github.com/jaywcjlove/awesome-mac/pull/5257
+FINAL https://github.com/jaywcjlove/awesome-mac/pull/5257
+STATUS 200
+
+Skip to content
+Navigation Menu
+Products
+Developers
+Businesses
+Resources
+Pricing
+Search
+/
+Sign in
+Sign up
+jaywcjlove
+awesome-mac
+Repository navigation
+Code
+Issues
+227
+ (227)
+Pull requests
+2.3k
+ (2.3k)
+Actions
+Security and quality
+Insights
+Add Dropfit
+- #5257
+#5257
+Open
+realleejeonghoon
+wants to merge 1 commit into
+jaywcjlove:master
+from
+realleejeonghoon:patch-1
++1
+Lines changed: 1 addition & 0 deletions
+Conversation0
+ (0)
+Commits1
+ (1)
+Checks0
+ (0)
+Files changed1
+ (1)
+Conversation
+realleejeonghoon
+commented
+Types of Changes
+ New addition to list
+ Fixing bug in existing item in list
+ Removing item from list
+ Changing structure (organization) of list
+Proposed Changes
+
+Adds Dropfit, a native Swift macOS app (macOS 14+) for drag-and-drop image and PDF conversion. I am the developer. Free tier covers conversion, folders and PDF merge; Pro is a one-time purchase.
+
+PR Checklist
+ I have read the CONTRIBUTING guide
+ I have explained why this PR is important
+ I have added necessary documentation (if appropriate)
+Add Dropfit
+Verified
+58ea715
+This branch has not been deployed
+No deployments
+Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment
+Reviewers
+No reviews
+Assignees
+No one assigned
+Labels
+None yet
+Projects
+None yet
+Milestone
+No milestone
+Development
+
+Successfully merging this pull request may close these issues.
+
+None yet
+
+1 participant
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+
+=== 메타 ===
+TITLE: Add Dropfit by realleejeonghoon · Pull Request #5257 · jaywcjlove/awesome-mac
+description:  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. - Add Dropfit by realleejeonghoon · Pull Request #5257 · jaywcjlove/awesome-mac
+twitter:image: https://opengraph.githubassets.com/101e0b1a2a9ededf1e00c2354f3414df93a69e7b86c60193db890ed75e5d1af4/jaywcjlove/awesome-mac/pull/5257
+twitter:site: @github
+twitter:card: summary_large_image
+twitter:title: Add Dropfit by realleejeonghoon · Pull Request #5257 · jaywcjlove/awesome-mac
+twitter:description: Types of Changes
+
+ New addition to list
+ Fixing bug in existing item in list
+ Removing item from list
+ Changing structure (organization) of list
+
+Proposed Changes
+Adds Dropfit, a native Swift macOS...
+og:image: https://opengraph.githubassets.com/101e0b1a2a9ededf1e00c2354f3414df93a69e7b86c60193db890ed75e5d1af4/jaywcjlove/awesome-mac/pull/5257
+og:image:alt: Types of Changes
+
+ New addition to list
+ Fixing bug in existing item in list
+ Removing item from list
+ Changing structure (organization) of list
+
+Proposed Changes
+Adds Dropfit, a native Swift macOS...
+og:image:width: 1200
+og:image:height: 600
+og:site_name: GitHub
+og:type: object
+og:title: Add Dropfit by realleejeonghoon · Pull Request #5257 · jaywcjlove/awesome-mac
+og:url: https://github.com/jaywcjlove/awesome-mac/pull/5257
+og:description: Types of Changes
+
+ New addition to list
+ Fixing bug in existing item in list
+ Removing item from list
+ Changing structure (organization) of list
+
+Proposed Changes
+Adds Dropfit, a native Swift macOS...
+og:author:username: realleejeonghoon

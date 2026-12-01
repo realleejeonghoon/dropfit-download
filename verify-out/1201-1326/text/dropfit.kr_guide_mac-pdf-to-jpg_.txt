@@ -1,0 +1,158 @@
+URL https://dropfit.kr/guide/mac-pdf-to-jpg/
+FINAL https://dropfit.kr/guide/mac-pdf-to-jpg/
+STATUS 200
+
+Dropfit
+
+드롭핏 가이드
+
+PDF JPG 변환: 맥에서 PDF 모든 쪽을 이미지로
+
+2026년 11월 · macOS 14 이상 기준
+
+맥에서 PDF 한두 쪽을 JPG로 바꾸려면 미리보기에서 쪽을 고른 다음 파일 → 내보내기에서 포맷을 JPEG로 저장하면 됩니다. 내보내기는 한 번에 한 쪽만 저장하므로, 여러 쪽을 모두 이미지로 바꾸려면 쪽마다 반복해야 합니다. 모든 쪽을 한 번에 바꾸려면 앱이 빠릅니다. 두 방법 모두 파일을 인터넷에 올리지 않습니다.
+
+포트폴리오 PDF를 쪽마다 이미지로 올려야 하거나, 계약서 한 쪽만 사진으로 보내야 할 때가 있습니다. 변환 사이트는 쪽수 제한이 있거나 파일을 서버에 올려야 합니다.
+
+1. 미리보기 (한두 쪽이면)
+PDF를 미리보기로 열고 보기 → 축소판을 누릅니다.
+바꿀 쪽을 선택합니다.
+파일 → 내보내기에서 포맷을 JPEG로 고르고 저장합니다.
+
+내보내기는 지금 보고 있는 쪽 하나만 저장합니다. 10쪽이면 이 과정을 10번 반복해야 합니다.
+
+2. 모든 쪽을 한 번에: 드롭핏(Dropfit) 맥 앱
+
+드롭핏(Dropfit)은 제가 직접 만든 맥 앱입니다.
+
+PDF를 화면에 떠 있는 동그라미에 끌어다 놓습니다.
+펼쳐진 포맷 중 'JPG' 위로 끌어다 놓습니다. 놓기 전에 '5쪽 → JPG 5장'처럼 몇 장이 나올지 보입니다.
+PDF 옆에 '파일이름 (JPG)' 폴더가 생기고, 그 안에 쪽 순서대로 번호가 붙은 이미지가 저장됩니다.
+한 쪽짜리 PDF는 폴더 없이 '파일이름.jpg'로 저장됩니다.
+PNG를 고르면 PNG로 나옵니다.
+PDF 여러 개나 폴더째 끌어다 놓아도 됩니다.
+
+변환은 무료이고 가입이나 횟수 제한이 없습니다.
+
+방법별 비교
+방법	가격	여러 쪽	결과 정리	PDF 여러 개	파일 업로드
+미리보기	무료(기본 앱)	쪽마다 따로	직접 이름 붙임	하나씩	없음
+드롭핏	무료	한 번에	'파일이름 (JPG)' 폴더에 모임	여러 개·폴더째	없음
+온라인 변환 사이트	대부분 무료(횟수·쪽수 제한)	대부분 됨	zip으로 받음	사이트마다 다름	서버에 올림
+
+한두 쪽만 필요하면 미리보기로 충분합니다. 쪽 전체나 PDF 여러 개를 바꿀 때는 앱이 빠릅니다.
+
+자주 묻는 질문
+맥에서 PDF를 JPG로 무료로 바꿀 수 있나요?
+
+네. 미리보기의 내보내기는 맥 기본 기능이라 무료이고, 드롭핏(Dropfit) 맥 앱의 변환도 무료입니다.
+
+PDF 여러 쪽을 한 번에 JPG로 바꿀 수 있나요?
+
+미리보기의 내보내기는 한 번에 한 쪽만 저장합니다. 드롭핏은 PDF를 JPG에 끌어다 놓으면 모든 쪽을 '파일이름 (JPG)' 폴더에 쪽 순서대로 저장합니다.
+
+JPG 말고 PNG로도 바꿀 수 있나요?
+
+네. 미리보기에서는 포맷을 PNG로 고르고, 드롭핏에서는 PNG 위에 끌어다 놓으면 됩니다.
+
+함께 보면 좋은 글
+맥북 이미지 변환: HEIC·PNG를 JPG로
+사진 PDF 변환: 맥에서 사진 여러 장을 PDF 한 파일로
+PDF 합치기: 맥에서 여러 PDF와 사진을 한 파일로
+
+드롭핏(Dropfit) 맥 앱 · 포맷 변환 무료
+
+macOS 14 이상 · Apple Silicon과 Intel 모두 지원
+
+dropfit.kr에서 보기
+
+출처: Apple Mac 사용 설명서(Finder 빠른 동작), Apple 미리보기 사용 설명서(내보내기·PDF). 드롭핏 동작은 앱 1.0 기준, 2026-11-20 확인.
+
+Dropfit
+이용 약관
+환불 규정
+개인정보 처리방침
+English
+日本語
+
+=== 메타 ===
+TITLE: PDF JPG 변환: 맥에서 PDF 모든 쪽을 이미지로
+description: 맥에서 PDF를 JPG·PNG 이미지로 바꾸는 방법. 미리보기로 한 쪽씩, 드롭핏 앱으로 모든 쪽을 한 번에 업로드 없이 바꾸는 법.
+og:type: article
+og:site_name: Dropfit
+og:locale: ko_KR
+og:url: https://dropfit.kr/guide/mac-pdf-to-jpg/
+og:title: PDF JPG 변환: 맥에서 PDF 모든 쪽을 이미지로
+og:description: 미리보기와 앱으로 업로드 없이 PDF를 JPG로. 여러 쪽을 쪽마다 한 장씩.
+SCRIPT: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/guide/mac-pdf-to-jpg/#article",
+      "headline": "PDF JPG 변환: 맥에서 PDF 모든 쪽을 이미지로",
+      "description": "맥에서 PDF를 JPG·PNG 이미지로 바꾸는 방법. 미리보기로 한 쪽씩, 드롭핏 앱으로 모든 쪽을 한 번에 업로드 없이 바꾸는 법.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": "https://dropfit.kr/guide/mac-pdf-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/guide/mac-pdf-to-jpg/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥에서 PDF를 JPG로 무료로 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 미리보기의 내보내기는 맥 기본 기능이라 무료이고, 드롭핏(Dropfit) 맥 앱의 변환도 무료입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PDF 여러 쪽을 한 번에 JPG로 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미리보기의 내보내기는 한 번에 한 쪽만 저장합니다. 드롭핏은 PDF를 JPG에 끌어다 놓으면 모든 쪽을 '파일이름 (JPG)' 폴더에 쪽 순서대로 저장합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "JPG 말고 PNG로도 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 미리보기에서는 포맷을 PNG로 고르고, 드롭핏에서는 PNG 위에 끌어다 놓으면 됩니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF JPG 변환: 맥에서 PDF 모든 쪽을 이미지로",
+          "item": "https://dropfit.kr/guide/mac-pdf-to-jpg/"
+        }
+      ]
+    }
+  ]
+}
