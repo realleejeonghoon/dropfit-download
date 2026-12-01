@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: 한·일 글꼴 (결제창 안 글자가 네모로 보이지 않게)
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null
       - name: 찍기
         run: |
           cd "$RUNNER_TEMP" && npm init -y >/dev/null && npm i --no-audit --no-fund playwright-core@1.49.1 >/dev/null
