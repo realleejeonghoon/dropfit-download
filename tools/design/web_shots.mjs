@@ -20,7 +20,8 @@ const emit = (file) => {
 async function ctxFor(L, w, dark) {
   const mobile = w <= 430;
   const ctx = await browser.newContext({ locale: L.locale, timezoneId: L.tz, viewport: { width: w, height: mobile ? 844 : 900 },
-    deviceScaleFactor: 2, isMobile: mobile, hasTouch: mobile, colorScheme: dark ? 'dark' : 'light' });
+    deviceScaleFactor: 2, isMobile: mobile, hasTouch: mobile, colorScheme: dark ? 'dark' : 'light',
+    userAgent: mobile ? 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1' : 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15' });
   await ctx.route(/script\.google\.com/, r => r.abort());
   await ctx.addInitScript(() => { try { sessionStorage.setItem('dropfit-visit', '1'); } catch (e) {} });
   return ctx;
@@ -51,7 +52,7 @@ async function measure(page) {
   });
 }
 for (const L of LANGS) {
-  for (const path of [L.base, L.base + 'pro/']) for (const w of (path === L.base ? W : [1440, 390])) for (const dark of (w === 1440 || w === 390) && path === L.base ? [false, true] : [false]) {
+  for (const path of [L.base, L.base + 'pro/']) for (const w of (path === L.base ? W : [1440, 390])) for (const dark of [false]) {
     const ctx = await ctxFor(L, w, dark); const page = await ctx.newPage();
     const tag = `${L.k}${path === L.base ? '' : '-pro'}-${w}${dark ? '-dark' : ''}`;
     try {
@@ -66,7 +67,8 @@ for (const L of LANGS) {
       if (m.heights.length) console.log(`  같은 줄 버튼 높이 다름: ${m.heights.join(' ;; ')}`);
       const f1 = `${OUT}/${tag}-first.jpg`; await page.screenshot({ path: f1, type: 'jpeg', quality: 85 }); emit(f1);
       const f2 = `${OUT}/${tag}-full.jpg`; await page.screenshot({ path: f2, type: 'jpeg', quality: 70, fullPage: true }); emit(f2);
-      if (!dark && (w === 1440 || w === 390)) {
+      if (path !== L.base) { await page.waitForTimeout(6000); const af = `${OUT}/${tag}-auto.jpg`; await page.screenshot({ path: af, type: 'jpeg', quality: 85 }); emit(af); }
+      else if (w === 1440 || w === 390) {
         const btn = page.locator('[data-buy]:visible').first();
         if (await btn.count()) {
           await btn.scrollIntoViewIfNeeded(); await page.waitForSelector('html[data-price-ready]', { timeout: 20000 }).catch(() => {});
