@@ -27,6 +27,8 @@ NOW = dt.datetime.now(KST)
 TODAY = NOW.strftime("%Y-%m-%d")
 DAYS = int(os.environ.get("VOICE_DAYS", "2"))
 SINCE = NOW - dt.timedelta(days=DAYS)
+# App Store 리뷰는 앱마다 몇 주에 한 건이라 2일 창에 거의 안 걸림(12/2 판정) → 1년을 보고 중복은 seen으로 거름
+APPSTORE_SINCE = NOW - dt.timedelta(days=int(os.environ.get("VOICE_APPSTORE_DAYS", "365")))
 UA = "dropfit-voice-research/1.0 (+https://dropfit.kr)"
 
 # ── 문제 분류 규칙: 위에서부터 먼저 걸리는 번호 하나. (번호, 정규식) 소문자 본문에 맞춤 ──
@@ -145,7 +147,9 @@ AD = re.compile(r"no sign.?up|without (signing up|an account)|nothing (is )?uplo
                 r"try it( free| now)?\s*:|start here\s*:|open the toolkit|one.?time (purchase|payment)|\$\d+(\.\d+)? one.?time|"
                 r"runs entirely in your browser|how [\w ]{1,30} can help|a practical use for|"
                 r"가입 ?없이|설치 ?없이|무료로 (사용|이용)하세요|지금 (바로 )?(사용|써) ?보세요|"
-                r"登録不要|インストール不要|無料で使える|今すぐ(試|使)", re.I)
+                r"登録不要|インストール不要|無料で使える|今すぐ(試|使)|"
+                # 우리 글(Dropfit 소개·개발기)은 고객의 말이 아님(12/1 Qiita 자기 글이 걸림)
+                r"dropfit|드롭핏|ドロップフィット|맥을 사용하는 창작자|creators who work on a mac|macを使うクリエイター", re.I)
 
 
 class Run:
@@ -158,7 +162,7 @@ class Run:
                 self.seen = set(open(f).read().split())
         self.new_keys = set()
 
-    def add(self, source, lang, query, date, title, body, link):
+    def add(self, source, lang, query, date, title, body, link, p_default=None):
         k = key(link)
         if k in self.seen or k in self.new_keys:
             return 0
@@ -167,6 +171,8 @@ class Run:
         if AD.search(text):  # 도구 홍보 글은 고객의 말이 아님(11/26 첫 예약분 12줄 중 7줄이 홍보)
             return 0
         p = classify(text.lower())
+        if not p and p_default:
+            p, query = p_default, f"{query} (앱 종류로 분류)"
         if not p:
             return 0
         self.new_keys.add(k)
@@ -330,6 +336,10 @@ def rss(run):
 APPSTORE_TERMS = {"kr": ["heic", "pdf 합치기", "이미지 변환", "사진 용량"], "us": ["heic converter", "pdf merge", "image converter", "image compressor"],
                   "jp": ["heic", "pdf 結合", "画像 変換", "画像 圧縮"]}
 APPSTORE_LANG = {"kr": "ko", "us": "en", "jp": "ja"}
+# 리뷰에 문제 낱말이 없으면 그 앱을 찾은 검색어의 문제 번호로 분류(검색어 칸에 '앱 종류로 분류' 표시)
+APPSTORE_P = {"heic": "P01", "heic converter": "P01", "pdf 합치기": "P02", "pdf merge": "P02", "pdf 結合": "P02",
+              "이미지 변환": "P09", "image converter": "P09", "画像 変換": "P09",
+              "사진 용량": "P03", "image compressor": "P03", "画像 圧縮": "P03"}
 
 
 def appstore(run):
@@ -340,11 +350,11 @@ def appstore(run):
                 d = get_json("https://itunes.apple.com/search?" + urllib.parse.urlencode({"term": term, "country": cc, "entity": "macSoftware", "limit": 8})); req += 1
                 for a in d.get("results", []):
                     if a.get("trackId") and a.get("bundleId") != "kr.dropfit.app":
-                        apps[a["trackId"]] = a.get("trackName", "")[:40]
+                        apps.setdefault(a["trackId"], (a.get("trackName", "")[:40], APPSTORE_P.get(term)))
             except Exception as e:
                 memo = err(e)
             time.sleep(0.4)
-        for aid, name in list(apps.items())[:20]:
+        for aid, (name, pd) in list(apps.items())[:20]:
             try:
                 d = get_json(f"https://itunes.apple.com/{cc}/rss/customerreviews/page=1/id={aid}/sortby=mostrecent/json"); req += 1
             except Exception as e:
@@ -357,12 +367,12 @@ def appstore(run):
                     continue  # 첫 항목은 앱 정보
                 got += 1
                 date = (en.get("updated", {}).get("label") or "")[:10]
-                if date and date < SINCE.strftime("%Y-%m-%d"):
+                if date and date < APPSTORE_SINCE.strftime("%Y-%m-%d"):
                     continue
                 rid = en.get("id", {}).get("label", "")
                 link = f"https://apps.apple.com/{cc}/app/id{aid}#review-{rid}"
                 new += run.add(f"App Store {cc}", APPSTORE_LANG[cc], f"{name} ★{en['im:rating'].get('label','')}", date,
-                               en.get("title", {}).get("label", ""), en.get("content", {}).get("label", ""), link)
+                               en.get("title", {}).get("label", ""), en.get("content", {}).get("label", ""), link, pd)
             time.sleep(0.4)
         run.note(f"App Store {cc}", "정상" if req else "오류", req, got, new, memo or f"앱 {len(apps)}개")
 
@@ -450,7 +460,8 @@ def main(out, prev_dir=None):
     os.makedirs(out, exist_ok=True)
     run = Run(prev_dir)
     # Bluesky 공개 검색은 GitHub 클라우드에서 403(11/25 시험) → 로그인 키가 생길 때까지 끔
-    fns = [stackexchange, hackernews, qiita, rss, appstore, mastodon, mpu] + ([bluesky] if os.environ.get("VOICE_BLUESKY") else [])
+    # Mastodon(7일 22줄 거의 홍보)·HN(다른 맥락)은 12/2 판정으로 끔(정훈 님 카드 '바꿈')
+    fns = [stackexchange, qiita, rss, appstore, mpu] + ([bluesky] if os.environ.get("VOICE_BLUESKY") else [])
     for fn in fns:
         try:
             fn(run)
