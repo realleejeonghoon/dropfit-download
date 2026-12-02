@@ -1,0 +1,28 @@
+name: 디자인 검증 웹 (사이트·결제창)
+# 이 가지(claude/project-thread-1m7eft) 판: dropfit-site main과 공개 dropfit.kr의 시연 파일이 같은지 바이트 대조(12/2 랜딩 2.0 시연 #101 공개 확인용). 방문 집계 안 건드림(HTML·JS 파일만 받음, 스크립트 실행 없음)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: realleejeonghoon/dropfit-site
+          ref: main
+          path: site
+      - name: 공개 사이트 대조
+        run: |
+          cd site; echo "main $(git rev-parse --short HEAD)"; bad=0
+          for f in demo.js en/demo.js ja/demo.js index.html en/index.html ja/index.html; do
+            u="https://dropfit.kr/${f}"; u="${u%index.html}"
+            for i in 1 2 3 4 5 6; do
+              curl -sfL "${u}?nc=$RANDOM$RANDOM" -o /tmp/live || true
+              if cmp -s /tmp/live "$f"; then break; fi; sleep 30; done
+            if cmp -s /tmp/live "$f"; then echo "✓ $f 같음"; else echo "✗ $f 다름"; bad=1; fi
+            grep -o 'demo.js?v=[0-9]*' /tmp/live | head -1 || true
+          done
+          exit $bad
