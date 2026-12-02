@@ -1,6 +1,6 @@
 {
  "og_v": "10",
- "zip_bytes": 4598320,
+ "zip_bytes": 4603563,
  "_설명": "정훈이 확정한 상태의 지문. 바꾸려면 확정 후 python3 brand/check.py --confirm",
  "files": {
   "index.html": "5d236e422e29cbd497a7314d2d9b3ab488dd966a5be45881d6fe0c8be071a25e",
@@ -9,7 +9,7 @@
   "logo.js": "c4f4203ffb1b0e4c288da5bdca5fec6a817ffea1590dc07726ec33b1dee23a42",
   "demo.js": "d56e740685fccd49d95e556fdf636b2486eb4d6b96e5f5f1b268c243b9b869d5",
   "README.md": "665b6198fd1271d8d40d4285d43e6a7fd03ddbafc4975e5ebdacc7a6bfffc956",
-  "appcast.xml": "ba07f4d1ec8d5198ddeb5bdea3a45039f6642b6328ffe8fa06cf25544ab61357",
+  "appcast.xml": "f4f7ef5f9bfc9f91a0a31f5880e8201e5f072780d378bfb25602dfa39bf57ace",
   "icon.png": "8a23dd454d7be841ef1efb9e35dec9a828d16cb743108069a503a40d5d9433a7",
   "assets/og.png": "8484a170f813121ee32a9c88b63af559d6b986ca1aa64e35b57929afc6ba3f93",
   "assets/icon-128.png": "a2a74e036cabb86236fff198f2b19eb60110a8faea43dd7ab892cdb5a01d8f9d",
@@ -17,7 +17,7 @@
   "assets/apple-touch-icon.png": "1564de6365edfe58896c68a4fd47f49d1b29557b84d8f1f11126daf82a598280",
   "assets/favicon-32.png": "010b3a764e71e4f0fe9a560a115458bf153ae9b1d8993f0be20459b06abc3532",
   "assets/favicon-96.png": "3ab026ef766541220ef457250d03a8d6eee12862a40f753355c210b341b3e275",
-  "Dropfit-macOS.zip": "1899428a5983a3573da10290ff865ea4f88ef8c801b37725649fadc7765ca6de"
+  "Dropfit-macOS.zip": "36333d213b3f2b623345d9306d6bc4ae9dc4e308f4b671195c83a15b7e4d1c6a"
  },
  "colors": {
   "index.html": [
