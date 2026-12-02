@@ -202,7 +202,11 @@ def main(out):
     have = lambda *ks: all(os.environ.get(k) for k in ks)
     lines, skipped = [], []
     # Gemini는 멈춤(2026-11-30 정훈 님 결정): 무료 한도 초과(429)·2.5-flash 계열 404, 결제는 켜지 않음. 다시 쓰려면 MEASURE_GEMINI=1
-    engines = [("CHATGPT", chatgpt, ("OPENAI_API_KEY",))]
+    # ChatGPT도 멈춤(2026-12-02 17:05 정훈 님 결정): 12/1부터 크레딧 소진 429, 충전하지 않음.
+    # 대신 매일 Bing 웹마스터 도구(색인·노출·AI 인용)를 보고, 매주 월요일 시크릿 창 수작업 5문항. 다시 쓰려면 MEASURE_CHATGPT=1
+    engines = []
+    if os.environ.get("MEASURE_CHATGPT") == "1":
+        engines.append(("CHATGPT", chatgpt, ("OPENAI_API_KEY",)))
     if os.environ.get("MEASURE_GEMINI") == "1":
         engines.append(("GEMINI", gemini, ("GEMINI_API_KEY",)))
     for name, fn, keys in engines:
