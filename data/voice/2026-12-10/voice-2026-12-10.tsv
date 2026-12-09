@@ -1,0 +1,3 @@
+수집일	출처	언어	문제	검색어	글 날짜	제목	원문 발췌	링크	고통 신호	맥 언급	쓰는 대안
+2026-12-10	Qiita	ja	P01	HEIC	2026-12-09	商品写真をAPIで発注する前に、Pythonで手元の画像を検証して見積もりまで取る	…OST /orders`。`maxTotalUsd` が必須で、見積もりがそれを超えると拒否される | | 画像形式 | JPG / PNG / WEBP / HEIC。1 枚 20 MB まで（[トップページ]([주소] | | エラー | `{"error": {"code": "...", "message": "..."}}` 形式で、HTTP ステータスは 400/401/402/404/409/422/429 | `category` に指定できる値は `appa…	https://qiita.com/abidali671/items/6a179e5769cc8c78f645	0	0	
+2026-12-10	App Store jp	ja	P02	Goodnotes: AI ノート、ドキュメント、PDF ★1 (앱 종류로 분류)	2026-12-07	連携が遅い	機器間の連携が遅すぎる。	https://apps.apple.com/jp/app/id1444383602#review-14885713764	0	0	
