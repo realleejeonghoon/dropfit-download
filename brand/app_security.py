@@ -125,8 +125,14 @@ def check_update(app):
                 def sat(c):
                     m = re.match(r'(<=|>=|<|>|=)?\s*(\S+)', c); op, x = m.group(1) or '=', vtuple(m.group(2)); y = vtuple(ver)
                     return {'<': y < x, '<=': y <= x, '>': y > x, '>=': y >= x, '=': y == x}[op]
-                if conds and all(sat(c) for c in conds): hit.append(f'{a.get("cve_id") or a.get("ghsa_id")} ({rng})')
-        put(ok(not hit), '업데이트', f'Sparkle 공개 보안 결함 {len(adv)}건 중 {ver}에 해당 0건' if not hit else f'Sparkle {ver}에 해당하는 보안 결함 {len(hit)}건: {hit[:3]}')
+                if conds and all(sat(c) for c in conds): hit.append((a.get('ghsa_id') or '', f'{a.get("cve_id") or a.get("ghsa_id")} ({rng})'))
+        try: stable = json.loads(fetch('https://api.github.com/repos/sparkle-project/Sparkle/releases/latest', token=True))['tag_name']
+        except Exception: stable = None
+        excused, why = sparkle_excused(app, info, [g for g, _ in hit], stable)
+        real = [t for g, t in hit if g not in excused]
+        put(ok(not real), '업데이트', f'Sparkle 공개 보안 결함 {len(adv)}건 중 {ver}에 해당 0건' if not real else f'Sparkle {ver}에 해당하는 보안 결함 {len(real)}건: {real[:3]}')
+        for g in excused:
+            put('△', '업데이트', f'Sparkle 결함 {g}: 해당 없음(Sparkle 정식판 대기) · {why}')
     except Exception as e:
         put('△', '업데이트', f'Sparkle 보안 결함 목록을 받지 못함({type(e).__name__}) · 내일 다시 확인')
     try:
@@ -135,6 +141,34 @@ def check_update(app):
         put('△' if newer else '✓', '업데이트', f'Sparkle 새 판 {tag} 나옴 (지금 {ver}, 알림만 · 바꾸는 건 정훈 님 확정 뒤)' if newer else f'Sparkle 최신판 {tag} = 앱에 든 판')
     except Exception as e:
         put('△', '업데이트', f'Sparkle 최신판을 확인하지 못함({type(e).__name__})')
+
+def sparkle_excused(app, info, ghsa_ids, stable):
+    """security.json sparkle_exceptions 중, 오늘 앱에서 '해당 없음' 조건이 모두 확인된 결함만 돌려준다.
+    조건: 모든 코드에 샌드박스 권한 없음 · 앱 안 XPC 서비스 0개 · SUEnableInstallerLauncherService 꺼짐.
+    정식 수정판(until_stable 이상)이 나왔거나 review_by가 지나면 예외를 끝내고 ✗로 돌아간다."""
+    ex = {e['id']: e for e in CFG.get('sparkle_exceptions', [])}
+    todo = [g for g in ghsa_ids if g in ex]
+    if not todo: return [], ''
+    sandbox = []
+    for d, _, fs in os.walk(app):
+        for f in fs:
+            p = os.path.join(d, f)
+            if os.path.islink(p) or not os.access(p, os.X_OK): continue
+            _, xml, _ = run('codesign', '-d', '--entitlements', '-', '--xml', p)
+            if 'com.apple.security.app-sandbox' in xml: sandbox.append(os.path.relpath(p, app))
+    xpc = [os.path.relpath(os.path.join(d, x), app) for d, ds, _ in os.walk(app) for x in ds if x.endswith('.xpc')]
+    launcher = bool(info.get('SUEnableInstallerLauncherService'))
+    today = time.strftime('%Y-%m-%d')
+    out = []
+    for g in todo:
+        e = ex[g]
+        if sandbox or xpc or launcher: continue
+        if stable and vtuple(stable) >= vtuple(e['until_stable']): continue
+        if today > e['review_by']: continue
+        out.append(g)
+    why = (f'샌드박스 권한 0개 · XPC 서비스 0개 · 설치 도우미 스위치 꺼짐 확인 · 정식 {ex[todo[0]]["until_stable"]} 나오면 ✗로 돌아감'
+           if out else '')
+    return out, why
 
 # ───────── 바깥 연결
 def check_net_static(app, code):

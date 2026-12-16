@@ -4,6 +4,14 @@
   "public_key_sha256_12": "a069dac8ed49",
   "feed": "https://realleejeonghoon.github.io/dropfit-download/appcast.xml",
   "sparkle_min": "2.10.1",
+  "sparkle_exceptions": [
+    {
+      "id": "GHSA-rw5q-p75w-q253",
+      "_왜": "샌드박스 앱 + 설치 도우미(XPC) + SUEnableInstallerLauncherService 를 모두 갖춘 앱만 해당. Dropfit은 셋 다 없음(12/9 배포 zip 빌드 54 직접 확인). 고친 판은 2.11.0-beta.2 뿐이라 베타는 넣지 않음(정훈 님 12/9 16:09 '조건부 예외' 확정)",
+      "until_stable": "2.11.0",
+      "review_by": "2027-01-31"
+    }
+  ],
   "code": [
     "Contents/MacOS/Dropfit",
     "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
