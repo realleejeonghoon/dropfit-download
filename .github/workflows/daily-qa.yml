@@ -35,7 +35,7 @@ jobs:
           if [ "$n" -gt 0 ]; then echo "오늘($today) 이미 $n번 돌아 건너뜀"; echo run=false >> "$GITHUB_OUTPUT"; else echo run=true >> "$GITHUB_OUTPUT"; fi
 
   # Mac 작업은 4묶음으로 나눠 돌린다(2026-12-23): 한꺼번에 24개를 띄우면 Mac 동시 실행 한도에 걸려 대기 끝에 취소됐다(12/22·12/23 07:20).
-  # 앞 묶음이 실패해도 다음 묶음은 돈다(always). 시험을 빼거나 건너뛰지 않는다.
+  # 앞 묶음이 실패해도 다음 묶음은 돈다(always). 시험을 빼거나 건너뛰지 않는다. 확정: 2026-12-23 정훈 님 결정(PR 153).
   brand:
     needs: gate
     if: needs.gate.outputs.run == 'true'
