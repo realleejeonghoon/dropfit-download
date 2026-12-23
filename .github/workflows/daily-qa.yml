@@ -34,6 +34,8 @@ jobs:
               --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.conclusion != \"skipped\") | select((.created_at | fromdateiso8601 + 32400 | strftime(\"%Y-%m-%d\")) == \"$today\")] | length")
           if [ "$n" -gt 0 ]; then echo "오늘($today) 이미 $n번 돌아 건너뜀"; echo run=false >> "$GITHUB_OUTPUT"; else echo run=true >> "$GITHUB_OUTPUT"; fi
 
+  # Mac 작업은 4묶음으로 나눠 돌린다(2026-12-23): 한꺼번에 24개를 띄우면 Mac 동시 실행 한도에 걸려 대기 끝에 취소됐다(12/22·12/23 07:20).
+  # 앞 묶음이 실패해도 다음 묶음은 돈다(always). 시험을 빼거나 건너뛰지 않는다.
   brand:
     needs: gate
     if: needs.gate.outputs.run == 'true'
@@ -47,33 +49,33 @@ jobs:
     if: needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/app-security.yml
   orb:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
+    needs: [gate, app, security]
+    if: always() && needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/orb-drag.yml
   update:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
+    needs: [gate, app, security]
+    if: always() && needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/update-check.yml
 
   # 오래 업데이트하지 않은 사용자: Sparkle이 처음 들어간 0.6(빌드 20, 10/30 공개)에서 최신으로 한 번에
   update-old:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
+    needs: [gate, orb, update]
+    if: always() && needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/update-check.yml
     with:
       from: 0f57c49
 
   # 비공개 소스의 변환 엔진: 결과물 품질·Pro 기능·망가진 파일 (화면·토큰·정훈 Mac 쓰지 않음)
   engine:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
+    needs: [gate, orb, update]
+    if: always() && needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/engine-check.yml
     secrets: inherit
 
   # 사용자 상태(처음 설치·체험 중·체험 끝·Pro)로 멈춤·CPU·메모리·설정 창 (점검 모드 없이, 2026-11-20)
   state:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
+    needs: [gate, update-old, engine]
+    if: always() && needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/state-check.yml
     secrets: inherit
 
