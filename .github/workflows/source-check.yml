@@ -59,20 +59,10 @@ jobs:
           cd "$RUNNER_TEMP/src"
           git checkout -q "origin/$SRC_BRANCH" || { echo "::error::가지가 없음: $SRC_BRANCH"; exit 1; }
           echo "점검할 소스: $SRC_BRANCH $(git log -1 --format='%h %cd' --date=iso) · macOS $(sw_vers -productVersion) $(uname -m)" | tee -a "$R"
-          # Sparkle 묶음: 소스 build.sh가 쓰는 판(SPARKLE_VER)과 main 비교용 2.10.1을 받는다. 판마다 SHA-256을 맞춰 본다
           mkdir -p Support/Sparkle
-          SV=$(sed -n 's/^SPARKLE_VER=//p' build.sh); SV=${SV:-2.10.1}
-          for V in 2.10.1 "$SV"; do
-            case "$V" in
-              2.10.1) S=1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27 ;;
-              2.11.0) S=34940e60a4f8a0b1c3bcbb8a6ecc15a0708b55d0b667e9a3bfc732df354bb89e ;;
-              *) echo "::error::Sparkle $V SHA-256이 이 점검에 없음"; exit 1 ;;
-            esac
-            [ -f "Support/Sparkle/Sparkle-$V.tar.xz" ] && continue
-            curl -fsSL --retry 3 -o "Support/Sparkle/Sparkle-$V.tar.xz" "https://github.com/sparkle-project/Sparkle/releases/download/$V/Sparkle-$V.tar.xz"
-            echo "$S  Support/Sparkle/Sparkle-$V.tar.xz" | shasum -a 256 -c - >/dev/null
-          done
-          mkdir -p build/Sparkle && tar -xf "Support/Sparkle/Sparkle-$SV.tar.xz" -C build/Sparkle
+          curl -fsSL --retry 3 -o Support/Sparkle/Sparkle-2.10.1.tar.xz https://github.com/sparkle-project/Sparkle/releases/download/2.10.1/Sparkle-2.10.1.tar.xz
+          echo "1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27  Support/Sparkle/Sparkle-2.10.1.tar.xz" | shasum -a 256 -c - >/dev/null
+          mkdir -p build/Sparkle && tar -xf Support/Sparkle/Sparkle-2.10.1.tar.xz -C build/Sparkle
 
       - name: 비밀 값·화면 코드·문서 (읽기만)
         if: matrix.os == 'macos-15'
@@ -214,7 +204,7 @@ jobs:
           [ -d build/Dropfit.app ] || exit 0
           ditto -c -k --keepParent build/Dropfit.app "$RUNNER_TEMP/head.zip"; HZ=$(stat -f%z "$RUNNER_TEMP/head.zip")
           git worktree add -q "$RUNNER_TEMP/base" "$(git merge-base HEAD origin/main)"
-          cd "$RUNNER_TEMP/base" && mkdir -p Support/Sparkle && cp "$RUNNER_TEMP/src/Support/Sparkle/"Sparkle-*.tar.xz Support/Sparkle/ && rm -f Support/notary.conf
+          cd "$RUNNER_TEMP/base" && mkdir -p Support/Sparkle && cp "$RUNNER_TEMP/src/Support/Sparkle/Sparkle-2.10.1.tar.xz" Support/Sparkle/ && rm -f Support/notary.conf
           bash build.sh > "$RUNNER_TEMP/base-build.txt" 2>&1 || { echo "· main 쪽 빌드 실패, 크기 비교 건너뜀" | tee -a "$R"; exit 0; }
           ditto -c -k --keepParent build/Dropfit.app "$RUNNER_TEMP/base.zip"; BZ=$(stat -f%z "$RUNNER_TEMP/base.zip")
           D=$((HZ-BZ)); echo "· zip 크기 main $BZ B → 이 가지 $HZ B (차이 $D B)" | tee -a "$R"
