@@ -1,0 +1,38 @@
+name: Mac 러너 못 받은 점검 다시
+
+# '매일 9시 점검'이 끝났을 때, Mac 작업이 GitHub Mac 러너를 받지 못해 취소된 것이 있으면
+# 실패·취소 작업만 한 번 다시 돌린다(시트 기록 작업도 다시 돌아 결과가 덮어써짐).
+# 원인(2026-12-24 조사): 12/22~12/24 취소 40건 중 39건이 macOS arm64(macos-15·26)이고, 모두
+# "The job was not acquired by Runner of type hosted even after multiple attempts" 표시.
+# GitHub 공지 "Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times".
+# 시험을 빼거나 건너뛰지 않는다. 첫 실행(run_attempt 1)에만, 한 번만 다시 돌린다.
+on:
+  workflow_run:
+    workflows: ['매일 9시 점검']
+    types: [completed]
+
+permissions:
+  actions: write
+  checks: read
+
+jobs:
+  retry:
+    name: 러너 못 받은 작업 다시 돌리기
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          n=0
+          for id in $(gh api "repos/$REPO/actions/runs/$RUN/jobs?per_page=100" --jq '.jobs[] | select(.conclusion == "cancelled") | .id'); do
+            if gh api "repos/$REPO/check-runs/$id/annotations" --jq '.[].message' | grep -q 'not acquired by Runner'; then n=$((n+1)); fi
+          done
+          echo "러너 못 받은 작업 $n개"
+          if [ "$n" -gt 0 ]; then
+            gh api -X POST "repos/$REPO/actions/runs/$RUN/rerun-failed-jobs"
+            echo "실패·취소 작업만 다시 돌림"
+          fi
