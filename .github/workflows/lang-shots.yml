@@ -43,10 +43,17 @@ jobs:
           v=$(sed -n 's/.*CFBundleShortVersionString<\/key><string>\([^<]*\)<.*/\1/p' build.sh | head -1)
           b=$(sed -n 's/.*CFBundleVersion<\/key><string>\([^<]*\)<.*/\1/p' build.sh | head -1)
           echo "APP_VER=$v($b)" >> "$GITHUB_ENV"   # 공개 관문(tools/공개관문.py)이 결과 줄의 버전으로 이 점검을 찾는다
+          # Sparkle 판은 소스 build.sh SPARKLE_VER를 따른다. SHA-256은 brand/sparkle_fetch.sh와 같은 표
+          sv=$(sed -n 's/^SPARKLE_VER=//p' build.sh | head -1)
+          case "$sv" in
+            2.10.1) ss=1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27 ;;
+            2.11.0) ss=34940e60a4f8a0b1c3bcbb8a6ecc15a0708b55d0b667e9a3bfc732df354bb89e ;;
+            *) echo "::error::Sparkle ${sv:-?} 판의 SHA-256이 없음"; exit 1 ;;
+          esac
           mkdir -p Support/Sparkle
-          curl -fsSL --retry 3 -o Support/Sparkle/Sparkle-2.10.1.tar.xz https://github.com/sparkle-project/Sparkle/releases/download/2.10.1/Sparkle-2.10.1.tar.xz
-          echo "1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27  Support/Sparkle/Sparkle-2.10.1.tar.xz" | shasum -a 256 -c - >/dev/null
-          mkdir -p build/Sparkle && tar -xf Support/Sparkle/Sparkle-2.10.1.tar.xz -C build/Sparkle
+          curl -fsSL --retry 3 -o "Support/Sparkle/Sparkle-$sv.tar.xz" "https://github.com/sparkle-project/Sparkle/releases/download/$sv/Sparkle-$sv.tar.xz"
+          echo "$ss  Support/Sparkle/Sparkle-$sv.tar.xz" | shasum -a 256 -c - >/dev/null
+          mkdir -p build/Sparkle && tar -xf "Support/Sparkle/Sparkle-$sv.tar.xz" -C build/Sparkle
 
       - name: 언어표 (화면 문구가 영어·일본어 표에 모두 있는지)
         working-directory: ${{ runner.temp }}/src
