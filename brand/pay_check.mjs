@@ -25,9 +25,12 @@ async function pricePage(path, label, expectKRW) {
     });
     put(cfg.stage === 'open' && cfg.env === 'production' && cfg.open, `${label}: 판매 중(stage ${cfg.stage}, ${cfg.env})`);
     put(cfg.buy > 0, `${label}: 구입 버튼 ${cfg.buy}개`);
-    await page.locator('[data-price="pro"]').first().scrollIntoViewIfNeeded();
+    // 보이는 가격 칸만 본다(2027-01-01): 기념가가 끝나면 기념가 칸(.p-launch)은 숨고 정가 칸(.p-regular)이 보인다.
+    // 숨은 첫 칸을 잡으면 스크롤이 30초 기다리다 실패했다(1/1 07:20). 한국어 정가 칸은 data-price 없이 '14,900원' 글자만 있다.
+    const priceEl = page.locator('[data-price="pro"]:visible, .s-sale-block.p-regular:visible').first();
+    await priceEl.scrollIntoViewIfNeeded();
     await page.waitForSelector('html[data-price-ready]', { timeout: 45000 });
-    const price = (await page.locator('[data-price="pro"]').first().textContent() || '').trim();
+    const price = (await priceEl.textContent() || '').trim();
     // 가격 칸은 방문자 위치의 통화로 채워진다(점검 서버는 미국이라 $). 금액이 채워졌는지만 본다
     put(/\d/.test(price), `${label}: 가격 칸이 Paddle 금액으로 채워짐 '${price}' (점검 서버 위치 통화)`);
     if (expectKRW) {
