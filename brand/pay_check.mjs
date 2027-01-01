@@ -27,9 +27,10 @@ async function pricePage(path, label, expectKRW) {
     put(cfg.buy > 0, `${label}: 구입 버튼 ${cfg.buy}개`);
     // 기념가가 끝나면 [data-price="pro"] 칸(.p-launch)은 설계대로 숨고 정가 칸(.p-regular)이 보인다(2027-01-01 정가 전환 뒤 점검이 숨은 칸을 찾다 멈춘 일).
     // 그래서 지금 보이는 가격 칸을 읽는다: 기념가 기간이면 [data-price="pro"], 지나면 정가 칸
-    await page.waitForSelector('html[data-price-ready]', { timeout: 45000 });
-    const priceEl = page.locator('[data-price="pro"]:visible, .p-regular:visible').first();
+    // 사이트는 가격 칸이 화면 가까이 와야 Paddle 가격을 불러오므로, 보이는 칸으로 먼저 내려간 뒤 준비 표시를 기다린다
+    const priceEl = page.locator('[data-price="pro"]:visible').first();
     await priceEl.scrollIntoViewIfNeeded();
+    await page.waitForSelector('html[data-price-ready]', { timeout: 45000 });
     const price = (await priceEl.textContent() || '').trim();
     // 가격 칸은 방문자 위치의 통화로 채워진다(점검 서버는 미국이라 $). 금액이 채워졌는지만 본다
     put(/\d/.test(price), `${label}: 가격 칸이 Paddle 금액으로 채워짐 '${price}' (점검 서버 위치 통화)`);
