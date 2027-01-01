@@ -16,7 +16,8 @@ const ctx = await browser.newContext({ locale: 'ko-KR', viewport: { width: 1280,
 async function pricePage(path, label, expectKRW) {
   const page = await ctx.newPage();
   const errs = [];
-  page.on('console', m => { if (m.type() === 'error' && /Dropfit/.test(m.text())) errs.push(m.text().slice(0, 120)); });
+  page.on('console', m => { if (m.type() === 'error' && /Dropfit/.test(m.text())) errs.push(m.text().slice(0, 120)); if (m.type() === 'error') console.log(`  [기록] 콘솔 오류 ${m.text().slice(0, 160)}`); });
+  page.on('requestfailed', r => { if (/paddle/i.test(r.url())) console.log(`  [기록] 요청 실패 ${r.url().slice(0, 80)} ${r.failure() && r.failure().errorText}`); });
   try {
     await page.goto(SITE + path, { waitUntil: 'load', timeout: 60000 });
     const cfg = await page.evaluate(() => {
@@ -47,6 +48,21 @@ async function pricePage(path, label, expectKRW) {
     }
   } catch (e) {
     put(false, `${label}: ${String(e.message || e).split('\n')[0].slice(0, 140)}`);
+    // 원인 확인용 기록(2027-01-01, PR 156 가지에서만, 머지 전 뺌)
+    try {
+      const d = await page.evaluate(() => ({
+        sale: document.documentElement.dataset.sale,
+        ready: document.documentElement.hasAttribute('data-price-ready'),
+        paddle: !!window.Paddle, pp: !!(window.Paddle && window.Paddle.PricePreview),
+        ends: (window.DROPFIT_PADDLE || {}).discountEnds,
+        cells: [...document.querySelectorAll('[data-price]')].map(x => `${x.dataset.price}=${x.textContent.trim()}|${x.offsetParent ? 'shown' : 'hidden'}`)
+      }));
+      console.log(`  [기록] ${label}: ${JSON.stringify(d)}`);
+      if (d.pp) {
+        const r = await page.evaluate(async () => { try { const C = window.DROPFIT_PADDLE; const x = await window.Paddle.PricePreview({ items: [{ priceId: C.priceId, quantity: 1 }] }); return 'ok ' + x.data.currencyCode + ' ' + x.data.details.lineItems[0].formattedTotals.total; } catch (err) { return 'err ' + String(err && (err.message || JSON.stringify(err))).slice(0, 200); } });
+        console.log(`  [기록] ${label}: 정가 미리보기 ${r}`);
+      }
+    } catch (x) { console.log(`  [기록] ${label}: 기록 실패 ${String(x).slice(0, 120)}`); }
   }
   errs.forEach(e => put(false, `${label}: 콘솔 오류 ${e}`));
   return page;
